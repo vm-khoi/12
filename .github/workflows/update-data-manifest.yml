@@ -1,0 +1,65 @@
+name: update-data-manifest
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "data/*.json"
+      - "data/**/*.json"
+
+permissions:
+  contents: write
+
+jobs:
+  build-manifest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Generate manifest from JSON files
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+
+          root = Path("data")
+          paths = sorted(
+              (p for p in root.rglob("*.json") if p.name != "index.json"),
+              key=lambda p: p.as_posix().casefold()
+          )
+          folders = {}
+          root_files = []
+          for path in paths:
+              relative = path.as_posix()
+              parts = path.parts
+              label = path.stem
+              item = {"path": relative, "label": label}
+              if len(parts) == 2:
+                  root_files.append({"label": label, "files": [item]})
+              else:
+                  folder = "/".join(parts[:-1])
+                  folders.setdefault(folder, []).append(item)
+
+          subjects = list(root_files)
+          for folder, files in folders.items():
+              subjects.append({"label": folder.split("/")[-1], "files": files})
+
+          subjects.sort(key=lambda subject: subject["label"].casefold())
+          manifest = {"subjects": subjects}
+          Path("data/index.json").write_text(
+              json.dumps(manifest, ensure_ascii=False, indent=2) + "\n",
+              encoding="utf-8"
+          )
+          PY
+      - name: Commit updated manifest
+        run: |
+          if git diff --quiet -- data/index.json; then
+            echo "Manifest is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/index.json
+          git commit -m "Update quiz data manifest"
+          git push

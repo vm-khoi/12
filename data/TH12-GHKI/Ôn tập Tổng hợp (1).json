@@ -1,0 +1,836 @@
+[
+  {
+    "type": "mcq",
+    "id": 1,
+    "q": "Các quy định liên quan đến gửi thư có tên là gì?",
+    "options": [
+      "Giao thức MQTT.",
+      "Giao thức SMTP.",
+      "Giao thức POP3.",
+      "Giao thức IMAP."
+    ],
+    "correctText": "Giao thức SMTP."
+  },
+  {
+    "type": "mcq",
+    "id": 2,
+    "q": "Hiện nay có những loại địa chỉ IP nào?",
+    "options": [
+      "IPv4 và IPv6.",
+      "IPv4 và IPv5.",
+      "IPv1 và IPv3.",
+      "IPv2 và IPv4."
+    ],
+    "correctText": "IPv4 và IPv6."
+  },
+  {
+    "type": "mcq",
+    "id": 3,
+    "q": "Mốc khởi đầu của AI thường gắn với hội thảo Dartmouth. Hội thảo này diễn ra vào năm nào?",
+    "options": [
+      "Hội thảo Dartmouth, năm 1946.",
+      "Hội thảo Hampshire, năm 1956.",
+      "Hội thảo Bletchley, năm 1956.",
+      "Hội thảo Dartmouth, năm 1956."
+    ],
+    "correctText": "Hội thảo Dartmouth, năm 1956."
+  },
+  {
+    "type": "mcq",
+    "id": 4,
+    "q": "Vì sao cần thận trọng khi sử dụng AI để hỗ trợ chẩn đoán bệnh?",
+    "options": [
+      "AI luôn đưa ra kết quả giống nhau trong mọi trường hợp.",
+      "Kết quả AI có thể sai, nên cần được chuyên gia y tế kiểm tra và cân nhắc.",
+      "Kết quả do AI tạo ra không bao giờ ảnh hưởng đến quyết định điều trị.",
+      "AI không thể xử lí bất kỳ loại dữ liệu y tế nào."
+    ],
+    "correctText": "Kết quả AI có thể sai, nên cần được chuyên gia y tế kiểm tra và cân nhắc."
+  },
+  {
+    "type": "mcq",
+    "id": 5,
+    "q": "Giao thức mạng nào hỗ trợ lấy địa chỉ MAC theo địa chỉ IP?",
+    "options": [
+      "BGP.",
+      "ICMP.",
+      "DDS.",
+      "ARP."
+    ],
+    "correctText": "ARP."
+  },
+  {
+    "type": "mcq",
+    "id": 6,
+    "q": "Mối lo ngại nào có thể phát sinh khi một ứng dụng AI thu thập lượng lớn dữ liệu cá nhân?",
+    "options": [
+      "Màn hình máy tính giảm độ phân giải.",
+      "Quyền riêng tư của người dùng có thể bị xâm phạm.",
+      "Hệ điều hành tự động bị gỡ bỏ.",
+      "Thiết bị không thể kết nối Internet."
+    ],
+    "correctText": "Quyền riêng tư của người dùng có thể bị xâm phạm."
+  },
+  {
+    "type": "mcq",
+    "id": 7,
+    "q": "Phát biểu nào sau đây đúng?",
+    "options": [
+      "Thông thường LAN kết nối có dây các máy tính qua các thiết bị như switch hay hub trong một phạm vi địa lí nhất định.",
+      "Khi dùng hub thì tín hiệu đi từ máy gửi đến máy nhận sẽ không gây xung đột với tín hiệu của các cuộc truyền ở cổng khác.",
+      "Switch có chi phí rẻ hơn rất nhiều so với một hub có cùng số cổng.",
+      "Mạng viễn thông sử dụng các modem để chuyển tiếp dữ liệu."
+    ],
+    "correctText": "Thông thường LAN kết nối có dây các máy tính qua các thiết bị như switch hay hub trong một phạm vi địa lí nhất định."
+  },
+  {
+    "type": "mcq",
+    "id": 8,
+    "q": "Thiết bị nào xác định cổng kết nối giữa thiết bị gửi và thiết bị nhận, sau đó thiết lập tạm thời kênh truyền giữa hai cổng kết nối để truyền dữ liệu và huỷ kết nối sau khi hoàn thành việc truyền?",
+    "options": [
+      "Router.",
+      "Modem.",
+      "Switch.",
+      "Hub."
+    ],
+    "correctText": "Switch."
+  },
+  {
+    "type": "mcq",
+    "id": 9,
+    "q": "Robot hình người nào sau đây do Honda phát triển?",
+    "options": [
+      "ASIMO.",
+      "Valkyrie.",
+      "Sophia.",
+      "Apollo."
+    ],
+    "correctText": "ASIMO."
+  },
+  {
+    "type": "mcq",
+    "id": 10,
+    "q": "Em hãy tìm hiểu trên Internet và cho biết phương án nào sau đây là tên của một phần mềm AI giúp tạo hình ảnh dựa trên các miêu tả văn bản hoặc lời nói?",
+    "options": [
+      "Codex.",
+      "Rytr.",
+      "Whisper.",
+      "Midjourney."
+    ],
+    "correctText": "Midjourney."
+  },
+  {
+    "type": "mcq",
+    "id": 11,
+    "q": "Các cảm biến đặt ngoài đồng ruộng gửi dữ liệu về nhiệt độ, độ ẩm và tình trạng cây trồng cho hệ thống AI. Hệ thống có thể giúp ích trực tiếp nhất bằng cách nào?",
+    "options": [
+      "Tự động biến cây trồng thành giống mới.",
+      "Loại bỏ nhu cầu kiểm tra dữ liệu cảm biến.",
+      "Thay thế hoàn toàn mọi hoạt động chăm sóc cây trồng.",
+      "Hỗ trợ theo dõi điều kiện canh tác và đề xuất cách chăm sóc phù hợp."
+    ],
+    "correctText": "Hỗ trợ theo dõi điều kiện canh tác và đề xuất cách chăm sóc phù hợp."
+  },
+  {
+    "type": "mcq",
+    "id": 12,
+    "q": "Trợ lí ảo Bixby gắn với hãng công nghệ nào?",
+    "options": [
+      "Microsoft.",
+      "Samsung.",
+      "Apple.",
+      "Google."
+    ],
+    "correctText": "Samsung."
+  },
+  {
+    "type": "mcq",
+    "id": 13,
+    "q": "Phát biểu nào phân biệt phù hợp giữa tự động hóa thông thường và AI?",
+    "options": [
+      "Mọi thiết bị tự động đều có khả năng học.",
+      "AI chỉ được dùng trong robot hình người.",
+      "Tự động hóa luôn cần dữ liệu lớn, còn AI thì không.",
+      "Một máy điều hòa ngắt theo ngưỡng nhiệt độ cài sẵn có thể là tự động hóa mà chưa cần AI."
+    ],
+    "correctText": "Một máy điều hòa ngắt theo ngưỡng nhiệt độ cài sẵn có thể là tự động hóa mà chưa cần AI."
+  },
+  {
+    "type": "mcq",
+    "id": 14,
+    "q": "Các LAN thường dùng loại cáp mạng nào?",
+    "options": [
+      "FTP.",
+      "UTP.",
+      "STP.",
+      "ETP."
+    ],
+    "correctText": "UTP."
+  },
+  {
+    "type": "mcq",
+    "id": 16,
+    "q": "Lệnh dùng để kiểm tra cấu hình IP của máy tính đang sử dụng là",
+    "options": [
+      "driverquery.",
+      "ipconfig.",
+      "taskkill.",
+      "systeminfo."
+    ],
+    "correctText": "ipconfig."
+  },
+  {
+    "type": "mcq",
+    "id": 17,
+    "q": "Em hãy tìm hiểu trên Internet và cho biết phương án nào sau đây là tên của hệ chuyên gia về Toán học?",
+    "options": [
+      "MYCIN.",
+      "HEARSAY.",
+      "DENDRAL.",
+      "MACSYMA."
+    ],
+    "correctText": "MACSYMA."
+  },
+  {
+    "type": "mcq",
+    "id": 18,
+    "q": "Một thành tựu của xử lí ngôn ngữ tự nhiên và thị giác máy tính là",
+    "options": [
+      "hệ thống tưới tiêu tự động.",
+      "hệ thống lắp ráp tự động.",
+      "hệ thống nhận dạng hình ảnh và video.",
+      "hệ thống phân tích dữ liệu."
+    ],
+    "correctText": "hệ thống nhận dạng hình ảnh và video."
+  },
+  {
+    "type": "mcq",
+    "id": 19,
+    "q": "Trên mỗi router, cổng để kết nối với các router khác gọi là gì?",
+    "options": [
+      "Cổng LAN.",
+      "Cổng AP.",
+      "Cổng WAP.",
+      "Cổng WAN."
+    ],
+    "correctText": "Cổng WAN."
+  },
+  {
+    "type": "mcq",
+    "id": 20,
+    "q": "Trí tuệ nhân tạo (AI) hướng đến mục tiêu nào sau đây?",
+    "options": [
+      "Tăng dung lượng lưu trữ của máy tính.",
+      "Thay thế mọi thiết bị điện tử bằng robot.",
+      "Giúp máy tính thực hiện một số công việc trí tuệ tương tự con người.",
+      "Làm cho máy tính luôn hoạt động mà không cần phần mềm."
+    ],
+    "correctText": "Giúp máy tính thực hiện một số công việc trí tuệ tương tự con người."
+  },
+  {
+    "type": "mcq",
+    "id": 21,
+    "q": "Hội thảo nào được coi là điểm mốc ghi nhận sự ra đời của thuật ngữ AI, đánh dấu sự khởi đầu của lĩnh vực AI, thúc đẩy sự phát triển của lĩnh vực này trong các năm tiếp theo?",
+    "options": [
+      "Hội thảo Hampshire.",
+      "Hội thảo Jenesys.",
+      "Hội thảo Dartmouth.",
+      "Hội thảo Bletchley."
+    ],
+    "correctText": "Hội thảo Dartmouth."
+  },
+  {
+    "type": "mcq",
+    "id": 22,
+    "q": "Một nền tảng video dựa vào lịch sử xem của người dùng để gợi ý nội dung phù hợp. Ví dụ này thể hiện rõ nhất đặc trưng nào của AI?",
+    "options": [
+      "Khả năng tự sửa chữa phần cứng.",
+      "Khả năng học từ dữ liệu.",
+      "Khả năng kết nối thiết bị ngoại vi.",
+      "Khả năng lưu trữ tệp."
+    ],
+    "correctText": "Khả năng học từ dữ liệu."
+  },
+  {
+    "type": "mcq",
+    "id": 23,
+    "q": "Wireless Access Point (WAP) có chức năng gì?",
+    "options": [
+      "Dùng để dẫn đường cho dữ liệu khi kết nối trên mạng diện rộng như Internet.",
+      "Dùng để kết nối các máy tính trong cùng LAN trực tiếp qua cáp mạng.",
+      "Dùng để kết nối các thiết bị đầu cuối qua sóng Wi-Fi giúp giảm chi phí thiết lập LAN hoặc kết nối với một LAN để mở rộng phạm vi làm việc.",
+      "Chuyển đổi tín hiệu từ tín hiệu số sang tín hiệu tương tự và ngược lại, thường dùng khi kết nối LAN với Internet."
+    ],
+    "correctText": "Dùng để kết nối các thiết bị đầu cuối qua sóng Wi-Fi giúp giảm chi phí thiết lập LAN hoặc kết nối với một LAN để mở rộng phạm vi làm việc."
+  },
+  {
+    "type": "mcq",
+    "id": 24,
+    "q": "Nhóm địa chỉ IP 172.18.*.* có cổng",
+    "options": [
+      "4.",
+      "3.",
+      "1.",
+      "2."
+    ],
+    "correctText": "2."
+  },
+  {
+    "type": "mcq",
+    "id": 25,
+    "q": "Em hãy tìm hiểu trên Internet và cho biết phương án nào sau đây là tên của một ứng dụng AI giúp xây dựng trải nghiệm giao tiếp tự nhiên?",
+    "options": [
+      "Rainbird.",
+      "Dialogflow.",
+      "TensorFlow.",
+      "Origami."
+    ],
+    "correctText": "Dialogflow."
+  },
+  {
+    "type": "mcq",
+    "id": 26,
+    "q": "Chuẩn mạng nào sau đây quy định cách truyền khung dữ liệu ở tầng liên kết dữ liệu trong mạng LAN có dây thông dụng?",
+    "options": [
+      "Ethernet.",
+      "Giao thức DNS.",
+      "Bộ giao thức TCP/IP.",
+      "Giao thức HTTPS."
+    ],
+    "correctText": "Ethernet."
+  },
+  {
+    "type": "mcq",
+    "id": 27,
+    "q": "Phát biểu nào sau đây đúng?",
+    "options": [
+      "ChatGPT có thể làm thơ, soạn nhạc, viết thư, thiết kế nhưng không thể sửa lỗi trong lập trình.",
+      "Phiên bản GPT-2 được huấn luyện trên hàng vạn văn bản thuộc nhiều lĩnh vực khác nhau trên Internet, bao gồm sách, bài báo, trang web và nhiều nguồn khác.",
+      "Nhiều chuyên gia coi ChatGPT là bước đột phá trong lĩnh vực AI của năm 2022.",
+      "Các thành tựu hiện tại của AI đều là Trí tuệ nhân tạo tổng quát."
+    ],
+    "correctText": "Nhiều chuyên gia coi ChatGPT là bước đột phá trong lĩnh vực AI của năm 2022."
+  },
+  {
+    "type": "mcq",
+    "id": 28,
+    "q": "Để nhận biết phương tiện, người đi bộ và chướng ngại vật xung quanh, một hệ thống xe tự lái có thể kết hợp những cảm biến nào sau đây?",
+    "options": [
+      "Camera, lidar và radar.",
+      "Chỉ bộ thu tín hiệu GPS.",
+      "Chỉ cảm biến độ ẩm.",
+      "Chỉ cảm biến nhiệt độ."
+    ],
+    "correctText": "Camera, lidar và radar."
+  },
+  {
+    "type": "mcq",
+    "id": 29,
+    "q": "Việc truyền dữ liệu trong mạng cục bộ sẽ căn cứ vào địa chỉ gì?",
+    "options": [
+      "Địa chỉ MAC.",
+      "Địa chỉ Server.",
+      "Địa chỉ LAN.",
+      "Địa chỉ IP."
+    ],
+    "correctText": "Địa chỉ MAC."
+  },
+  {
+    "type": "mcq",
+    "id": 30,
+    "q": "Phần mềm IBM Watson for Oncology góp phần nâng cao hiệu quả điều trị bệnh gì?",
+    "options": [
+      "Bệnh ung thư.",
+      "Bệnh tim.",
+      "Bệnh tiểu đường.",
+      "Bệnh phổi."
+    ],
+    "correctText": "Bệnh ung thư."
+  },
+  {
+    "type": "mcq",
+    "id": 31,
+    "q": "Địa chỉ máy chủ của Bộ Giáo dục và Đào tạo có thể thay thế bằng",
+    "options": [
+      "edu.com.vn.",
+      "moet.edu.com.",
+      "moet.edu.vn.",
+      "edu.moet.vn"
+    ],
+    "correctText": "moet.edu.vn."
+  },
+  {
+    "type": "mcq",
+    "id": 32,
+    "q": "AI được sử dụng để mô phỏng và mô hình hóa các hiện tượng xã hội, nhân học chủ yếu trong lĩnh vực nào?",
+    "options": [
+      "Khoa học xã hội và nhân văn.",
+      "Khai thác khoáng sản.",
+      "Chế tạo linh kiện điện tử.",
+      "Thiết kế mạng máy tính."
+    ],
+    "correctText": "Khoa học xã hội và nhân văn."
+  },
+  {
+    "type": "mcq",
+    "id": 33,
+    "q": "Lệnh nào của giao thức ICMP (Internet Control Message Protocol) giúp kiểm tra máy tính có kết nối được với một máy tính hay một thiết bị mạng hay không?",
+    "options": [
+      "touch.",
+      "ping.",
+      "tracert.",
+      "mkdir."
+    ],
+    "correctText": "ping."
+  },
+  {
+    "type": "mcq",
+    "id": 34,
+    "q": "Hệ thống nào dưới đây không được coi là hệ thống có ứng dụng AI?",
+    "options": [
+      "Dự báo thời tiết.",
+      "Google Translate.",
+      "Dây chuyền lắp ráp tự động.",
+      "ChatGPT."
+    ],
+    "correctText": "Dây chuyền lắp ráp tự động."
+  },
+  {
+    "type": "mcq",
+    "id": 35,
+    "q": "Phát biểu nào sau đây sai?",
+    "options": [
+      "Modem có chức năng chuyển hoá các gói dữ liệu từ nhà cung cấp dịch vụ mạng (ISP) thành các kết nối Internet cho các router hoặc các thiết bị liên kết mạng khác qua địa chỉ IP.",
+      "Switch dùng để kết nối các đoạn mạng với nhau theo mô hình hình sao.",
+      "Hiện nay có hai loại Hub phổ biến là Active Hub và Smart Hub.",
+      "Router là một thiết bị mạng thuộc lớp 2 của mô hình OSI (Network Layer)."
+    ],
+    "correctText": "Router là một thiết bị mạng thuộc lớp 2 của mô hình OSI (Network Layer)."
+  },
+  {
+    "type": "mcq",
+    "id": 36,
+    "q": "Bệnh viện dùng phần mềm phân tích ảnh chụp CT để phát hiện dấu hiệu bất thường và hỗ trợ bác sĩ xem xét kết quả. Đây là ứng dụng AI tiêu biểu nào?",
+    "options": [
+      "Thị giác máy tính trong y tế.",
+      "Dịch máy.",
+      "Điều khiển dây chuyền lắp ráp.",
+      "Nhận dạng tiếng nói."
+    ],
+    "correctText": "Thị giác máy tính trong y tế."
+  },
+  {
+    "type": "mcq",
+    "id": 37,
+    "q": "Router là gì?",
+    "options": [
+      "Bộ chia tín hiệu.",
+      "Bộ thu phát không dây.",
+      "Bộ định tuyến.",
+      "Bộ chuyển mạch."
+    ],
+    "correctText": "Bộ định tuyến."
+  },
+  {
+    "type": "mcq",
+    "id": 38,
+    "q": "Một trợ lí học tập có kho kiến thức môn học, dùng câu trả lời của học sinh để suy ra phần kiến thức còn yếu, rồi điều chỉnh bài luyện tập tiếp theo. Ví dụ này thể hiện điều gì?",
+    "options": [
+      "Hệ thống chỉ lưu trữ câu trả lời, không xử lí chúng.",
+      "AI có thể kết hợp tri thức, suy luận và học từ dữ liệu để hỗ trợ người dùng.",
+      "Mọi phần mềm học tập đều là AI tạo sinh.",
+      "AI chỉ có thể hỗ trợ giáo viên chấm điểm."
+    ],
+    "correctText": "AI có thể kết hợp tri thức, suy luận và học từ dữ liệu để hỗ trợ người dùng."
+  },
+  {
+    "type": "mcq",
+    "id": 39,
+    "q": "IBM Watson for Oncology được phát triển để hỗ trợ lĩnh vực nào?",
+    "options": [
+      "Dự báo thời tiết.",
+      "Ung thư học.",
+      "Thiết kế thời trang.",
+      "Quản lí giao thông."
+    ],
+    "correctText": "Ung thư học."
+  },
+  {
+    "type": "mcq",
+    "id": 40,
+    "q": "Wi-Fi sử dụng loại sóng nào để truyền dữ liệu?",
+    "options": [
+      "Sóng mang.",
+      "Sóng vô tuyến điện.",
+      "Sóng ánh sáng.",
+      "Sóng điện từ."
+    ],
+    "correctText": "Sóng vô tuyến điện."
+  },
+  {
+    "type": "mcq",
+    "id": 41,
+    "q": "Khi kết nối hai máy tính (có thể cách xa hàng nghìn kilômét) qua Internet, người ta sử dụng thiết bị nào để kết nối các LAN với nhau?",
+    "options": [
+      "Router.",
+      "Switch.",
+      "Hub.",
+      "Wireless Access Point."
+    ],
+    "correctText": "Router."
+  },
+  {
+    "type": "mcq",
+    "id": 42,
+    "q": "Điểm khác nhau của switch và hub là gì?",
+    "options": [
+      "Số cổng.",
+      "Hình dạng.",
+      "Màu sắc.",
+      "Cách thức hoạt động."
+    ],
+    "correctText": "Cách thức hoạt động."
+  },
+  {
+    "type": "mcq",
+    "id": 43,
+    "q": "Xe tự lái dùng camera và cảm biến để nhận biết người đi bộ, rồi quyết định giảm tốc khi cần. Mô tả nào giải thích phù hợp nhất hoạt động này?",
+    "options": [
+      "Xe hoạt động nhờ người lái điều khiển từ xa trong mọi tình huống.",
+      "Xe chỉ chạy theo lịch trình cố định, không cần xử lí dữ liệu.",
+      "Xe nhận biết môi trường và lựa chọn hành động dựa trên dữ liệu thu được.",
+      "Xe chỉ lưu hình ảnh để xem lại sau chuyến đi."
+    ],
+    "correctText": "Xe nhận biết môi trường và lựa chọn hành động dựa trên dữ liệu thu được."
+  },
+  {
+    "type": "mcq",
+    "id": 44,
+    "q": "Địa chỉ IP 11001011 10100010 00101001 11111110 dưới dạng thập phân là",
+    "options": [
+      "230.178.52.166.",
+      "203.162.41.254.",
+      "235.197.80.255.",
+      "203.126.71.235."
+    ],
+    "correctText": "203.162.41.254."
+  },
+  {
+    "type": "mcq",
+    "id": 45,
+    "q": "Giao thức quy định cách biểu diễn (mã hoá) các trang web là",
+    "options": [
+      "DNS.",
+      "SNMP.",
+      "DHCP.",
+      "HTTP."
+    ],
+    "correctText": "HTTP."
+  },
+  {
+    "type": "mcq",
+    "id": 46,
+    "q": "Loại modem nào cho phép nối hai máy tính qua hệ thống chuyển mạch của mạng điện thoại công cộng?",
+    "options": [
+      "Modem quay số.",
+      "Modem ADSL.",
+      "Modem GSM 3G, 4G, 5G,…",
+      "Modem quang."
+    ],
+    "correctText": "Modem quay số."
+  },
+  {
+    "type": "mcq",
+    "id": 47,
+    "q": "Trong phòng máy, các máy tính đã kết nối cùng mạng cục bộ. Một giáo viên muốn chia sẻ thư mục tài liệu cho một nhóm học sinh với quyền chỉ xem, đồng thời cho các em sử dụng máy in chung. Cách làm nào phù hợp nhất?",
+    "options": [
+      "Chuyển thư mục sang máy in dùng chung để học sinh mở tài liệu.",
+      "Chia sẻ thư mục với quyền chỉ đọc, bật chia sẻ máy in trên mạng cục bộ và kết nối các máy cần dùng với máy in đó.",
+      "Tắt tính năng chia sẻ tệp và máy in trên máy tính chứa tài nguyên.",
+      "Gửi mật khẩu quản trị của máy tính và máy in cho cả lớp."
+    ],
+    "correctText": "Chia sẻ thư mục với quyền chỉ đọc, bật chia sẻ máy in trên mạng cục bộ và kết nối các máy cần dùng với máy in đó."
+  },
+  {
+    "type": "mcq",
+    "id": 48,
+    "q": "Khi kết nối máy tính với các thiết bị mạng, cần cắm một đầu giắc của cáp vào cổng nào của máy tính?",
+    "options": [
+      "VJ45.",
+      "RJ45.",
+      "CJ45.",
+      "PJ45."
+    ],
+    "correctText": "RJ45."
+  },
+  {
+    "type": "tf",
+    "id": 101,
+    "q": "Router được dùng để kết nối hai mạng LAN lại với nhau qua đường truyền Internet. Để sử dụng Internet trong mạng LAN, cần có modem để chuyển đổi tín hiệu từ tín hiệu số (digital) trong mạng LAN sang tín hiệu tương tự (analog) để truyền qua đường dây cáp quang hoặc sóng điện thoại di động. Sau khi tín hiệu được chuyển đổi, router sẽ định tuyến dữ liệu đến các mạng LAN khác. Dựa vào cách sử dụng của các thiết bị trên, chúng sẽ được sử dụng với các mục đích sau:",
+    "subQuestions": [
+      {
+        "id": "a",
+        "text": "Switch hoặc hub có thể thay thế router khi cần kết nối hai mạng LAN qua Internet.",
+        "answer": false
+      },
+      {
+        "id": "b",
+        "text": "Router của mạng gia đình thường tích hợp cả chức năng của modem và bộ thu phát Wi-Fi.",
+        "answer": true
+      },
+      {
+        "id": "c",
+        "text": "Router chỉ được sử dụng để định tuyến dữ liệu giữa các mạng LAN trong cùng một tòa nhà, không thể kết nối qua Internet.",
+        "answer": false
+      },
+      {
+        "id": "d",
+        "text": "Modem có chức năng chuyển đổi tín hiệu giữa tín hiệu số và tín hiệu tương tự, thường được đặt giữa router và nhà cung cấp dịch vụ Internet.",
+        "answer": true
+      }
+    ]
+  },
+  {
+    "type": "tf",
+    "id": 102,
+    "q": "Ngày trước, chúng ta thường sử dụng thư truyền thống để liên lạc. Tuy nhiên, ngày nay, thư truyền thống đã dần được thay thế bởi thư điện tử, phổ biến nhất là email. Đối với thư truyền thống, thời gian vận chuyển thường kéo dài và cần một số thông tin như nội dung thư, phong bì, tem, thông tin người gửi và người nhận,... Khác với thư truyền thống, thư điện tử có một số đặc điểm như sau:",
+    "subQuestions": [
+      {
+        "id": "a",
+        "text": "Trong điều kiện hệ thống và đường truyền hoạt động bình thường, email thường được gửi và nhận nhanh, có thể chỉ mất vài giây.",
+        "answer": true
+      },
+      {
+        "id": "b",
+        "text": "Ngoài nội dung thư, người dùng cần cung cấp địa chỉ email hợp lệ của người nhận.",
+        "answer": true
+      },
+      {
+        "id": "c",
+        "text": "Thời gian vận chuyển kéo dài, đôi khi lên đến vài ngày, thậm chí vài tháng.",
+        "answer": false
+      },
+      {
+        "id": "d",
+        "text": "Thư đã gửi không thể xem lại nội dung; cách duy nhất là yêu cầu người nhận gửi lại.",
+        "answer": false
+      }
+    ]
+  },
+  {
+    "type": "tf",
+    "id": 103,
+    "q": "Trong một buổi học Tin học, cô giáo đã trình chiếu thông tin về các giao thức mạng như sau: “Để các thiết bị trong mạng Internet có thể giao tiếp với nhau, mỗi thiết bị cần có một địa chỉ IP. Địa chỉ IP có hai loại chính là IPv4 và IPv6. Địa chỉ IPv4 gồm 4 byte, thường được viết dưới dạng thập phân và phân tách bằng dấu chấm, ví dụ 192.168.1.1. Địa chỉ IP là địa chỉ logic, khác với địa chỉ MAC dùng để nhận diện giao diện mạng ở tầng liên kết dữ liệu. Mỗi gói tin IP có địa chỉ IP nguồn và IP đích. Khi truyền khung Ethernet giữa hai thiết bị trong cùng LAN, khung có địa chỉ MAC nguồn và MAC đích. Nếu thiết bị nhận nằm ngoài mạng LAN, gói tin sẽ được gửi đến router. Router sẽ sử dụng bảng định tuyến để chọn đường đi phù hợp và gửi gói tin đến đích.” Từ những thông tin đã trình chiếu trước lớp, cô giáo yêu cầu học sinh nêu ra một số nhận định về IP.",
+    "subQuestions": [
+      {
+        "id": "a",
+        "text": "Để truyền dữ liệu trong mạng LAN, các gói tin chỉ cần có địa chỉ IP của thiết bị nhận.",
+        "answer": false
+      },
+      {
+        "id": "b",
+        "text": "Router sử dụng bảng định tuyến để quyết định đường đi của gói tin, gửi đến địa chỉ IP của thiết bị nhận.",
+        "answer": true
+      },
+      {
+        "id": "c",
+        "text": "Địa chỉ IP là địa chỉ vật lý gắn liền với phần cứng của thiết bị, tương tự như địa chỉ MAC.",
+        "answer": false
+      },
+      {
+        "id": "d",
+        "text": "Địa chỉ IPv4 được biểu diễn bằng 4 byte và thường viết dưới dạng thập phân, phân tách bằng dấu chấm.",
+        "answer": true
+      }
+    ]
+  },
+  {
+    "type": "tf",
+    "id": 104,
+    "q": "Trong quá trình gửi và nhận thư điện tử, nhiều quy định đã được thiết lập để đảm bảo tính chính xác và hiệu quả. Dưới đây là một số nhận định:",
+    "subQuestions": [
+      {
+        "id": "a",
+        "text": "Các giao thức như SMTP, POP3 và IMAP quy định cách thức gửi và nhận dữ liệu trong quá trình trao đổi thư điện tử.",
+        "answer": true
+      },
+      {
+        "id": "b",
+        "text": "Khi gửi email có tệp đính kèm, phần đầu thư, nội dung và tệp đính kèm được tổ chức thành thông điệp thư điện tử để truyền qua mạng.",
+        "answer": true
+      },
+      {
+        "id": "c",
+        "text": "Địa chỉ email của người gửi chỉ nằm trong phần nội dung thư, không xuất hiện trong phần đầu thư.",
+        "answer": false
+      },
+      {
+        "id": "d",
+        "text": "Máy chủ thư tự động chuyển thư đến một người nhận khác nếu địa chỉ người nhận ban đầu không tồn tại.",
+        "answer": false
+      }
+    ]
+  },
+  {
+    "type": "tf",
+    "id": 105,
+    "q": "Tất cả các hoạt động truyền thông trên mạng đều cần có giao thức giúp việc gửi, nhận dữ liệu chính xác, tin cậy và hiệu quả.",
+    "subQuestions": [
+      {
+        "id": "a",
+        "text": "Giao thức TCP quy định cách thiết lập địa chỉ cho các thiết bị tham gia mạng và cách dẫn đường các gói dữ liệu theo địa chỉ từ thiết bị gửi đến thiết bị nhận.",
+        "answer": false
+      },
+      {
+        "id": "b",
+        "text": "Mỗi gói tin IP có các trường địa chỉ IP nguồn và địa chỉ IP đích trong phần đầu gói tin.",
+        "answer": true
+      },
+      {
+        "id": "c",
+        "text": "DNS là giao thức truyền tải siêu văn bản.",
+        "answer": false
+      },
+      {
+        "id": "d",
+        "text": "Giao thức mạng còn được gọi là giao thức truyền thông.",
+        "answer": true
+      }
+    ]
+  },
+  {
+    "type": "tf",
+    "id": 106,
+    "q": "Một doanh nghiệp sử dụng dây chuyền lắp ráp tự động trong nhà máy. Ở khu vực hạn chế, camera tích hợp AI nhận biết người đi vào và gửi cảnh báo cho nhân viên phụ trách. Hãy xác định mỗi nhận định sau là đúng hay sai:",
+    "subQuestions": [
+      {
+        "id": "a",
+        "text": "Nhận dạng khuôn mặt trong ảnh là một ứng dụng của xử lí ngôn ngữ tự nhiên.",
+        "answer": false
+      },
+      {
+        "id": "b",
+        "text": "Bất cứ dây chuyền lắp ráp tự động nào cũng chắc chắn là một hệ thống AI.",
+        "answer": false
+      },
+      {
+        "id": "c",
+        "text": "AI hướng đến việc giúp máy tính thực hiện một số công việc trí tuệ như học, suy luận hoặc nhận thức.",
+        "answer": true
+      },
+      {
+        "id": "d",
+        "text": "Camera trong tình huống trên vận dụng khả năng nhận thức của AI để phát hiện người đi vào khu vực hạn chế và gửi cảnh báo.",
+        "answer": true
+      }
+    ]
+  },
+  {
+    "type": "tf",
+    "id": 107,
+    "q": "Thiết bị mạng đảm bảo kết nối các máy tính, thiết bị thông minh,… tạo thành mạng máy tính.",
+    "subQuestions": [
+      {
+        "id": "a",
+        "text": "Bộ thu phát Wi-Fi (WAP) là thiết bị giúp các thiết bị đầu cuối kết nối không dây vào mạng cục bộ (LAN).",
+        "answer": true
+      },
+      {
+        "id": "b",
+        "text": "Modem quay số (dial-up) được sử dụng rất phổ biến để kết nối Internet tốc độ cao trước khi cáp quang được dùng rộng rãi.",
+        "answer": false
+      },
+      {
+        "id": "c",
+        "text": "Các cổng LAN trên router gia đình dùng để kết nối với các thiết bị trong mạng cục bộ.",
+        "answer": true
+      },
+      {
+        "id": "d",
+        "text": "Switch luôn chuyển mọi khung dữ liệu nhận được ra tất cả các cổng còn lại, bất kể địa chỉ MAC đích.",
+        "answer": false
+      }
+    ]
+  },
+  {
+    "type": "tf",
+    "id": 108,
+    "q": "Một doanh nghiệp có hàng trăm máy tính trong mạng LAN và dùng nhiều switch kết nối theo mô hình phân cấp. Doanh nghiệp kết nối Internet bằng router và thiết bị đầu cuối quang ONT. Router định tuyến gói tin giữa LAN và Internet; ONT chuyển đổi giữa tín hiệu quang trên đường truyền của nhà cung cấp và tín hiệu điện ở cổng Ethernet. Nhân viên làm việc trong khuôn viên công ty cần dùng điện thoại hoặc máy tính bảng để truy cập mạng nội bộ. Công ty triển khai các bộ thu phát Wi-Fi (WAP) nối với LAN có dây để cung cấp kết nối không dây trong vùng phủ sóng. Đặc điểm của các thiết bị trên khiến chúng được sử dụng như vậy là:",
+    "subQuestions": [
+      {
+        "id": "a",
+        "text": "Việc chuyển đổi giữa tín hiệu quang và tín hiệu điện tại ONT nhằm giữ nguyên thông tin dữ liệu được truyền.",
+        "answer": true
+      },
+      {
+        "id": "b",
+        "text": "Các switch có thể kết nối với nhau theo mô hình phân cấp để liên kết nhiều máy tính trong LAN.",
+        "answer": true
+      },
+      {
+        "id": "c",
+        "text": "WAP cung cấp kết nối không dây vào LAN cho thiết bị di động trong vùng phủ sóng.",
+        "answer": true
+      },
+      {
+        "id": "d",
+        "text": "Chức năng định tuyến của router tự nó bao gồm cả chức năng điều chế và giải điều chế của modem.",
+        "answer": false
+      }
+    ]
+  },
+  {
+    "type": "tf",
+    "id": 109,
+    "q": "Một gia đình muốn thiết lập mạng cục bộ (LAN) để kết nối các thiết bị trong nhà, bao gồm máy tính, TV thông minh và điện thoại di động. Họ phân vân nên chọn hub hay switch để kết nối các thiết bị có dây. Trong khi đó, để kết nối không dây với các thiết bị di động và mở rộng phạm vi mạng, họ dự định sử dụng một bộ thu phát Wi-Fi (WAP). Sau khi thiết lập mạng tại nhà, họ nhận thấy rằng khi sử dụng hub, nhiều dữ liệu bị xung đột khiến mạng chậm đi đáng kể. Họ đã thay thế hub bằng switch và thấy hiệu quả cải thiện rõ rệt. Nguyên nhân của sự chênh lệch nêu trên là:",
+    "subQuestions": [
+      {
+        "id": "a",
+        "text": "Hub phát tán tín hiệu đến tất cả các cổng, dễ gây ra xung đột tín hiệu khi có nhiều thiết bị hoạt động đồng thời.",
+        "answer": true
+      },
+      {
+        "id": "b",
+        "text": "Switch giúp giảm thiểu xung đột tín hiệu so với hub nhờ khả năng thiết lập kênh truyền tạm thời giữa các thiết bị gửi và nhận.",
+        "answer": true
+      },
+      {
+        "id": "c",
+        "text": "WAP không thể kết nối với mạng LAN có dây mà chỉ dùng để thay thế hoàn toàn các thiết bị có dây như hub hoặc switch.",
+        "answer": false
+      },
+      {
+        "id": "d",
+        "text": "Trong mạng LAN có ít thiết bị đầu cuối, chẳng hạn như mạng gia đình, việc sử dụng hub có thể chấp nhận được vì chi phí thấp hơn switch.",
+        "answer": true
+      }
+    ]
+  },
+  {
+    "type": "tf",
+    "id": 110,
+    "q": "Máy tính (kể cả các thiết bị di động) có thể kết nối vào mạng bằng cáp tín hiệu hoặc qua sóng Wi-Fi.",
+    "subQuestions": [
+      {
+        "id": "a",
+        "text": "Mọi máy tính để bàn đều có sẵn bộ điều hợp Wi-Fi nên không cần kiểm tra phần cứng khi muốn kết nối không dây.",
+        "answer": false
+      },
+      {
+        "id": "b",
+        "text": "Wi-Fi là công nghệ mạng không dây dựa trên họ tiêu chuẩn IEEE 802.11.",
+        "answer": true
+      },
+      {
+        "id": "c",
+        "text": "Để máy tính trong LAN có thể giao tiếp với Internet thì chỉ cần cắm cáp mạng UTP vào cổng RJ45 của máy tính.",
+        "answer": false
+      },
+      {
+        "id": "d",
+        "text": "Khi kết nối thủ công vào mạng Wi-Fi dùng mật khẩu chung và không dùng phương thức thay thế, người dùng cần nhập đúng mật khẩu của mạng.",
+        "answer": true
+      }
+    ]
+  }
+]

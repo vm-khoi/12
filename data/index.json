@@ -1,0 +1,34 @@
+{
+  "subjects": [
+    {
+      "label": "LS12-GHKI",
+      "files": [
+        {
+          "path": "data/LS12-GHKI.json",
+          "label": "LS12-GHKI"
+        }
+      ]
+    },
+    {
+      "label": "TH12-GHKI",
+      "files": [
+        {
+          "path": "data/TH12-GHKI/Bài 1 & 2 - Trí tuệ nhân tạo.json",
+          "label": "Bài 1 & 2 - Trí tuệ nhân tạo"
+        },
+        {
+          "path": "data/TH12-GHKI/Bài 3 - Thiết bị mạng.json",
+          "label": "Bài 3 - Thiết bị mạng"
+        },
+        {
+          "path": "data/TH12-GHKI/Ôn tập Tổng hợp (1).json",
+          "label": "Ôn tập Tổng hợp (1)"
+        },
+        {
+          "path": "data/TH12-GHKI/Ôn tập Tổng hợp (2).json",
+          "label": "Ôn tập Tổng hợp (2)"
+        }
+      ]
+    }
+  ]
+}
