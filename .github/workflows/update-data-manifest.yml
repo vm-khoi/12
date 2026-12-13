@@ -17,38 +17,58 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
-      - name: Generate manifest from JSON files
+      - name: Generate manifest from subject and exam folders
         run: |
           python3 - <<'PY'
           import json
           from pathlib import Path
 
           root = Path("data")
-          paths = sorted(
-              (p for p in root.rglob("*.json") if p.name != "index.json"),
-              key=lambda p: p.as_posix().casefold()
-          )
-          folders = {}
-          root_files = []
-          for path in paths:
-              relative = path.as_posix()
-              parts = path.parts
-              label = path.stem
-              item = {"path": relative, "label": label}
-              if len(parts) == 2:
-                  root_files.append({"label": label, "files": [item]})
-              else:
-                  folder = "/".join(parts[:-1])
-                  folders.setdefault(folder, []).append(item)
+          subjects = []
 
-          subjects = list(root_files)
-          for folder, files in folders.items():
-              subjects.append({"label": folder.split("/")[-1], "files": files})
+          # New layout:
+          # data/<subject>/<exam>.json
+          # data/<subject>/<exam>/<scope>.json
+          for subject_dir in sorted((p for p in root.iterdir() if p.is_dir()), key=lambda p: p.name.casefold()):
+              exams = []
+
+              # A JSON file directly inside a subject folder is one exam.
+              for path in sorted(subject_dir.glob("*.json"), key=lambda p: p.name.casefold()):
+                  if path.name == "index.json":
+                      continue
+                  exams.append({
+                      "label": path.stem,
+                      "files": [{"path": path.as_posix(), "label": path.stem}]
+                  })
+
+              # A subfolder represents an exam; its JSON files are selectable scopes.
+              for exam_dir in sorted((p for p in subject_dir.iterdir() if p.is_dir()), key=lambda p: p.name.casefold()):
+                  files = [
+                      {"path": path.as_posix(), "label": path.stem}
+                      for path in sorted(exam_dir.rglob("*.json"), key=lambda p: p.as_posix().casefold())
+                  ]
+                  if files:
+                      exams.append({"label": exam_dir.name, "files": files})
+
+              if exams:
+                  exams.sort(key=lambda exam: ({"ghki": 0, "chki": 1}.get(exam["label"].casefold(), 2), exam["label"].casefold()))
+                  subjects.append({"label": subject_dir.name, "exams": exams})
+
+          # Keep compatibility with older datasets placed directly in data/.
+          for path in sorted(root.glob("*.json"), key=lambda p: p.name.casefold()):
+              if path.name != "index.json":
+                  subjects.append({
+                      "label": path.stem,
+                      "exams": [{
+                          "label": "Mặc định",
+                          "files": [{"path": path.as_posix(), "label": path.stem}]
+                      }]
+                  })
 
           subjects.sort(key=lambda subject: subject["label"].casefold())
           manifest = {"subjects": subjects}
           Path("data/index.json").write_text(
-              json.dumps(manifest, ensure_ascii=False, indent=2) + "\n",
+              json.dumps(manifest, ensure_ascii=False, indent=2) + chr(10),
               encoding="utf-8"
           )
           PY

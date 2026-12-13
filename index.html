@@ -101,11 +101,15 @@
       #start select {
         display: block;
         width: min(100%, 380px);
-        margin: 0 auto;
+        margin: 0 auto 12px;
       }
 
-      #lessonGroup {
-        margin-top: 22px;
+      #scopeGroup {
+        margin-bottom: 12px;
+      }
+
+      #scopeGroup select {
+        margin-bottom: 0;
       }
 
       #start p {
@@ -459,8 +463,12 @@
               <select id="subject" aria-label="Chọn môn học">
                 <option value="">-- Chọn môn học --</option>
               </select>
-              <div id="lessonGroup" hidden>
-                <select id="lesson" aria-label="Chọn phạm vi">
+              <select id="exam" aria-label="Chọn kỳ thi" hidden>
+                <option value="">-- Chọn kỳ thi --</option>
+              </select>
+              <div id="scopeGroup" hidden>
+                <select id="scope" aria-label="Chọn phạm vi">
+                  <option value="">-- Chọn phạm vi --</option>
                 </select>
               </div>
               <p>
@@ -516,10 +524,10 @@ const $=id=>document.getElementById(id);
 const themeToggle=$("themeToggle");
 function applyTheme(theme){document.documentElement.dataset.theme=theme;const dark=theme==="dark";themeToggle.textContent=dark?"☀️":"🌙";themeToggle.setAttribute("aria-label",dark?"Chuyển sang giao diện sáng":"Chuyển sang giao diện tối");}
 const savedTheme=localStorage.getItem("quiz-theme");
-applyTheme(savedTheme||"dark");
+applyTheme(savedTheme||"light");
 themeToggle.addEventListener("click",()=>{const next=document.documentElement.dataset.theme==="dark"?"light":"dark";applyTheme(next);localStorage.setItem("quiz-theme",next);});
 let questions=[],index=0,score=0,streak=0,history=[],timer=null,totalTime=0,left=0,tfChoices={};
-const subject=$("subject"),lesson=$("lesson"),lessonGroup=$("lessonGroup"),startBtn=$("startBtn");
+const subject=$("subject"),exam=$("exam"),scope=$("scope"),scopeGroup=$("scopeGroup"),startBtn=$("startBtn");
 let subjects=[];
 const manifestUrl="https://raw.githubusercontent.com/vm-khoi/12/main/data/index.json?v="+Date.now();
 async function discoverSubjects(){
@@ -527,25 +535,33 @@ async function discoverSubjects(){
  if(!r.ok)throw Error("Không tải được danh sách môn học ("+r.status+").");
  const data=await r.json();
  if(!Array.isArray(data.subjects))throw Error("Danh sách môn học không hợp lệ.");
- subjects=data.subjects.filter(s=>s&&typeof s.label==="string"&&Array.isArray(s.files)&&s.files.length&&s.files.every(f=>f&&typeof f.path==="string"&&typeof f.label==="string"));
+ subjects=data.subjects.filter(s=>s&&typeof s.label==="string"&&Array.isArray(s.exams)&&s.exams.length&&s.exams.every(e=>e&&typeof e.label==="string"&&Array.isArray(e.files)&&e.files.length&&e.files.every(f=>f&&typeof f.path==="string"&&typeof f.label==="string")));
  subject.innerHTML='<option value="">-- Chọn môn học --</option>';
  subjects.forEach((s,i)=>subject.add(new Option(s.label,String(i))));
  if(!subjects.length)throw Error("Danh sách môn học không có mục dữ liệu hợp lệ.");
  $("status").textContent="";
  startBtn.disabled=false;
 }
-function updateLessons(){
+function updateExams(){
  const s=subject.value===""?null:subjects[Number(subject.value)];
- lesson.innerHTML="";
- if(!s){lessonGroup.hidden=true;startBtn.disabled=false;return;}
- if(s.files.length<2){lessonGroup.hidden=true;startBtn.disabled=false;return;}
- lessonGroup.hidden=false;
- lesson.add(new Option("-- Chọn phạm vi --",""));
- s.files.forEach((f,i)=>lesson.add(new Option(f.label,String(i))));
- lesson.add(new Option("Toàn bộ nội dung","all"));
- startBtn.disabled=false;
+ exam.innerHTML='<option value="">-- Chọn kỳ thi --</option>';
+ scope.innerHTML='<option value="">-- Chọn phạm vi --</option>';
+ scopeGroup.hidden=true;
+ exam.hidden=!s;
+ if(!s)return;
+ s.exams.forEach((e,i)=>exam.add(new Option(e.label,String(i))));
 }
-subject.addEventListener("change",updateLessons);
+function updateScopes(){
+ const s=subject.value===""?null:subjects[Number(subject.value)];
+ const e=s&&exam.value!==""?s.exams[Number(exam.value)]:null;
+ scope.innerHTML='<option value="">-- Chọn phạm vi --</option>';
+ if(!e||e.files.length<2){scopeGroup.hidden=true;return;}
+ scopeGroup.hidden=false;
+ e.files.forEach((f,i)=>scope.add(new Option(f.label,String(i))));
+ scope.add(new Option("Toàn bộ nội dung","all"));
+}
+subject.addEventListener("change",updateExams);
+exam.addEventListener("change",updateScopes);
 async function startGame(){
  clearInterval(timer);
  if(subject.value===""){
@@ -558,14 +574,24 @@ async function startGame(){
   $("status").textContent="Không tìm thấy môn học đã chọn. Vui lòng chọn lại.";
   return;
  }
- if(s.files.length>=2&&lesson.value===""){
+ if(exam.value===""){
+  $("status").textContent="Vui lòng chọn kỳ thi trước khi bắt đầu.";
+  exam.focus();
+  return;
+ }
+ const selectedExam=s.exams[Number(exam.value)];
+ if(!selectedExam){
+  $("status").textContent="Không tìm thấy kỳ thi đã chọn. Vui lòng chọn lại.";
+  return;
+ }
+ if(selectedExam.files.length>1&&scope.value===""){
   $("status").textContent="Vui lòng chọn phạm vi trước khi bắt đầu.";
-  lesson.focus();
+  scope.focus();
   return;
  }
  $("status").textContent="Đang tải câu hỏi…";
  try{
-  const files=s.files.length<2?s.files:(lesson.value==="all"?s.files:[s.files[Number(lesson.value)]]);
+  const files=selectedExam.files.length===1?selectedExam.files:(scope.value==="all"?selectedExam.files:[selectedExam.files[Number(scope.value)]]);
   const loaded=await Promise.all(files.map(f=>fetch("https://raw.githubusercontent.com/vm-khoi/12/main/"+f.path.split("/").map(encodeURIComponent).join("/"),{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("Không tải được "+f.path);return r.json();})));
   const bank=loaded.flat(),mcqs=bank.filter(q=>q.type!=="tf").map(q=>{const opts=shuffle(q.options);return {...q,type:"mcq",options:opts,correctIndex:opts.indexOf(q.correctText)};}),tfs=bank.filter(q=>q.type==="tf").map(q=>{const ids=q.subQuestions.map(s=>s.id);const contents=shuffle(q.subQuestions);return {...q,subQuestions:ids.map((id,i)=>({...contents[i],id}))};});
   questions=shuffle([...shuffle(mcqs),...shuffle(tfs)]);

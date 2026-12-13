@@ -1,0 +1,607 @@
+[
+  {
+    "id": 1,
+    "q": "Sự kiện nào sau đây đánh dấu sự ra đời của nước Việt Nam Dân chủ Cộng hòa?",
+    "options": [
+      "Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập (2/9/1945).",
+      "Đại hội Quốc dân họp tại Tân Trào (8/1945).",
+      "Hội nghị toàn quốc của Đảng họp tại Tân Trào (8/1945).",
+      "Cuộc Tổng tuyển cử bầu Quốc hội khóa I (1/1946)."
+    ],
+    "correctText": "Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập (2/9/1945)."
+  },
+  {
+    "id": 2,
+    "q": "Nguyên tắc quan trọng nhất của Việt Nam trong việc kí kết Hiệp định Sơ bộ (6-3-1946) và Hiệp định Giơnevơ về Đông Dương (21-7-1954) là",
+    "options": [
+      "phân hóa và cô lập cao độ kẻ thù.",
+      "đảm bảo giành thắng lợi từng bước.",
+      "giữ vững vai trò lãnh đạo của Đảng.",
+      "không vi phạm chủ quyền dân tộc."
+    ],
+    "correctText": "không vi phạm chủ quyền dân tộc."
+  },
+  {
+    "id": 3,
+    "q": "Trong thời kì 1954-1975, phong trào nào là mốc đánh dấu bước phát triển của cách mạng ở miền Nam Việt Nam từ thế giữ gìn lực lượng sang thế tiến công?",
+    "options": [
+      "“Đồng khởi”.",
+      "Phá “ấp chiến lược”.",
+      "“Thi đua Ấp Bắc, giết giặc lập công”.",
+      "“Tìm Mỹ mà đánh, lùng ngụy mà diệt”."
+    ],
+    "correctText": "“Đồng khởi”."
+  },
+  {
+    "id": 4,
+    "q": "Cuộc chiến đấu ở các đô thị phía Bắc vĩ tuyến 16 có ý nghĩa như thế nào đối với cuộc kháng chiến chống thực dân Pháp?",
+    "options": [
+      "Giải phóng hoàn toàn các đô thị lớn ở phía Bắc vĩ tuyến 16.",
+      "Làm phá sản hoàn toàn kế hoạch “đánh nhanh, thắng nhanh” của thực dân Pháp.",
+      "Tạo điều kiện để cơ quan đầu não kháng chiến rút lui an toàn lên căn cứ địa Việt Bắc.",
+      "Buộc thực dân Pháp phải ký hiệp định đình chiến và rút quân khỏi Việt Nam."
+    ],
+    "correctText": "Tạo điều kiện để cơ quan đầu não kháng chiến rút lui an toàn lên căn cứ địa Việt Bắc."
+  },
+  {
+    "id": 5,
+    "q": "Hiệp định Paris về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam được kí kết trong bối cảnh nào sau đây?",
+    "options": [
+      "Mỹ đã chấm dứt hoàn toàn mọi hoạt động quân sự tại Việt Nam.",
+      "Chính quyền Sài Gòn đã mất hoàn toàn khả năng kiểm soát miền Nam.",
+      "Quân dân miền Bắc đánh bại cuộc tập kích chiến lược bằng máy bay B-52 của Mỹ.",
+      "Quân giải phóng đã hoàn thành nhiệm vụ giải phóng miền Nam."
+    ],
+    "correctText": "Quân dân miền Bắc đánh bại cuộc tập kích chiến lược bằng máy bay B-52 của Mỹ."
+  },
+  {
+    "id": 6,
+    "q": "Sự kiện Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập ngày 2/9/1945 có ý nghĩa thế nào đối với lịch sử Việt Nam?",
+    "options": [
+      "Chấm dứt hoàn toàn ách thống trị của thực dân Pháp ở Việt Nam.",
+      "Khẳng định sự ra đời của nước Việt Nam Dân chủ Cộng hòa.",
+      "Hoàn thành nhiệm vụ giải phóng dân tộc trên phạm vi cả nước.",
+      "Đánh dấu thắng lợi hoàn toàn của cuộc cách mạng dân tộc dân chủ."
+    ],
+    "correctText": "Khẳng định sự ra đời của nước Việt Nam Dân chủ Cộng hòa."
+  },
+  {
+    "id": 7,
+    "q": "Nhân tố khách quan nào sau đây góp phần dẫn đến thắng lợi của Cách mạng tháng Tám năm 1945 ở Việt Nam?",
+    "options": [
+      "Sự lãnh đạo đúng đắn, sáng suốt của Đảng Cộng sản Đông Dương.",
+      "Truyền thống yêu nước và tinh thần đoàn kết của nhân dân Việt Nam.",
+      "Quá trình chuẩn bị lực lượng cách mạng lâu dài, chu đáo.",
+      "Thắng lợi của lực lượng Đồng minh trong cuộc chiến tranh chống phát xít."
+    ],
+    "correctText": "Thắng lợi của lực lượng Đồng minh trong cuộc chiến tranh chống phát xít."
+  },
+  {
+    "id": 8,
+    "q": "Phong trào Đồng khởi (1959-1960) có ý nghĩa như thế nào đối với cách mạng miền Nam Việt Nam?",
+    "options": [
+      "Làm phá sản chiến lược “Chiến tranh đặc biệt” của Mỹ.",
+      "Chuyển cách mạng miền Nam từ thế giữ gìn lực lượng sang thế tiến công.",
+      "Buộc Mỹ phải ký Hiệp định Paris về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam.",
+      "Làm thất bại chiến lược “Chiến tranh cục bộ” của Mỹ."
+    ],
+    "correctText": "Chuyển cách mạng miền Nam từ thế giữ gìn lực lượng sang thế tiến công."
+  },
+  {
+    "id": 9,
+    "q": "Khi thực dân Pháp xâm lược Nam Bộ (23/9/1945), Đảng và Chính phủ Việt Nam Dân chủ Cộng hòa đã có hành động nào sau đây?",
+    "options": [
+      "Tiến hành đàm phán khẩn cấp với thực dân Pháp.",
+      "Tố cáo hành động xâm lược của Pháp trước Liên hợp quốc.",
+      "Điều động toàn bộ lực lượng quân đội vào Nam chiến đấu.",
+      "Huy động cả nước chi viện sức người, sức của cho Nam Bộ."
+    ],
+    "correctText": "Huy động cả nước chi viện sức người, sức của cho Nam Bộ."
+  },
+  {
+    "id": 10,
+    "q": "Nội dung nào sau đây phản ánh đúng thuận lợi cơ bản của Việt Nam sau Cách mạng tháng Tám năm 1945?",
+    "options": [
+      "Quân đội các nước Đồng minh kéo vào Việt Nam giải giáp quân Nhật.",
+      "Chính quyền cách mạng được thành lập nhưng còn non trẻ.",
+      "Nhân dân đã giành được quyền làm chủ, tin tưởng và ủng hộ chính quyền cách mạng.",
+      "Thực dân Pháp có âm mưu và hành động trở lại xâm lược Việt Nam."
+    ],
+    "correctText": "Nhân dân đã giành được quyền làm chủ, tin tưởng và ủng hộ chính quyền cách mạng."
+  },
+  {
+    "id": 11,
+    "q": "Cuộc kháng chiến chống Pháp của nhân dân Việt Nam (1945-1954) diễn ra trong bối cảnh nào?",
+    "options": [
+      "Chế độ xã hội chủ nghĩa ở Liên Xô khủng hoảng sâu sắc.",
+      "Nguy cơ chiến tranh thế giới đe dọa toàn nhân loại.",
+      "Quan hệ quốc tế bị chi phối bởi trật tự hai cực I-an-ta.",
+      "Trật tự thế giới đa cực đang trong giai đoạn hình thành."
+    ],
+    "correctText": "Quan hệ quốc tế bị chi phối bởi trật tự hai cực I-an-ta."
+  },
+  {
+    "id": 12,
+    "q": "Đảng, Chính phủ và Chủ tịch Hồ Chí Minh quyết định phát động cuộc kháng chiến toàn quốc chống thực dân Pháp xâm lược (19/12/1946) là do",
+    "options": [
+      "quá trình chuẩn bị lực lượng của Việt Nam cho cuộc kháng chiến đã hoàn tất.",
+      "Pháp ráo riết chuẩn bị lực lượng quân sự để tiến hành xâm lược Việt Nam.",
+      "Việt Nam không thể tiếp tục sử dụng biện pháp hòa hoãn với Pháp được nữa.",
+      "Việt Nam đã tranh thủ được sự ủng hộ của Liên Xô và một số nước khác."
+    ],
+    "correctText": "Việt Nam không thể tiếp tục sử dụng biện pháp hòa hoãn với Pháp được nữa."
+  },
+  {
+    "id": 13,
+    "q": "Trong Cách mạng tháng Tám (1945), khởi nghĩa thắng lợi ở địa phương nào đã có tác động lớn đến các địa phương khác?",
+    "options": [
+      "Bắc Giang.",
+      "Hà Tĩnh.",
+      "Quảng Nam.",
+      "Huế."
+    ],
+    "correctText": "Quảng Nam."
+  },
+  {
+    "id": 14,
+    "q": "Dồn dân lập “ấp chiến lược” là thủ đoạn cơ bản, được coi là “xương sống” của chiến lược chiến tranh nào của Mỹ ở miền Nam Việt Nam?",
+    "options": [
+      "Chiến tranh đặc biệt.",
+      "Chiến tranh cục bộ.",
+      "Việt Nam hóa chiến tranh.",
+      "Chiến tranh phá hoại miền Bắc."
+    ],
+    "correctText": "Chiến tranh đặc biệt."
+  },
+  {
+    "id": 15,
+    "q": "Ý nào sau đây là một trong những kết quả quan trọng của Chiến dịch Biên giới thu - đông năm 1950?",
+    "options": [
+      "Làm phá sản hoàn toàn Kế hoạch Navarre của thực dân Pháp.",
+      "Giành quyền chủ động trên chiến trường chính Bắc Bộ.",
+      "Buộc thực dân Pháp phải ký Hiệp định Sơ bộ.",
+      "Giải phóng một vùng biên giới rộng lớn, khai thông đường liên lạc quốc tế."
+    ],
+    "correctText": "Giải phóng một vùng biên giới rộng lớn, khai thông đường liên lạc quốc tế."
+  },
+  {
+    "id": 16,
+    "q": "Bài học kinh nghiệm nổi bật về nghệ thuật lãnh đạo của Đảng trong Cách mạng tháng Tám năm 1945 là",
+    "options": [
+      "chỉ sử dụng đấu tranh ngoại giao.",
+      "chủ động tạo thời cơ và kịp thời chớp thời cơ.",
+      "tránh tập hợp các lực lượng xã hội khác nhau.",
+      "chỉ tiến hành khởi nghĩa ở các đô thị lớn."
+    ],
+    "correctText": "chủ động tạo thời cơ và kịp thời chớp thời cơ."
+  },
+  {
+    "id": 17,
+    "q": "Việc kí Hiệp định Paris năm 1973 đã tác động như thế nào đến so sánh lực lượng trên chiến trường miền Nam Việt Nam?",
+    "options": [
+      "Làm cho chính quyền Sài Gòn nhanh chóng sụp đổ.",
+      "Chấm dứt hoàn toàn nguồn viện trợ của Mỹ cho chính quyền Sài Gòn.",
+      "Tạo điều kiện để đất nước thống nhất về mặt nhà nước.",
+      "Buộc Mỹ rút hết quân về nước, tạo sự thay đổi có lợi cho cách mạng miền Nam."
+    ],
+    "correctText": "Buộc Mỹ rút hết quân về nước, tạo sự thay đổi có lợi cho cách mạng miền Nam."
+  },
+  {
+    "id": 18,
+    "q": "Đại hội quốc dân họp ở Tân Trào (16 - 17/8/1945) đã lập Ủy ban dân tộc giải phóng Việt Nam do ai làm Chủ tịch?",
+    "options": [
+      "Trường Chinh.",
+      "Võ Nguyên Giáp.",
+      "Phạm Văn Đồng.",
+      "Hồ Chí Minh."
+    ],
+    "correctText": "Hồ Chí Minh."
+  },
+  {
+    "id": 19,
+    "q": "Chiến dịch nào là chiến dịch tiến công lớn đầu tiên của bộ đội chủ lực Việt Nam trong cuộc kháng chiến chống thực dân Pháp?",
+    "options": [
+      "Chiến dịch Việt Bắc thu - đông năm 1947.",
+      "Chiến dịch Biên giới thu - đông năm 1950.",
+      "Chiến dịch Trung du năm 1950-1951.",
+      "Chiến dịch Điện Biên Phủ năm 1954."
+    ],
+    "correctText": "Chiến dịch Biên giới thu - đông năm 1950."
+  },
+  {
+    "id": 20,
+    "q": "Cuộc kháng chiến chống Mỹ, cứu nước (1954-1975) có điểm mới nào sau đây so với cuộc kháng chiến chống Pháp (1945-1954)?",
+    "options": [
+      "Tiến hành đồng thời nhiệm vụ kháng chiến và xây dựng đất nước.",
+      "Diễn ra lâu dài, gian khổ và kết thúc bằng hiệp định hòa bình.",
+      "Phản ánh sâu sắc mâu thuẫn Đông - Tây và tình trạng chiến tranh lạnh.",
+      "Có sự kết hợp giữa chiến tranh với khởi nghĩa trong cách mạng."
+    ],
+    "correctText": "Phản ánh sâu sắc mâu thuẫn Đông - Tây và tình trạng chiến tranh lạnh."
+  },
+  {
+    "id": 21,
+    "q": "Trong chiến lược “Chiến tranh cục bộ” (1965-1968), Mỹ sử dụng lực lượng quân sự nào làm nòng cốt trên chiến trường miền Nam Việt Nam?",
+    "options": [
+      "Quân Mỹ, quân đồng minh của Mỹ và quân đội Sài Gòn.",
+      "Quân Mỹ phối hợp với quân đội Sài Gòn và cố vấn quân sự.",
+      "Quân Pháp phối hợp với quân đội Sài Gòn và cố vấn Mỹ.",
+      "Quân đội Sài Gòn phối hợp với lực lượng cố vấn quân sự Mỹ"
+    ],
+    "correctText": "Quân Mỹ, quân đồng minh của Mỹ và quân đội Sài Gòn."
+  },
+  {
+    "id": 22,
+    "q": "Trong Cách mạng tháng Tám (1945), khởi nghĩa thắng lợi ở địa phương nào đã tác động lớn đến các địa phương khác?",
+    "options": [
+      "Bắc Giang.",
+      "Hà Tĩnh.",
+      "Quảng Nam.",
+      "Sài Gòn."
+    ],
+    "correctText": "Quảng Nam."
+  },
+  {
+    "id": 23,
+    "q": "Điểm nào sau đây là khó khăn của Việt Nam sau Cách mạng tháng Tám năm 1945?",
+    "options": [
+      "Trên đất nước còn khoảng sáu vạn quân Nhật chờ giải giáp.",
+      "Hệ thống xã hội chủ nghĩa đang hình thành.",
+      "Phong trào giải phóng dân tộc dâng cao ở các nước thuộc địa.",
+      "Nhân dân đã giành quyền làm chủ và đồng lòng ủng hộ cách mạng."
+    ],
+    "correctText": "Trên đất nước còn khoảng sáu vạn quân Nhật chờ giải giáp."
+  },
+  {
+    "id": 24,
+    "q": "Việc vua Bảo Đại tuyên bố thoái vị ngày 30/8/1945 có ý nghĩa như thế nào đối với tiến trình Cách mạng tháng Tám năm 1945 ở Việt Nam?",
+    "options": [
+      "Đánh dấu sự sụp đổ hoàn toàn của chế độ phong kiến Việt Nam.",
+      "Đánh dấu sự kết thúc hoàn toàn ách thống trị của thực dân Pháp.",
+      "Khẳng định sự ra đời của nước Việt Nam Dân chủ Cộng hòa.",
+      "Đánh dấu thắng lợi hoàn toàn của cuộc kháng chiến chống ngoại xâm."
+    ],
+    "correctText": "Đánh dấu sự sụp đổ hoàn toàn của chế độ phong kiến Việt Nam."
+  },
+  {
+    "id": 25,
+    "q": "Một trong những bài học kinh nghiệm rút ra từ thắng lợi của Cách mạng tháng Tám năm 1945 có thể vận dụng trong sự nghiệp xây dựng và bảo vệ Tổ quốc Việt Nam hiện nay là",
+    "options": [
+      "xây dựng lực lượng vũ trang nhân dân là nhiệm vụ hàng đầu.",
+      "tăng cường liên minh chiến đấu giữa ba nước Đông Dương.",
+      "kết hợp đấu tranh quân sự với đấu tranh chính trị, ngoại giao.",
+      "kết hợp sức mạnh của dân tộc với sức mạnh của thời đại."
+    ],
+    "correctText": "kết hợp sức mạnh của dân tộc với sức mạnh của thời đại."
+  },
+  {
+    "id": 26,
+    "q": "Thắng lợi của Cách mạng tháng Tám ở Việt Nam năm 1945 góp phần",
+    "options": [
+      "làm cho hệ thống thuộc địa của chủ nghĩa xã hội trên toàn cầu bị suy yếu.",
+      "chọc thủng khâu quan trọng nhất trong hệ thống thuộc địa của chủ nghĩa đế quốc.",
+      "khiến cho chiến lược toàn cầu của Mỹ ở khu vực Đông Nam Á bị đảo lộn.",
+      "chứng tỏ sự lãnh đạo đúng đắn và sáng suốt của Đảng Cộng sản Việt Nam."
+    ],
+    "correctText": "chọc thủng khâu quan trọng nhất trong hệ thống thuộc địa của chủ nghĩa đế quốc."
+  },
+  {
+    "id": 27,
+    "q": "Tháng 2/1951, Đại hội đại biểu lần thứ II của Đảng đã quyết định nội dung nào sau đây?",
+    "options": [
+      "Thành lập Mặt trận Liên hiệp quốc dân Việt Nam.",
+      "Thông qua Luật Cải cách ruộng đất.",
+      "Đưa Đảng ra hoạt động công khai với tên mới là Đảng Lao động Việt Nam.",
+      "Phát động cuộc vận động sản xuất và tiết kiệm."
+    ],
+    "correctText": "Đưa Đảng ra hoạt động công khai với tên mới là Đảng Lao động Việt Nam."
+  },
+  {
+    "id": 28,
+    "q": "Mặt trận nào được thành lập trên cơ sở hợp nhất Mặt trận Việt Minh và Hội Liên Việt?",
+    "options": [
+      "Mặt trận Dân chủ Đông Dương.",
+      "Mặt trận Thống nhất dân tộc phản đế Đông Dương.",
+      "Mặt trận Liên Việt.",
+      "Mặt trận Dân tộc giải phóng miền Nam Việt Nam."
+    ],
+    "correctText": "Mặt trận Liên Việt."
+  },
+  {
+    "id": 29,
+    "q": "Thực tiễn 30 năm chiến tranh cách mạng Việt Nam (1945 - 1975) cho thấy: Hậu phương của chiến tranh nhân dân",
+    "options": [
+      "không thể phân biệt rạch ròi với tiền tuyến chỉ bằng yếu tố không gian.",
+      "ở phía sau và phân biệt rạch ròi với tiền tuyến bằng yếu tố không gian.",
+      "luôn ở phía sau và bảo đảm cung cấp sức người, sức của cho tiền tuyến.",
+      "là đối xứng của tiền tuyến, thực hiện nhiệm vụ chi viện cho tiền tuyến."
+    ],
+    "correctText": "không thể phân biệt rạch ròi với tiền tuyến chỉ bằng yếu tố không gian."
+  },
+  {
+    "id": 30,
+    "q": "Mục tiêu cơ bản của Kế hoạch 5 năm lần thứ nhất (1961-1965) ở miền Bắc Việt Nam là gì?",
+    "options": [
+      "Hoàn thành cải cách ruộng đất.",
+      "Đánh bại chiến tranh phá hoại của Mỹ.",
+      "Chi viện trực tiếp cho chiến trường miền Nam bằng lực lượng vũ trang.",
+      "Xây dựng bước đầu cơ sở vật chất - kĩ thuật của chủ nghĩa xã hội."
+    ],
+    "correctText": "Xây dựng bước đầu cơ sở vật chất - kĩ thuật của chủ nghĩa xã hội."
+  },
+  {
+    "id": 31,
+    "q": "Đêm 22 rạng sáng 23/9/1945, thực dân Pháp có hành động nào dưới đây, mở đầu cuộc chiến tranh xâm lược Việt Nam lần thứ hai?",
+    "options": [
+      "Xả súng vào cuộc mít tinh chào mừng “Ngày Độc lập” của nhân dân Sài Gòn.",
+      "Đánh úp trụ sở Ủy ban hành chính Nam Bộ và cơ quan tự vệ thành phố Sài Gòn.",
+      "Gửi tối hậu thư cho Chính phủ Việt Nam Dân chủ Cộng hòa.",
+      "Tấn công lực lượng ta ở các đô thị phía Bắc vĩ tuyến 16."
+    ],
+    "correctText": "Đánh úp trụ sở Ủy ban hành chính Nam Bộ và cơ quan tự vệ thành phố Sài Gòn."
+  },
+  {
+    "id": 32,
+    "q": "Việc thành lập Ủy ban Khởi nghĩa toàn quốc và ban bố “Quân lệnh số 1” (ngày 13/8/1945) thể hiện điều gì trong quá trình chuẩn bị Tổng khởi nghĩa tháng Tám năm 1945?",
+    "options": [
+      "Quân Đồng minh đã vào Đông Dương để giải giáp quân Nhật.",
+      "Đảng chủ động nắm bắt thời cơ, kịp thời phát lệnh Tổng khởi nghĩa trong cả nước.",
+      "Chính phủ Trần Trọng Kim đã tự nguyện trao chính quyền cho Việt Minh.",
+      "Tổng khởi nghĩa đã giành thắng lợi hoàn toàn trên phạm vi cả nước."
+    ],
+    "correctText": "Đảng chủ động nắm bắt thời cơ, kịp thời phát lệnh Tổng khởi nghĩa trong cả nước."
+  },
+  {
+    "id": 33,
+    "q": "Vì sao Cách mạng tháng Tám năm 1945 ở Việt Nam được đánh giá là một cuộc cách mạng ít đổ máu?",
+    "options": [
+      "Vì quân Nhật chủ động trao trả chính quyền cho nhân dân Việt Nam.",
+      "Vì cách mạng nhận được sự hỗ trợ quân sự trực tiếp từ quân Đồng minh.",
+      "Vì Đảng đã kịp thời chớp thời cơ, phát huy sức mạnh đoàn kết toàn dân.",
+      "Vì lực lượng cách mạng chỉ tập trung đấu tranh tại các đô thị lớn."
+    ],
+    "correctText": "Vì Đảng đã kịp thời chớp thời cơ, phát huy sức mạnh đoàn kết toàn dân."
+  },
+  {
+    "id": 34,
+    "q": "Chiến dịch Việt Bắc thu - đông năm 1947 kết thúc thắng lợi có ý nghĩa gì?",
+    "options": [
+      "Làm thất bại hoàn toàn chiến lược “đánh nhanh, thắng nhanh” của Pháp.",
+      "Giải phóng khu vực biên giới Việt - Trung, mở đường liên lạc quốc tế.",
+      "Làm phá sản bước đầu Kế hoạch Navarre của thực dân Pháp.",
+      "Buộc Pháp phải kí Hiệp định Genève và rút quân về nước."
+    ],
+    "correctText": "Làm thất bại hoàn toàn chiến lược “đánh nhanh, thắng nhanh” của Pháp."
+  },
+  {
+    "id": 35,
+    "q": "Mục đích của Mỹ khi dựng lên chính quyền Ngô Đình Diệm ở miền Nam Việt Nam sau Hiệp định Genève là gì?",
+    "options": [
+      "Hỗ trợ Việt Nam tổ chức tổng tuyển cử để thống nhất đất nước.",
+      "Giúp nhân dân miền Nam xây dựng chế độ xã hội chủ nghĩa.",
+      "Biến miền Nam thành thuộc địa kiểu mới và căn cứ quân sự của Mỹ.",
+      "Rút quân khỏi Đông Dương, trao trả độc lập cho Việt Nam."
+    ],
+    "correctText": "Biến miền Nam thành thuộc địa kiểu mới và căn cứ quân sự của Mỹ."
+  },
+  {
+    "id": 36,
+    "q": "Hiệp định Sơ bộ ngày 06/3/1946 được kí kết trong bối cảnh nào?",
+    "options": [
+      "Pháp đã công nhận Việt Nam là quốc gia độc lập hoàn toàn.",
+      "Pháp và Trung Hoa Dân quốc kí Hiệp ước Hoa - Pháp.",
+      "Cuộc kháng chiến toàn quốc đã kết thúc.",
+      "Quân Pháp đã rút khỏi miền Bắc Việt Nam."
+    ],
+    "correctText": "Pháp và Trung Hoa Dân quốc kí Hiệp ước Hoa - Pháp."
+  },
+  {
+    "id": 37,
+    "q": "Trong chiến lược “Chiến tranh đặc biệt” (1961-1965), Mỹ sử dụng lực lượng quân sự nào làm nòng cốt ở miền Nam Việt Nam?",
+    "options": [
+      "Quân đội Mỹ trực tiếp tham chiến trên chiến trường.",
+      "Quân đội Mỹ, quân đồng minh và quân đội Sài Gòn.",
+      "Quân đội Sài Gòn dưới sự chỉ huy của cố vấn Mỹ.",
+      "Quân đội Sài Gòn phối hợp với lực lượng quân sự Mỹ."
+    ],
+    "correctText": "Quân đội Sài Gòn dưới sự chỉ huy của cố vấn Mỹ."
+  },
+  {
+    "id": 38,
+    "q": "Kế hoạch Navarre được thực dân Pháp đề ra năm 1953 nhằm",
+    "options": [
+      "giành thắng lợi quân sự quyết định trong vòng 18 tháng.",
+      "mở rộng chiến tranh ra toàn bộ Đông Nam Á.",
+      "đưa quân Pháp rút khỏi Đông Dương ngay lập tức.",
+      "thiết lập chính quyền mới ở miền Bắc."
+    ],
+    "correctText": "giành thắng lợi quân sự quyết định trong vòng 18 tháng."
+  },
+  {
+    "id": 39,
+    "q": "Điểm giống nhau về ý nghĩa giữa cuộc Tổng tiến công và nổi dậy Xuân 1975 và Chiến dịch Điện Biên Phủ năm 1954 ở Việt Nam là",
+    "options": [
+      "buộc kẻ thù phải kí hiệp định chấm dứt chiến tranh.",
+      "sử dụng chiến thuật đánh nhanh, thắng nhanh.",
+      "đưa đến thắng lợi cuối cùng một cuộc kháng chiến.",
+      "đánh dấu bước ngoặt quyết định của cuộc kháng chiến."
+    ],
+    "correctText": "đưa đến thắng lợi cuối cùng một cuộc kháng chiến."
+  },
+  {
+    "id": 40,
+    "q": "Một trong những nội dung cơ bản của đường lối kháng chiến chống thực dân Pháp (1945-1954) là",
+    "options": [
+      "đoàn kết toàn dân trong đấu tranh chính trị.",
+      "thực hiện chủ trương “vườn không nhà trống”.",
+      "tiến hành cuộc kháng chiến toàn dân.",
+      "tập trung lực lượng đánh nhanh, thắng nhanh."
+    ],
+    "correctText": "tiến hành cuộc kháng chiến toàn dân."
+  },
+  {
+    "id": 41,
+    "q": "Thắng lợi quân sự nào tạo cơ sở quan trọng để đi đến kí kết hiệp định Geneve năm 1954?",
+    "options": [
+      "Chiến dịch Việt Bắc thu - đông.",
+      "Chiến dịch biên giới thu - đông.",
+      "Chiến dịch Điện Biên Phủ.",
+      "Chiến dịch Hòa Bình."
+    ],
+    "correctText": "Chiến dịch Điện Biên Phủ."
+  },
+  {
+    "id": 42,
+    "q": "Ngày 15/8/1945, sự kiện nào dưới đây diễn ra, tạo điều kiện khách quan thuận lợi cho Tổng khởi nghĩa ở Việt Nam?",
+    "options": [
+      "Mỹ ném bom nguyên tử xuống thành phố Hiroshima.",
+      "Hồng quân Liên Xô tấn công đạo quân Quan Đông của Nhật Bản.",
+      "Nhật Bản tuyên bố đầu hàng Đồng minh không điều kiện.",
+      "Hội nghị Potsdam bế mạc."
+    ],
+    "correctText": "Nhật Bản tuyên bố đầu hàng Đồng minh không điều kiện."
+  },
+  {
+    "id": 43,
+    "q": "Thắng lợi nào buộc Mỹ phải chấm dứt không điều kiện chiến tranh phá hoại miền Bắc lần thứ nhất và chấp nhận đàm phán ở Paris?",
+    "options": [
+      "Chiến thắng Bình Giã.",
+      "Tổng tiến công và nổi dậy Xuân Mậu Thân 1968.",
+      "Chiến thắng Phước Long.",
+      "Chiến dịch Tây Nguyên"
+    ],
+    "correctText": "Tổng tiến công và nổi dậy Xuân Mậu Thân 1968."
+  },
+  {
+    "id": 44,
+    "q": "Thắng lợi của cuộc kháng chiến chống thực dân Pháp (1945-1954) có ý nghĩa quốc tế như thế nào?",
+    "options": [
+      "Làm sụp đổ hoàn toàn hệ thống thuộc địa của chủ nghĩa đế quốc.",
+      "Cổ vũ phong trào giải phóng dân tộc ở châu Á, châu Phi và khu vực Mỹ La-tinh.",
+      "Đưa chủ nghĩa xã hội trở thành hệ thống duy nhất trên thế giới.",
+      "Chấm dứt hoàn toàn chủ nghĩa thực dân trên phạm vi toàn cầu."
+    ],
+    "correctText": "Cổ vũ phong trào giải phóng dân tộc ở châu Á, châu Phi và khu vực Mỹ La-tinh."
+  },
+  {
+    "id": 45,
+    "q": "Cuôc chiêń đấu của quân dân Hà Nội (từ ngày 19 - 12 - 1946 đến ngày 17 - 2 - 1947) đã",
+    "options": [
+      "đẩy quân Pháp rơi vào tình thế phòng ngự bị động.",
+      "tiêu diệt được một bộ phận sinh lực của quân Pháp.",
+      "giải phóng được một địa bàn chiến lược quan trọng.",
+      "buộc thực dân Pháp phải chuyển sang đánh lâu dài."
+    ],
+    "correctText": "buộc thực dân Pháp phải chuyển sang đánh lâu dài."
+  },
+  {
+    "id": 46,
+    "q": "Nhiệm vụ nổi bật của cách mạng miền Nam Việt Nam trong giai đoạn 1954-1960 là gì?",
+    "options": [
+      "Tiến hành đấu tranh vũ trang, đánh bại các chiến lược chiến tranh của Mỹ.",
+      "Đấu tranh đòi thi hành Hiệp định Genève, giữ gìn và phát triển lực lượng.",
+      "Kết hợp đấu tranh quân sự với đấu tranh ngoại giao, buộc Mỹ rút quân về nước.",
+      "Tiến hành đồng khởi trên toàn miền Nam, thành lập chính quyền cách mạng."
+    ],
+    "correctText": "Đấu tranh đòi thi hành Hiệp định Genève, giữ gìn và phát triển lực lượng."
+  },
+  {
+    "id": 47,
+    "q": "Hội nghị lần thứ 15 Ban Chấp hành Trung ương Đảng (01/1959) đã quyết định",
+    "options": [
+      "chuyển cách mạng miền Nam sang đấu tranh hòa bình hợp pháp.",
+      "tiến hành Tổng tiến công và nổi dậy trên toàn miền Nam.",
+      "thành lập Mặt trận Dân tộc Giải phóng miền Nam Việt Nam.",
+      "để nhân dân miền Nam sử dụng bạo lực cách mạng chống Mỹ - Diệm."
+    ],
+    "correctText": "để nhân dân miền Nam sử dụng bạo lực cách mạng chống Mỹ - Diệm."
+  },
+  {
+    "id": 48,
+    "q": "Sự kiện nào đánh dấu Chiến dịch Hồ Chí Minh toàn thắng?",
+    "options": [
+      "Quân ta tiêu diệt căn cứ Phan Rang và Xuân Lộc.",
+      "Năm cánh quân đồng loạt tiến vào trung tâm thành phố Sài Gòn.",
+      "Lá cờ cách mạng tung bay trên nóc Dinh Độc Lập lúc 11 giờ 30 phút ngày 30/4/1975.",
+      "Toàn bộ miền Nam cùng các đảo và quần đảo được giải phóng ngày 2/5/1975."
+    ],
+    "correctText": "Lá cờ cách mạng tung bay trên nóc Dinh Độc Lập lúc 11 giờ 30 phút ngày 30/4/1975."
+  },
+  {
+    "id": 49,
+    "q": "Cuộc Tiến công chiến lược Đông - Xuân 1953-1954 ở Việt Nam không có ý nghĩa nào sau đây?",
+    "options": [
+      "Giáng đòn quyết định vào ý chí xâm lược của thực dân Pháp.",
+      "Bước đầu làm phá sản kế hoạch Nava của thực dân Pháp.",
+      "Khẳng định sự lãnh đạo đúng đắn, sáng suốt của Đảng.",
+      "Tạo điều kiện cho chiến dịch Điện Biên Phủ thắng lợi."
+    ],
+    "correctText": "Giáng đòn quyết định vào ý chí xâm lược của thực dân Pháp."
+  },
+  {
+    "id": 50,
+    "q": "Đại hội quốc dân họp ở Tân Trào (16 - 17/8/1945) đã quyết định vấn đề nào sau đây?",
+    "options": [
+      "Thành lập Ủy ban quân sự Bắc Kì.",
+      "Thành lập Ủy ban dân tộc giải phóng Việt Nam.",
+      "Thành lập Ủy ban lâm thời Khu giải phóng.",
+      "Thành lập Ủy ban Khởi nghĩa Toàn quốc."
+    ],
+    "correctText": "Thành lập Ủy ban dân tộc giải phóng Việt Nam."
+  },
+  {
+    "id": 51,
+    "q": "Thắng lợi của cuộc Tổng tiến công và nổi dậy Xuân năm 1975 được đánh dấu bằng sự kiện nào sau đây?",
+    "options": [
+      "Hiệp định Paris về chấm dứt chiến tranh được kí kết.",
+      "Chiến dịch Tây Nguyên kết thúc thắng lợi.",
+      "Quân đội Sài Gòn thất bại trong chiến dịch Tây Nguyên.",
+      "Chiến dịch Hồ Chí Minh kết thúc thắng lợi."
+    ],
+    "correctText": "Chiến dịch Hồ Chí Minh kết thúc thắng lợi."
+  },
+  {
+    "id": 52,
+    "q": "Sau khi dựng lên sự kiện “Vịnh Bắc Bộ” (8/1964), Mỹ đã có hành động nào sau đây?",
+    "options": [
+      "Mở rộng chiến tranh phá hoại miền Bắc bằng không quân và hải quân.",
+      "Kí Hiệp định Paris, chấm dứt chiến tranh tại Việt Nam.",
+      "Triển khai chiến lược “Việt Nam hóa chiến tranh” trên toàn miền Nam.",
+      "Tuyên bố ngừng ném bom miền Bắc vô điều kiện."
+    ],
+    "correctText": "Mở rộng chiến tranh phá hoại miền Bắc bằng không quân và hải quân."
+  },
+  {
+    "id": 53,
+    "q": "Nét nổi bật trong nghệ thuật chỉ đạo cuộc Tổng tiến công và nổi dậy Xuân 1975 của Đảng Lao động Việt Nam là",
+    "options": [
+      "kết hợp tiến công quân sự với nổi dậy của các lực lượng vũ trang.",
+      "bám sát tình hình, ra quyết định chính xác, linh hoạt, đúng thời cơ.",
+      "kết hợp tiến công và nổi dậy thần tốc, táo bạo, bất ngờ, chắc thắng.",
+      "quyết định tổng công kích, tạo thời cơ để tổng khởi nghĩa thắng lợi."
+    ],
+    "correctText": "kết hợp tiến công và nổi dậy thần tốc, táo bạo, bất ngờ, chắc thắng."
+  },
+  {
+    "id": 54,
+    "q": "Điều khoản nào của Hiệp định Pari năm 1973 có ý nghĩa quyết định đối với sự phát triển của cuộc kháng chiến chống Mĩ, cứu nước?",
+    "options": [
+      "Hai bên ngừng bắn và giữ nguyên vị trí ở miền Nam.",
+      "Nhân dân miền Nam tự quyết định tương lai chính trị.",
+      "Các bên thừa nhận thực tế ở miền Nam có hai chính quyền.",
+      "Hoa Kì rút hết quân viễn chinh và quân các nước đồng minh."
+    ],
+    "correctText": "Hoa Kì rút hết quân viễn chinh và quân các nước đồng minh."
+  },
+  {
+    "id": 55,
+    "q": "Chiến thắng Điện Biên Phủ (1954) và thắng lợi của trận “Điện Biên Phủ trên không” (1972) ở Việt Nam đều cho thấy",
+    "options": [
+      "giá trị của trận quyết chiến chiến lược đánh dấu kháng chiến kết thúc thắng lợi.",
+      "vai trò quyết định của mặt trận quân sự trong mối quan hệ với chính trị và ngoại giao.",
+      "ý nghĩa chiến lược của trận phản công lớn nhất trong cuộc chiến tranh bảo vệ Tổ quốc.",
+      "sức mạnh của quân chủ lực khi tấn công vào tổ chức phòng ngự mạnh của đối phương."
+    ],
+    "correctText": "vai trò quyết định của mặt trận quân sự trong mối quan hệ với chính trị và ngoại giao."
+  }
+]
