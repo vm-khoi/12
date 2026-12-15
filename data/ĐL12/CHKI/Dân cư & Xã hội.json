@@ -1,0 +1,696 @@
+[
+  {
+    "id": 1,
+    "q": "Thế mạnh của nguồn lao động nước ta hiện nay là",
+    "options": [
+      "nguồn lao động dồi dào.",
+      "tác phong công nghiệp.",
+      "trình độ chuyên môn cao.",
+      "phân bố khá đồng đều."
+    ],
+    "correctText": "nguồn lao động dồi dào.",
+    "explanation": {
+      "text": "Thế mạnh của nguồn lao động nước ta hiện nay là nguồn lao động dồi dào; người lao động cần cù, sáng tạo, có nhiều kinh nghiệm trong sản xuất và chất lượng nguồn lao động ngày càng được nâng cao."
+    }
+  },
+  {
+    "id": 2,
+    "q": "Loại hình đô thị nào sau đây ở nước ta mới xuất hiện cùng với sự mở rộng quy mô đô thị nhằm giảm tải cho đô thị trung tâm?",
+    "options": [
+      "Đô thị sinh thái.",
+      "Đô thị công nghiệp.",
+      "Đô thị vệ tinh.",
+      "Đô thị du lịch."
+    ],
+    "correctText": "Đô thị vệ tinh."
+  },
+  {
+    "id": 3,
+    "q": "Nguồn lao động nước ta dồi dào là điều kiện thuận lợi để",
+    "options": [
+      "phát triển các ngành công nghiệp nhẹ.",
+      "đào tạo ngành nghề cho người lao động.",
+      "dễ tiếp thu khoa học và công nghệ cao.",
+      "xuất khẩu lao động và thu ngoại tệ lớn."
+    ],
+    "correctText": "phát triển các ngành công nghiệp nhẹ.",
+    "explanation": {
+      "text": "Nguồn lao động nước ta dồi dào nhưng chất lượng lao động thấp (chủ yếu là lao động phổ thông) -> Là điều kiện thuận lợi phát triển những ngành công nghiệp nhẹ cần nhiều lao động. Ví dụ: Công nghiệp chế biến, da giày,…"
+    }
+  },
+  {
+    "id": 4,
+    "q": "Dân số đông và tăng nhanh là cơ hội để nước ta",
+    "options": [
+      "phát triển ngành nông nghiệp.",
+      "cải thiện đời sống người dân.",
+      "khai thác hiệu quả tài nguyên.",
+      "mở rộng thị trường tiêu thụ."
+    ],
+    "correctText": "mở rộng thị trường tiêu thụ.",
+    "explanation": {
+      "text": "Dân số đông và tăng nhanh -> Nhu cầu tiêu dùng nội địa ngày càng tăng -> Kích thích sản xuất công nghiệp, các loại hình dịch vụ từ đó thúc đẩy mở rộng thị trường tiêu thụ."
+    }
+  },
+  {
+    "id": 5,
+    "q": "Cơ cấu lao động theo thành thị và nông thôn có sự thay đổi theo hướng",
+    "options": [
+      "tỉ trọng lao động ở thành thị giảm",
+      "tỉ trọng nông thôn, thành thị giảm.",
+      "tỉ trọng lao động ở thành thị tăng",
+      "tỉ trọng nông thôn, thành thị tăng."
+    ],
+    "correctText": "tỉ trọng lao động ở thành thị tăng",
+    "explanation": {
+      "text": "Cơ cấu lao động theo thành thị và nông thôn có sự thay đổi theo hướng giảm tỉ trọng lao động nông thôn và tăng tỉ trọng lao động khu vực thành thị."
+    }
+  },
+  {
+    "id": 6,
+    "q": "Trong điều kiện phát triển kinh tế - xã hội của nước ta hiện nay, lực lượng lao động tăng thêm hơn 1 triệu người mỗi năm đã gây nhiều khó khăn, nhất là trong vấn đề",
+    "options": [
+      "chuyển dịch cơ cấu lao động.",
+      "tiếp thu công nghệ hiện đại.",
+      "thu hút vốn đầu tư nước ngoài.",
+      "sắp xếp công ăn việc làm."
+    ],
+    "correctText": "sắp xếp công ăn việc làm.",
+    "explanation": {
+      "text": "Trong điều kiện phát triển kinh tế - xã hội của nước ta hiện nay, lực lượng lao động tăng thêm hơn 1 triệu người mỗi năm đã gây nhiều khó khăn, nhất là trong vấn đề sắp xếp công ăn việc làm trong điều kiện nền kinh tế còn chậm chuyển dịch."
+    }
+  },
+  {
+    "id": 7,
+    "q": "Dân cư phân bố không hợp lí ảnh hưởng đến",
+    "options": [
+      "sử dụng lao động.",
+      "sự gia tăng dân số.",
+      "tốc độ đô thị hóa.",
+      "quy mô của dân số."
+    ],
+    "correctText": "sử dụng lao động.",
+    "explanation": {
+      "text": "Sự phân bố dân cư chưa hợp lí làm giảm ảnh hưởng rất lớn đến việc sử dụng lao động và khai thác các nguồn tài nguyên thiên nhiên."
+    }
+  },
+  {
+    "id": 8,
+    "q": "Hệ thống đô thị của Việt Nam hiện nay được chia thành",
+    "options": [
+      "3 loại.",
+      "4 loại.",
+      "5 loại.",
+      "6 loại."
+    ],
+    "correctText": "4 loại.",
+    "explanation": {
+      "text": "Dựa trên các tiêu chí về vị trí, chức năng, vai trò; quy mô và mật độ dân số; tỉ lệ lao động phi nông nghiệp; trình độ phát triển cơ sở hạ tầng và kiến trúc, cảnh quan, đô thị nước ta được phân thành 4 loại (trước sáp nhập gồm 6 loại): Loại đặc biệt, loại I, loại II và loại III được cơ quan nhà nước có thẩm quyền quyết định công nhận."
+    }
+  },
+  {
+    "id": 9,
+    "q": "Cơ cấu lao động phân theo ngành kinh tế ở nước ta chuyển dịch theo hướng nào sau đây?",
+    "options": [
+      "Giảm khu vực I, tăng khu vực II và III.",
+      "Giảm khu vực I và II, tăng khu vực III.",
+      "Tăng khu vực I, giảm khu vực II và III.",
+      "Tăng khu vực I và II, giảm khu vực III."
+    ],
+    "correctText": "Giảm khu vực I, tăng khu vực II và III.",
+    "explanation": {
+      "text": "Cơ cấu lao động phân theo ngành kinh tế ở nước ta chuyển dịch theo hướng giảm tỉ trọng khu vực nông - lâm - ngư nghiệp (khu vực I), tăng tỉ trọng khu vực công nghiệp - xây dựng (khu vực II) và khu vực dịch vụ (khu vực III)."
+    }
+  },
+  {
+    "id": 10,
+    "q": "Thế mạnh của nguồn lao động nước ta hiện nay là",
+    "options": [
+      "nhiều kinh nghiệm các hoạt động dịch vụ.",
+      "tay nghề và trình độ chuyên môn còn thấp.",
+      "chất lượng nguồn lao động được nâng lên.",
+      "thiếu chuyên nghiệp và hạn chế về thế lực."
+    ],
+    "correctText": "chất lượng nguồn lao động được nâng lên.",
+    "explanation": {
+      "text": "Chất lượng lao động ngày càng được nâng lên nhờ những thành tựu phát triển kinh tế, y tế, văn hóa, giáo dục - đào tạo. Tuy nhiên, so với yêu cầu công nghiệp hóa, hiện đại hóa, lao động nước ta còn hạn chế về thể lực; trình độ chuyên môn kĩ thuật và tác phong lao động công nghiệp."
+    }
+  },
+  {
+    "id": 11,
+    "q": "Cơ cấu dân số theo tuổi của nước ta hiện nay",
+    "options": [
+      "dân số già.",
+      "dân số trẻ.",
+      "đang già hóa.",
+      "đang trẻ hóa."
+    ],
+    "correctText": "đang già hóa.",
+    "explanation": {
+      "text": "Việt Nam đang có cơ cấu dân số vàng nhưng cũng đã bước vào thời kì già hóa dân số."
+    }
+  },
+  {
+    "id": 12,
+    "q": "Chất lượng lao động nước ta ngày càng được nâng cao không phải do thành tựu phát triển",
+    "options": [
+      "văn hóa.",
+      "giáo dục.",
+      "kinh tế.",
+      "du lịch."
+    ],
+    "correctText": "du lịch.",
+    "explanation": {
+      "text": "Chất lượng lao động của nước ta ngày càng được nâng lên nhờ những thành tựu phát triển kinh tế, y tế, văn hóa và giáo dục - đào tạo."
+    }
+  },
+  {
+    "id": 13,
+    "q": "Gia tăng tự nhiên nước ta những năm gần đây có xu hướng giảm do tác động của",
+    "options": [
+      "tỉ suất tử thô tăng.",
+      "sự già hóa dân số.",
+      "chính sách dân số.",
+      "thiên tai tự nhiên."
+    ],
+    "correctText": "chính sách dân số.",
+    "explanation": {
+      "text": "Gia tăng tự nhiên nước ta những năm gần đây có xu hướng giảm do tác động của chính sách dân số và kế hoạch hóa gia đình, mỗi gia đình chỉ có 1 đến 2 con. Tuy nhiên, hiện nay mức sinh thay thế ở một số đô thị lớn (TP. Hồ Chí Minh,…) đang giảm mạnh nên nhà nước đang khuyến khích sinh đẻ nhằm đảm bảo duy trì vững chắc mức sinh thay thế."
+    }
+  },
+  {
+    "id": 14,
+    "q": "Hiện tại, nước ta đang trong giai đoạn “Cơ cấu dân số vàng” điều đó có nghĩa là",
+    "options": [
+      "Số trẻ em và người trên độ tuổi lao động trên 50%.",
+      "Số người ở độ tuổi từ 0 -14 chiếm hơn 2/3 dân số.",
+      "Số người độ tuổi trên 60 tuổi chiếm tới 2/3 dân số.",
+      "Số người trong độ tuổi lao động chiếm 2/3 dân số."
+    ],
+    "correctText": "Số người trong độ tuổi lao động chiếm 2/3 dân số.",
+    "explanation": {
+      "text": "Hiện tại, nước ta đang trong giai đoạn “Cơ cấu dân số vàng” điều đó có nghĩa là số người ở độ lao động (tuổi 15 - 59) chiếm hơn 2/3 dân số. Trong thời kì có cơ cấu dân số vàng, cần có chính sách tận dụng để sử dụng nguồn lao động này để thúc đẩy sự phát triển kinh tế, xã hội."
+    }
+  },
+  {
+    "id": 15,
+    "q": "Trong các năm gần đây, dân số vùng nào dưới đây có biến động cơ học lớn nhất?",
+    "options": [
+      "Đồng bằng sông Hồng.",
+      "Duyên hải miền Trung.",
+      "Đông Nam Bộ.",
+      "Đồng bằng sông Cửu Long."
+    ],
+    "correctText": "Đông Nam Bộ.",
+    "explanation": {
+      "text": "Đông Nam Bộ là vùng có nền kinh tế phát triển, tập trung nhiều trung tâm công nghiệp, khu công nghiệp lớn,… thu hút lượng lớn người lao động đến đây làm việc, học tập và định cư -> Đây là khu vực có sự biến động về gia tăng dân số cơ học lớn nhất nước ta hiện nay."
+    }
+  },
+  {
+    "id": 16,
+    "q": "Cơ cấu lao động theo thành thị và nông thôn không có sự thay đổi theo hướng nào sau đây?",
+    "options": [
+      "Tỉ trọng lao động ở thành thị tăng.",
+      "Tỉ trọng lao động ở nông thôn giảm.",
+      "Tỉ trọng nông thôn giảm, thành thị tăng.",
+      "Tỉ trọng nông thôn tăng, thành thị giảm."
+    ],
+    "correctText": "Tỉ trọng nông thôn tăng, thành thị giảm.",
+    "explanation": {
+      "text": "Cơ cấu lao động theo thành thị và nông thôn có sự thay đổi theo hướng. giảm tỉ trọng lao động nông thôn, khu vực thành thị tăng."
+    }
+  },
+  {
+    "id": 17,
+    "q": "Thu nhập bình quân của lao động nước ta chưa cao do",
+    "options": [
+      "tuổi thọ trung bình thấp.",
+      "người lao động rất đông.",
+      "năng suất lao động thấp.",
+      "phân bố dân cư khá đều."
+    ],
+    "correctText": "năng suất lao động thấp.",
+    "explanation": {
+      "text": "Thu nhập bình quân của lao động nước ta chưa cao do người lao động nước ta hoạt động chủ yếu trong lĩnh vực nông nghiệp nên năng suất lao động thấp."
+    }
+  },
+  {
+    "id": 18,
+    "q": "Vùng nào ở nước ta có mật độ dân số cao nhất?",
+    "options": [
+      "Đồng bằng sông Hồng.",
+      "Đồng bằng sông Cửu Long.",
+      "Đông Nam Bộ.",
+      "Duyên hải Nam Trung Bộ và Tây Nguyên."
+    ],
+    "correctText": "Đồng bằng sông Hồng.",
+    "explanation": {
+      "text": "Năm 2021, mật độ dân số nước ta là 297 người/km², cao gấp 5 lần mức trung bình thế giới và có sự chênh lệch giữa các vùng. Tây Bắc là vùng có mật độ dân số thấp nhất cả nước 84 người/km², Đồng bằng sông Hồng có mật độ dân số cao nhất nước ta 1091 người/km²."
+    }
+  },
+  {
+    "id": 19,
+    "q": "Đô thị hóa ở nước ta hiện nay",
+    "options": [
+      "tỉ lệ dân thành thị xu hướng tăng.",
+      "phân bố đô thị đều giữa các vùng.",
+      "trình độ đô thị hóa ở mức rất cao.",
+      "chỉ xuất hiện các đô thị ven biển."
+    ],
+    "correctText": "tỉ lệ dân thành thị xu hướng tăng.",
+    "explanation": {
+      "text": "Dân số thành thị và tỉ lệ dân thành thị của nước ta ngày càng tăng (năm 2021 chiếm 37,1%). Không gian đô thị phân bố rộng khắp nước ta, không gian đô thị được mở rộng (đặc biệt là các đô thị lớn như Hà Nội, TP. Hồ Chí Minh, Hải Phòng,…). Đồng thời, nước ta đang phát triển các chuỗi và chùm đô thị tạo mối liên kết trong mỗi vùng. Lối sống thành thị ngày càng phổ biến trong quá trình đô thị hóa."
+    }
+  },
+  {
+    "id": 20,
+    "q": "Quy mô dân số lớn, cơ cấu dân số vàng nên nước ta có",
+    "options": [
+      "nguồn lao động dồi dào.",
+      "chất lượng cuộc sống cao.",
+      "phát triển ngành dịch vụ.",
+      "điều kiện giáo dục và y tế."
+    ],
+    "correctText": "nguồn lao động dồi dào.",
+    "explanation": {
+      "text": "Quy mô dân số lớn, cơ cấu dân số vàng nên nước ta có nguồn lao động dồi dào, đáp ứng đủ yêu cầu về nhân lực để phát triển nền kinh tế đa ngành và bảo vệ vững chắc Tổ quốc."
+    }
+  },
+  {
+    "id": 21,
+    "q": "Ở nước ta, tỉ lệ thất nghiệp phổ biến nhất ở khu vực nào sau đây?",
+    "options": [
+      "Đồng bằng.",
+      "Nông thôn.",
+      "Thành thị.",
+      "Miền núi."
+    ],
+    "correctText": "Thành thị.",
+    "explanation": {
+      "text": "Ở nước ta hiện nay, hầu hết lao động có việc làm, tỉ lệ thất nghiệp và tỉ lệ thiếu việc làm khá thấp. Khu vực thành thị thường có tỉ lệ thất nghiệp cao hơn khu vực nông thôn (4,3% so với 2,5%)."
+    }
+  },
+  {
+    "id": 22,
+    "q": "Phân bố dân cư ở nước ta hiện nay",
+    "options": [
+      "tập trung chủ yếu ở vùng nông thôn.",
+      "ven biển và đồng bằng khá thưa dân.",
+      "vùng núi, trung du dân cư đông đúc.",
+      "dân thành thị giảm, nông thôn tăng."
+    ],
+    "correctText": "tập trung chủ yếu ở vùng nông thôn.",
+    "explanation": {
+      "text": "- Dân cư nước ta phân bố không hợp lí giữa thành thị và nông thôn. Dân cư vẫn tập trung chủ yếu ở các vùng nông thôn nhưng tỉ trọng giảm, còn tỉ lệ dân thành thị ngày càng tăng lên (dân cư nông thôn xuống các thành thị tìm việc làm, học tập và định cư). - Dân cư nước ta phân bố không đồng đều, khu vực miền núi, trung du có dân cư thưa thớt khoảng, còn khu vực đồng bằng và ven biển tập trung đông đúc."
+    }
+  },
+  {
+    "id": 23,
+    "q": "Mức sinh thấp và dân số tăng chậm tạo điều kiện cho nước ta",
+    "options": [
+      "có nguồn lao động dồi dào.",
+      "nâng cao chất lượng dân số.",
+      "phát triển ngành trồng trọt.",
+      "bảo đảm việc làm, giáo dục."
+    ],
+    "correctText": "nâng cao chất lượng dân số.",
+    "explanation": {
+      "text": "Mức sinh thấp, dân số tăng chậm tạo điều kiện thuận lợi nâng cao chất lượng dân số và chất lượng cuộc sống dân cư."
+    }
+  },
+  {
+    "id": 24,
+    "q": "Quy mô dân số và gia tăng dân số nước ta có đặc điểm nào sau đây?",
+    "options": [
+      "Các dân tộc sinh sống đan xen nhau khá phổ biến.",
+      "Trình độ học vấn của các dân tộc đều tương đối cao.",
+      "Dân số tăng chậm và tỉ lệ gia tăng dân số giảm dần.",
+      "Mật độ dân số cao, có sự chênh lệch giữa các vùng."
+    ],
+    "correctText": "Dân số tăng chậm và tỉ lệ gia tăng dân số giảm dần.",
+    "explanation": {
+      "text": "Quy mô dân số nước ta lớn, tiếp tục tăng lên nhưng có xu hướng tăng chậm lại, tỉ lệ tăng dân số giảm dần."
+    }
+  },
+  {
+    "id": 25,
+    "q": "Về mặt xã hội, dân số đông và gia tăng nhanh dẫn đến hậu quả",
+    "options": [
+      "khó khăn cho việc “xóa đói giảm nghèo”.",
+      "môi trường tự nhiên ngày càng bị suy thoái.",
+      "tài nguyên thiên nhiên ngày càng cạn kiệt.",
+      "tốc độ tăng trưởng kinh tế của nước ta thấp."
+    ],
+    "correctText": "khó khăn cho việc “xóa đói giảm nghèo”.",
+    "explanation": {
+      "text": "Về mặt xã hội, dân số đông và gia tăng nhanh dẫn đến hậu quả khó khăn cho việc “xóa đói giảm nghèo”, đặc biệt ở vùng đồng bào dân tộc thiểu số, vùng sâu vùng xa."
+    }
+  },
+  {
+    "id": 26,
+    "q": "Phần lớn dân cư nước ta hiện sống ở khu vực nông thôn do",
+    "options": [
+      "ngành nông nghiệp phát triển nhất.",
+      "điều kiện sống ở nông thôn khá cao.",
+      "quá trình đô thị hóa diễn ra chậm.",
+      "dân cư di dân nhiều về nông thôn."
+    ],
+    "correctText": "quá trình đô thị hóa diễn ra chậm.",
+    "explanation": {
+      "text": "Quá trình đô thị hóa của nước ta diễn ra chậm với hàng nghìn năm mặc dù đã có nhiều chuyển biến tích cực nhưng vẫn ở mức thấp. Vì vậy, phần lớn dân cư ở nước ta vẫn chủ yếu sống ở các vùng nông thôn (chiếm khoảng 70% dân số)."
+    }
+  },
+  {
+    "id": 27,
+    "q": "Các đô thị nào sau đây của nước ta có chức năng tổng hợp?",
+    "options": [
+      "Hà Nội và Đà Nẵng.",
+      "Hà Nội và TP. Hồ Chí Minh.",
+      "Huế và Đà Nẵng.",
+      "Đà Nẵng và TP. Hồ Chí Minh."
+    ],
+    "correctText": "Hà Nội và TP. Hồ Chí Minh.",
+    "explanation": {
+      "text": "- Thành phố Hà Nội là thủ đô, trung tâm kinh tế, văn hóa - giáo dục, hành chính- chính trị của cả nước (tập trung nhiều khu công nghiệp,công ty, bệnh viện, trường học, trung tâm văn hóa - chính trị lớn (nhà hát lớn, lăng chủ tịch, trụ sở các Bộ ngành, cơ quan Chính phủ). - Tương tự, TP. HCM cũng là trung tâm kinh tế rất lớn của cả nước, là đô thị đặc biệt, tập trung nhiều trường ĐH lớn, bệnh viện TW, các trung tâm văn hóa du lịch lớn (Dinh Thống nhất, nhiều nhà hát, bảo tàng, là nơi có hoạt động giải trí sôi động nhất cả nước). -> Hai thành phố này có chức năng tổng hợp."
+    }
+  },
+  {
+    "id": 28,
+    "q": "Căn cứ vào các tiêu chí nào để phân loại các đô thị ở nước ta hiện nay?",
+    "options": [
+      "Mật độ dân số, tỉ lệ lao động công nghiệp, diện tích, vị trí và vai trò.",
+      "Số dân, chức năng, mật độ dân số, tỉ lệ dân phi nông nghiệp, hạ tầng.",
+      "Các khu công nghiệp tập trung, chức năng, mật độ dân số và số dân.",
+      "Tỉ lệ lao động phi nông nghiệp, mật độ dân số, các khu công nghiệp."
+    ],
+    "correctText": "Số dân, chức năng, mật độ dân số, tỉ lệ dân phi nông nghiệp, hạ tầng.",
+    "explanation": {
+      "text": "Dựa trên các tiêu chí về vị trí, chức năng, vai trò; quy mô và mật độ dân số; tỉ lệ lao động phi nông nghiệp; trình độ phát triển cơ sở hạ tầng và kiến trúc, cảnh quan, đô thị nước ta được phân thành 4 loại: Loại đặc biệt, loại I, loại II và loại III được cơ quan nhà nước có thẩm quyền quyết định công nhận. Hà Nội và Thành phố Hồ Chí Minh là hai đô thị đặc biệt của Việt Nam."
+    }
+  },
+  {
+    "id": 29,
+    "q": "Ảnh hướng lớn nhất của đô thị hóa tới sự phát triển kinh tế ở nước ta là",
+    "options": [
+      "giải quyết việc làm và gia tăng phúc lợi.",
+      "tăng thêm tỉ lệ lao động có chuyên môn.",
+      "thúc đẩy sự chuyển dịch cơ cấu kinh tế.",
+      "mở rộng thị trường trong và ngoài nước."
+    ],
+    "correctText": "thúc đẩy sự chuyển dịch cơ cấu kinh tế.",
+    "explanation": {
+      "text": "Đối với sự phát triển kinh tế quá trình đô thị hóa góp phần thúc đẩy tốc độ tăng trưởng kinh tế, chuyển dịch cơ cấu lao động và cơ cấu kinh tế. Các đô thị đóng góp lớn vào GDP của vùng, hình thành các cực tăng trưởng kinh tế, thu hút các nguồn lực để thúc đẩy phát triển kinh tế - xã hội."
+    }
+  },
+  {
+    "id": 30,
+    "q": "Biện pháp quan trọng nhất để giảm sức ép việc làm ở khu vực thành thị là",
+    "options": [
+      "đẩy mạnh quá trình đô thị hóa.",
+      "xây dựng cơ cấu kinh tế hợp lí.",
+      "đẩy mạnh xuất khẩu lao động.",
+      "chuyển cư tới các vùng khác."
+    ],
+    "correctText": "xây dựng cơ cấu kinh tế hợp lí.",
+    "explanation": {
+      "text": "Biện pháp quan trọng nhất để giảm sức ép việc làm ở khu vực thành thị là xây dựng cơ cấu kinh tế hợp lí, đa dạng việc làm phù hợp với năng lực của người lao động."
+    }
+  },
+  {
+    "id": 31,
+    "q": "Biểu hiện rõ rệt nhất về sức ép của gia tăng dân số nhanh đến chất lượng cuộc sống là",
+    "options": [
+      "nguồn tài nguyên dần cạn kiệt.",
+      "ô nhiễm môi trường ở nhiều nơi.",
+      "kinh tế phát triển tương đối chậm.",
+      "GDP bình quân đầu người giảm."
+    ],
+    "correctText": "GDP bình quân đầu người giảm.",
+    "explanation": {
+      "text": "Về sức ép của gia tăng dân số nhanh sẽ tác động đến kinh tế. Từ đó làm giảm GDP bình quân đầu người."
+    }
+  },
+  {
+    "id": 32,
+    "q": "Nhận định nào sau đây đúng khi nói đặc điểm của đô thị hóa trên thế giới hiện nay?",
+    "options": [
+      "Hoạt động của dân cư gắn với nông nghiệp.",
+      "Xu hướng tăng nhanh dân số vùng nông thôn.",
+      "Tỉ lệ thị dân tăng, mạng lưới đô thị mở rộng.",
+      "Lối sống thành thị phổ biến ngày càng chặt chẽ."
+    ],
+    "correctText": "Tỉ lệ thị dân tăng, mạng lưới đô thị mở rộng.",
+    "explanation": {
+      "text": "Đặc điểm của đô thị hóa trên thế giới nói chung và ở Việt Nam nói riêng là số dân thành thị có xu hướng tăng nhanh với mạng lưới đô thị ngày càng được mở rộng (phát triển các đô thị vệ tinh). Đồng thời, dân cư tập trung ngày càng tập trung vào các thành phố lớn và cực lớn (điều này thể hiện rõ ở các quốc gia đang phát triển và mới phát triển); ngoài ra do ảnh hưởng của đô thị hóa nên lối sống thành thị cũng ngày càng phổ biến rộng rãi."
+    }
+  },
+  {
+    "id": 33,
+    "q": "Từ năm 2009 đến nay, tỉ trọng của các nhóm tuổi trong cơ cấu dân số ở nước ta đang chuyển biến theo hướng nào sau đây?",
+    "options": [
+      "Nhóm 0 - 14 tuổi và nhóm 15 - 59 tuổi giảm, nhóm 60 tuổi trở lên tăng.",
+      "Nhóm 0 - 14 tuổi giảm, nhóm 15 - 59 tuổi và nhóm 60 tuổi trở lên tăng.",
+      "Nhóm 0 - 14 tuổi tăng, nhóm 15 - 59 tuổi và nhóm 60 tuổi trở lên giảm.",
+      "Nhóm 0 - 14 tuổi và nhóm 15 - 59 tuổi tăng, nhóm 60 tuổi trở lên giảm."
+    ],
+    "correctText": "Nhóm 0 - 14 tuổi và nhóm 15 - 59 tuổi giảm, nhóm 60 tuổi trở lên tăng."
+  },
+  {
+    "id": 34,
+    "q": "Dân tộc nào chiếm phần lớn ở Việt Nam?",
+    "options": [
+      "Thái.",
+      "Mông.",
+      "Tày.",
+      "Kinh."
+    ],
+    "correctText": "Kinh.",
+    "explanation": {
+      "text": "Nước ta có 54 dân tộc anh em, trong đó dân tộc Kinh chiếm khoảng 85% tổng số dân, các dân tộc thiểu số chiếm gần 15%. Các dân tộc sinh sống đan xen nhau khá phổ biến trên các vùng miền của Tổ quốc."
+    }
+  },
+  {
+    "id": 35,
+    "q": "Hậu quả của đô thị hóa tự phát không phải là",
+    "options": [
+      "sức ép lớn vấn đề việc làm.",
+      "gây ra ô nhiễm môi trường.",
+      "mất an ninh, trật tự xã hội.",
+      "cải thiện đời sống nhân dân."
+    ],
+    "correctText": "cải thiện đời sống nhân dân.",
+    "explanation": {
+      "text": "Đô thị hóa tự phát là sự di dân tự do, ồ ạt từ nông thôn ra thành thị -> quá trình di dân này thiếu quy hoạch khoa học, không có sự quản lý chặt chẽ của chính quyền địa phương -> Dân cư tập trung quá đông tại một địa điểm -> nảy sinh nhiều vấn đề về nhà ở, thiếu việc làm, ô nhiễm môi trường, mất trật tự xã hội."
+    }
+  },
+  {
+    "id": 36,
+    "q": "Số dân thành thị và tỉ lệ dân thành thị ở nước ta trong những năm qua có đặc điểm nào sau đây?",
+    "options": [
+      "Số dân thành thị và tỉ lệ dân thành thị đều tăng.",
+      "Số dân thành thi tăng và tỉ lệ dân thành thị giảm.",
+      "Số dân thành thi giảm và tỉ lệ dân thành thị tăng.",
+      "Số dân thành thị và tỉ lệ dân thành thị đều giảm."
+    ],
+    "correctText": "Số dân thành thị và tỉ lệ dân thành thị đều tăng.",
+    "explanation": {
+      "text": "Số dân thành thị và tỉ lệ dân thành thị ở nước ta trong những năm qua có đặc điểm số dân thành thị và tỉ lệ dân thành thị đều tăng."
+    }
+  },
+  {
+    "id": 37,
+    "q": "Tỉ trọng nhóm tuổi từ 60 trở lên ở nước ta có xu hướng tăng là do",
+    "options": [
+      "mức sống được nâng cao.",
+      "tuổi thọ trung bình thấp.",
+      "hệ quả của tăng dân số.",
+      "tỉ lệ gia tăng dân số giảm."
+    ],
+    "correctText": "mức sống được nâng cao.",
+    "explanation": {
+      "text": "Tỉ trọng nhóm tuổi từ 60 trở lên ở nước ta có xu hướng tăng là do mức sống được nâng cao, chất lượng dinh dưỡng cải thiện, các dịch vụ y tế phát triển,…"
+    }
+  },
+  {
+    "id": 38,
+    "q": "Tỉ lệ dân thành thị của nước ta còn thấp do",
+    "options": [
+      "nông nghiệp phát triển rất nhanh.",
+      "quá trình đô thị hóa diễn ra chậm.",
+      "nông thôn có mức sống khá cao.",
+      "mức sống các thành thị khá thấp."
+    ],
+    "correctText": "quá trình đô thị hóa diễn ra chậm.",
+    "explanation": {
+      "text": "Tỉ lệ dân thành thị của nước ta còn thấp (khoảng 37% năm 2021) chủ yếu do quá trình đô thị hóa ở nước ta diễn ra còn chậm, không gian đô thị chưa đáp ứng được nhu cầu của người dân. Ngoài ra, còn do tâm lí người dân sống quen ở các khu vực nông thôn từ trước."
+    }
+  },
+  {
+    "id": 39,
+    "q": "Nguyên nhân nào làm cho dân cư nông thôn chuyển cư tạm thời ra thành thị?",
+    "options": [
+      "Tận dụng thời gian nông nhàn.",
+      "Lối sống ở nông thôn đơn điệu.",
+      "Nâng cao chất lượng cuộc sống.",
+      "Diện tích đất nông nghiệp giảm."
+    ],
+    "correctText": "Tận dụng thời gian nông nhàn.",
+    "explanation": {
+      "text": "Nguyên nhân chủ yếu làm cho dân cư nông thôn chuyển cư tạm thời ra thành thị tìm việc làm do tận dụng thời gian nông nhàn trong sản xuất nông nghiệp để gia tăng thu nhập."
+    }
+  },
+  {
+    "id": 40,
+    "q": "Phát biểu nào sau đây đúng với cơ cấu lao động giữa thành thị và nông thôn của nước ta hiện này?",
+    "options": [
+      "Thành thị cao hơn nông thôn.",
+      "Nông thôn cao hơn thành thị",
+      "Lao động phân bố đồng đều.",
+      "Nông thôn và thành thị giảm."
+    ],
+    "correctText": "Nông thôn cao hơn thành thị",
+    "explanation": {
+      "text": "Năm 2021, lao động ở nông thôn nước ta là hơn 32 triệu người, lao động ở thành thị là hơn 18 triệu người. Theo cơ cấu, lao động nông thôn cao hơn nhưng giảm; lao động thành thị thấp hơn nhưng xu hướng tăng."
+    }
+  },
+  {
+    "id": 41,
+    "q": "Trong các biện pháp dưới đây, biện pháp nào là cấp bách để nâng cao chất lượng nguồn lao động của nước ta hiện nay?",
+    "options": [
+      "Tăng cường xuất khẩu lao động để học hỏi kinh nghiệm.",
+      "Đổi mới mạnh mẽ phương thức đào tạo người lao động.",
+      "Nâng cao thể trạng người lao động, phân bố lại lao động.",
+      "Bố trí nguồn lao động cho hợp lí và đào tạo nghề nghiệp."
+    ],
+    "correctText": "Đổi mới mạnh mẽ phương thức đào tạo người lao động.",
+    "explanation": {
+      "text": "Biện pháp cấp bách để nâng cao lượng nguồn lao động của nước ta hiện nay là đổi mới mạnh mẽ phương thức đào tạo người lao động gắn liền với thực tiễn nhu cầu lao động của xã hội, các doanh nghiệp,…"
+    }
+  },
+  {
+    "id": 42,
+    "q": "Lao động nước ta hiện nay chủ yếu tập trung vào các ngành nào sau đây?",
+    "options": [
+      "Nông nghiệp.",
+      "Dịch vụ.",
+      "Công nghiệp.",
+      "Xây dựng."
+    ],
+    "correctText": "Dịch vụ.",
+    "explanation": {
+      "text": "Hiện nay, lao động nước ta đang có sự chuyển dịch theo hướng công nghiệp hóa, hiện đại hóa và tập trung nhiều nhất vào ngành dịch vụ (37,8%), tiếp đến là ngành công nghiệp, xây dựng (33,1%) và ngành nông, lâm, thủy sản (29,1%)."
+    }
+  },
+  {
+    "id": 43,
+    "q": "Ở các đô thị tập trung đông người lao động gây sức ép lớn về",
+    "options": [
+      "các phúc lợi xã hội.",
+      "hạ tầng đô thị, nơi ở.",
+      "giải quyết việc làm.",
+      "khai thác tài nguyên."
+    ],
+    "correctText": "giải quyết việc làm.",
+    "explanation": {
+      "text": "Lao động luôn gắn với vấn đề việc làm -> Lao động tập trung đông ở các đô thị trong khi nền kinh tế chưa phát triển mạnh -> Dẫn đến tình trạng thất nghiệp thiếu việc làm diễn ra phổ biến ở thành thị -> Đặt ra yêu cầu gay gắt trong giải quyết việc làm cho người lao động."
+    }
+  },
+  {
+    "id": 44,
+    "q": "Đô thị hóa ở nước ta có đặc điểm nào sau đây?",
+    "options": [
+      "Gắn với công nghiệp hóa, hiện đại hóa.",
+      "Tỉ lệ dân cư thành thị có xu hướng giảm.",
+      "Các đô thị phân bố đồng đều ở các vùng.",
+      "Mạng lưới đô thị ngày càng thu hẹp lại."
+    ],
+    "correctText": "Gắn với công nghiệp hóa, hiện đại hóa.",
+    "explanation": {
+      "text": "Đặc điểm của đô thị hóa nước ta là - Đô thị hóa gắn với công nghiệp hóa, hiện đại hóa. - Mạng lưới đô thị ngày càng mở rộng và thay đổi chức năng."
+    }
+  },
+  {
+    "id": 45,
+    "q": "Quá trình đô thị hóa diễn ra nhanh đã làm nảy sinh ra các vấn đề nào sau đây?",
+    "options": [
+      "Ô nhiễm môi trường, an ninh trật tự xã hội.",
+      "An ninh trật tự xã hội, di dân và tộc người.",
+      "Gia tăng dân số tự nhiên và nông thôn hóa.",
+      "Áp lực việc làm, gia tăng dân số rất nhanh."
+    ],
+    "correctText": "Ô nhiễm môi trường, an ninh trật tự xã hội.",
+    "explanation": {
+      "text": "Quá trình đô thị hoá ở nước ta đã nảy sinh những hậu quả nghiêm trọng về môi trường, an ninh trật tự xã hội. Đặc biệt là các tệ nạn xã hội (mại dâm, thất nghiệp, ma túy,…) và ô nhiễm nặng nề về môi trường (nước, không khí,…) ở các đô thị."
+    }
+  },
+  {
+    "id": 46,
+    "q": "Năm 2024, quy mô dân số nước ta",
+    "options": [
+      "đứng thứ 3 ở Đông Nam Á và thứ 15 trên thế giới.",
+      "đứng thứ 2 ở Đông Nam Á và thứ 15 trên thế giới.",
+      "đứng thứ 4 ở Đông Nam Á và thứ 16 trên thế giới.",
+      "đứng thứ 3 ở Đông Nam Á và thứ 16 trên thế giới."
+    ],
+    "correctText": "đứng thứ 3 ở Đông Nam Á và thứ 16 trên thế giới."
+  },
+  {
+    "id": 47,
+    "q": "Cơ cấu sử dụng lao động trong các ngành kinh tế ở nước ta thay đổi do tác động của",
+    "options": [
+      "kết quả từ quá trình đô thị hóa.",
+      "công nghiệp hóa, hiện đại hóa.",
+      "sự phân bố lại dân cư, lao động.",
+      "chính sách phát triển, đông dân."
+    ],
+    "correctText": "công nghiệp hóa, hiện đại hóa.",
+    "explanation": {
+      "text": "Sự phát triển và chuyển dịch cơ cấu kinh tế theo hướng công nghiệp hóa - hiện đại hóa (giảm khu vực I, tăng tỉ trọng khu vực II và III) cũng kéo theo sự thay đổi về sự thay đổi cơ cấu lao động theo ngành kinh tế ở nước ta (lao động khu vực I giảm, khu vực II và III tăng nhanh)."
+    }
+  },
+  {
+    "id": 48,
+    "q": "Cơ cấu lao động theo thành phần kinh tế ở nước ta đang chuyển dịch theo hướng nào sau đây?",
+    "options": [
+      "Tăng tỉ trọng khu vực Nhà nước, giảm tỉ trọng khu vực ngoài Nhà nước.",
+      "Tăng tỉ trọng khu vực Nhà nước, giảm khu vực có vốn đầu tư nước ngoài.",
+      "Giảm tỉ trọng khu vực Nhà nước, tăng khu vực có vốn đầu tư nước ngoài.",
+      "Giảm tỉ trọng khu vực Nhà nước, tăng tỉ trọng khu vực ngoài Nhà nước."
+    ],
+    "correctText": "Giảm tỉ trọng khu vực Nhà nước, tăng khu vực có vốn đầu tư nước ngoài.",
+    "explanation": {
+      "text": "Việt Nam phát triển nền kinh tế thị trường định hướng xã hội chủ nghĩa, nhiều thành phần kinh tế. Cơ cấu lao động theo thành phần kinh tế có sự thay đổi theo hướng giảm tỉ lệ lao động khu vực kinh tế Nhà nước và ngoài Nhà nước; tăng tỉ lệ lao động khu vực có vốn đầu tư nước ngoài."
+    }
+  },
+  {
+    "id": 49,
+    "q": "Hai đô thị đặc biệt của nước ta là",
+    "options": [
+      "Hải Phòng, Đà Nẵng.",
+      "Hà Nội, Hải Phòng.",
+      "TP. Hồ Chí Minh, Hà Nội.",
+      "Hà Nội, Cần Thơ."
+    ],
+    "correctText": "TP. Hồ Chí Minh, Hà Nội.",
+    "explanation": {
+      "text": "Hà Nội và Thành phố Hồ Chí Minh là hai đô thị đặc biệt của Việt Nam."
+    }
+  },
+  {
+    "id": 50,
+    "q": "Vùng nào sau đây có tỉ lệ dân thành thị lớn nhất nước ta?",
+    "options": [
+      "Đồng bằng sông Hồng.",
+      "Đông Nam Bộ.",
+      "Duyên hải Nam Trung Bộ và Tây Nguyên.",
+      "Đồng bằng sông Cửu Long."
+    ],
+    "correctText": "Đông Nam Bộ.",
+    "explanation": {
+      "text": "Năm 2024, vùng có tỉ lệ dân đô thị nhiều nhất nước ta là vùng Đông Nam Bộ (62,8%), vùng tiếp theo là Đồng bằng sông Hồng (38,1%).",
+      "images": [
+        "E50.webp"
+      ]
+    }
+  }
+]

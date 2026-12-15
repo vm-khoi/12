@@ -1,0 +1,134 @@
+[
+  {
+    "type": "short",
+    "id": 1,
+    "q": "Cho bảng số liệu:\nCơ cấu dân số phân theo khu vực thành thị và nông thôn giai đoạn 2010 - 2021 (Đơn vị: %)\n| Năm | 2010 | 2015 | 2021 |\n|---|---|---|---|\n| Thành thị | 30,4 | 33,5 | 37,1 |\n| Nông thôn | 69,6 | 66,5 | 62,9 |\n(Nguồn: Niên giám thống kê Việt Nam)\nCăn cứ vào bảng số liệu, cho biết chênh lệch tỉ lệ dân số thành thị so với tỉ lệ dân số nông thôn năm 2021 là bao nhiêu %? (Làm tròn kết quả đến chữ số thập phân thứ nhất của %)",
+    "acceptedAnswers": [
+      25.8
+    ],
+    "unit": "%",
+    "explanation": {
+      "text": "Lấy số lớn trừ số bé (giá trị tuyệt đối): 62,9 - 37,1 = 25,8 (%)."
+    }
+  },
+  {
+    "type": "short",
+    "id": 2,
+    "q": "Biết tổng số dân của Việt Nam là 98,5 triệu người, tỉ lệ nhóm tuổi từ 0-14 tuổi chiếm 24,1% (năm 2021). Hãy cho biết số dân trong độ tuổi từ 0-14 tuổi của Việt Nam năm 2021 là bao nhiêu triệu người? (Làm tròn kết quả đến chữ số thập phân thứ nhất của triệu người)",
+    "acceptedAnswers": [
+      23.7
+    ],
+    "unit": "triệu người",
+    "explanation": {
+      "text": "Số dân nhóm tuổi = Tổng số dân × Tỉ lệ : 100 = 98,5 × 24,1 : 100 ≈ 23,74 -> làm tròn 23,7 triệu người."
+    }
+  },
+  {
+    "type": "short",
+    "id": 3,
+    "q": "Năm 2021, diện tích của vùng Trung du và miền núi phía Bắc là 95,2 nghìn km², dân số là 12,9 triệu người. Hãy tính mật độ dân số của vùng Trung du và miền núi phía Bắc. (Làm tròn kết quả đến hàng đơn vị của người/km²)",
+    "acceptedAnswers": [
+      136
+    ],
+    "unit": "người/km²",
+    "explanation": {
+      "text": "Mật độ = Dân số : Diện tích = 12 900 000 : 95 200 ≈ 135,5 -> làm tròn 136 người/km²."
+    }
+  },
+  {
+    "type": "short",
+    "id": 4,
+    "q": "Năm 2021, cơ cấu GDP theo thành phần kinh tế nước ta: Kinh tế Nhà nước chiếm 21,2%, Kinh tế ngoài Nhà nước là 50,0%, Thuế sản phẩm trừ trợ cấp sản phẩm là 8,8%. Tính chênh lệch tỉ trọng giữa Kinh tế Nhà nước và Khu vực có vốn đầu tư nước ngoài của nước ta năm 2021. (Làm tròn kết quả đến chữ số thập phân thứ nhất của %)",
+    "acceptedAnswers": [
+      1.2
+    ],
+    "unit": "%",
+    "explanation": {
+      "text": "Khu vực có vốn đầu tư nước ngoài = 100 - 21,2 - 50,0 - 8,8 = 20,0%. Chênh lệch: 21,2 - 20,0 = 1,2 (%)."
+    }
+  },
+  {
+    "type": "short",
+    "id": 5,
+    "q": "Năm 2021 diện tích gieo trồng lúa của nước ta là 7,2 triệu ha, sản lượng lúa là 43,9 triệu tấn, tính năng suất lúa nước ta năm 2021. (Làm tròn kết quả đến hàng đơn vị của tạ/ha)",
+    "acceptedAnswers": [
+      61
+    ],
+    "unit": "tạ/ha",
+    "explanation": {
+      "text": "Năng suất = Sản lượng : Diện tích = 43,9 : 7,2 ≈ 6,10 tấn/ha. Đổi đơn vị: × 10 để ra 61,0 tạ/ha -> làm tròn 61 tạ/ha."
+    }
+  },
+  {
+    "type": "short",
+    "id": 6,
+    "q": "Cho bảng số liệu sau:\nDiện tích cây công nghiệp ở nước ta giai đoạn 2010 – 2021 (Đơn vị: nghìn ha)\n| Tiêu chí / Năm | 2010 | 2015 | 2020 | 2021 |\n|---|---|---|---|---|\n| Cây công nghiệp hàng năm | 797,6 | 676,8 | 457,8 | 425,9 |\n| Cây công nghiệp lâu năm | 2 015,5 | 2 150,5 | 2 185,8 | 2 200,2 |\n(Nguồn: Niên giám thống kê Việt Nam)\nDiện tích cây công nghiệp hàng năm năm 2021 giảm đi bao nhiêu % so với năm 2010? (Làm tròn kết quả đến chữ số thập phân thứ nhất)",
+    "acceptedAnswers": [
+      46.6
+    ],
+    "unit": "%",
+    "explanation": {
+      "text": "% giảm = (797,6 - 425,9) : 797,6 × 100 = 46,60 -> làm tròn 46,6%."
+    }
+  },
+  {
+    "type": "short",
+    "id": 7,
+    "q": "Cho bảng số liệu:\nDIỆN TÍCH VÀ SẢN LƯỢNG HỒ TIÊU CỦA NƯỚC TA NĂM 2020\n| Diện tích (nghìn ha) | Sản lượng (nghìn tấn) |\n|---|---|\n| 131,8 | 270,2 |\n(Nguồn: Niên giám thống kê Việt Nam 2020, NXB Thống kê, 2021)\nCăn cứ vào bảng số liệu trên, tính năng suất hồ tiêu nước ta năm 2020. (Làm tròn kết quả đến chữ số thập phân thứ nhất của tạ/ha)",
+    "acceptedAnswers": [
+      20.5
+    ],
+    "unit": "tạ/ha",
+    "explanation": {
+      "text": "270,2 : 131,8 = 2,0501 tấn/ha, nhân 10 được 20,5 tạ/ha."
+    }
+  },
+  {
+    "type": "short",
+    "id": 8,
+    "q": "Biết tổng diện tích vùng đất của Việt Nam là khoảng 331 nghìn km², tổng diện tích rừng là 14,7 triệu ha (năm 2021). Hãy cho biết độ che phủ rừng của Việt Nam năm 2021 là bao nhiêu %? (Làm tròn kết quả đến chữ số thập phân thứ nhất của %)",
+    "acceptedAnswers": [
+      44.4
+    ],
+    "unit": "%",
+    "explanation": {
+      "text": "Đổi cùng đơn vị: 14,7 triệu ha = 147 nghìn km². Độ che phủ = Diện tích rừng : Diện tích đất × 100 = 147 : 331 × 100 ≈ 44,4%."
+    }
+  },
+  {
+    "type": "short",
+    "id": 9,
+    "q": "Cho bảng số liệu:\nGiá trị sản xuất công nghiệp phân theo thành phần kinh tế ở nước ta năm 2010 và 2021 (Đơn vị: Nghìn tỉ đồng)\n| Năm / Thành phần | 2010 | 2021 |\n|---|---|---|\n| Khu vực kinh tế Nhà nước | 636,5 | 846,7 |\n| Khu vực kinh tế ngoài Nhà nước | 843,6 | 4 481,2 |\n| Khu vực có vốn đầu tư nước ngoài | 1 565,5 | 7 698,8 |\n| Tổng | 3 045,6 | 13 026,8 |\n(Nguồn: Niên giám thống kê Việt Nam năm 2016, năm 2022)\nCho biết tỉ trọng giá trị sản xuất của khu vực kinh tế ngoài Nhà nước năm 2021 đã tăng thêm bao nhiêu % so với năm 2010? (Làm tròn kết quả đến 1 chữ số thập phân của %)",
+    "acceptedAnswers": [
+      6.7
+    ],
+    "unit": "%",
+    "explanation": {
+      "text": "Tỉ trọng ngoài Nhà nước năm 2010: 843,6 : 3 045,6 × 100 ≈ 27,7%; năm 2021: 4 481,2 : 13 026,8 × 100 ≈ 34,4%. Tăng: 34,4 - 27,7 = 6,7%."
+    }
+  },
+  {
+    "type": "short",
+    "id": 10,
+    "q": "Cho bảng số liệu:\nGiá trị sản xuất công nghiệp phân theo thành phần kinh tế ở nước ta năm 2010 và 2021 (Đơn vị: Nghìn tỉ đồng)\n| Năm / Thành phần | 2010 | 2021 |\n|---|---|---|\n| Khu vực kinh tế Nhà nước | 636,5 | 846,7 |\n| Khu vực kinh tế ngoài Nhà nước | 843,6 | 4 481,2 |\n| Khu vực có vốn đầu tư nước ngoài | 1 565,5 | 7 698,8 |\n| Tổng | 3 045,6 | 13 026,8 |\n(Nguồn: Niên giám thống kê Việt Nam năm 2016, năm 2022)\nCho biết giá trị sản xuất công nghiệp khu vực có vốn đầu tư nước ngoài tăng thêm gấp bao nhiêu lần phần tăng thêm của khu vực ngoài Nhà nước? (Làm tròn kết quả đến số thập phân thứ nhất)",
+    "acceptedAnswers": [
+      1.7
+    ],
+    "unit": "lần",
+    "explanation": {
+      "text": "So phần tăng thêm: (7 698,8 - 1 565,5) : (4 481,2 - 843,6) = 6 133,3 : 3 637,6 ≈ 1,69 -> làm tròn 1,7 lần."
+    }
+  },
+  {
+    "type": "short",
+    "id": 11,
+    "q": "Cho bảng số liệu:\nGiá trị sản xuất công nghiệp phân theo thành phần kinh tế ở nước ta năm 2010 và 2021 (Đơn vị: Nghìn tỉ đồng)\n| Năm / Thành phần | 2010 | 2021 |\n|---|---|---|\n| Khu vực kinh tế Nhà nước | 636,5 | 846,7 |\n| Khu vực kinh tế ngoài Nhà nước | 843,6 | 4 481,2 |\n| Khu vực có vốn đầu tư nước ngoài | 1 565,5 | 7 698,8 |\n| Tổng | 3 045,6 | 13 026,8 |\n(Nguồn: Niên giám thống kê Việt Nam năm 2016, năm 2022)\nTổng giá trị sản xuất công nghiệp của nước ta năm 2021 tăng bao nhiêu lần so với năm 2010? (Làm tròn kết quả đến số thập phân thứ nhất)",
+    "acceptedAnswers": [
+      4.3
+    ],
+    "unit": "lần",
+    "explanation": {
+      "text": "Số lần = Năm sau : Năm gốc = 13 026,8 : 3 045,6 ≈ 4,28 -> làm tròn 4,3 lần."
+    }
+  }
+]

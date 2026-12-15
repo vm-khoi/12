@@ -202,9 +202,27 @@
         white-space: nowrap;
       }
 
-      .stats b {
-        color: var(--text);
-      }
+      .stats b { color: var(--text); }
+      .question-images,.explanation-images{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}
+      .question-images img,.explanation-images img{max-width:100%;max-height:440px;object-fit:contain;border:1px solid var(--border)}
+      .explanation{margin:16px 0;padding:14px 16px;border:1px solid #2563eb;background:#102b50;color:#eef5ff}
+      .explanation h3{font-weight:800;color:#fff}
+      .explanation-text{font-style:italic;white-space:pre-wrap}
+      .rich-text{min-width:0}
+      .rich-text-line{white-space:pre-wrap}
+      .data-table-wrap{max-width:100%;margin:12px 0;overflow-x:auto;border:1px solid var(--border);background:var(--surface)}
+      .data-table{width:100%;border-collapse:collapse;font-size:.94rem;line-height:1.45;text-align:left}
+      .data-table th,.data-table td{min-width:88px;padding:9px 12px;border:1px solid var(--border);white-space:pre-wrap}
+      .data-table th{background:var(--surface-2);font-weight:750}
+      .data-table td:first-child,.data-table th:first-child{min-width:160px}
+      #saInput.incorrect{border:2px solid var(--red);background:var(--red-soft);text-decoration:line-through;text-decoration-thickness:2px}
+      #saFeedback{margin:8px 0;padding:8px 10px;border:1px solid #175b34;background:#237344;color:#fff;font-weight:700}
+      #saHelp{margin:6px 0 12px;color:var(--muted);font-size:.9rem}
+      #submitSA{display:block;width:100%;margin-top:12px;border-color:#286342;color:#fff;background:#286342;font-weight:650}
+      #sa .explanation{margin-top:14px}
+      .review-answer-wrong{text-decoration:line-through;text-decoration-thickness:2px;color:var(--red)}
+      #saInput{display:block;width:100%;padding:12px;border:1px solid var(--border);color:var(--text);background:var(--surface);font:inherit}
+      #saHelp{color:var(--muted);font-size:.9rem}
 
       .barwrap {
         height: 8px;
@@ -282,6 +300,17 @@
         border-color: var(--red);
         color: var(--text);
         background: var(--red-soft);
+      }
+      .tfrow button.correct {
+        border-color: #175b34;
+        color: #fff;
+        background: #237344;
+        font-weight: 700;
+      }
+      .tfrow button.selected:not(.correct) {
+        border-color: #2563eb;
+        outline: 2px solid #2563eb;
+        outline-offset: 1px;
       }
 
       .review-option {
@@ -375,13 +404,7 @@
         background: var(--surface);
       }
 
-      .tfrow button.selected {
-        padding: 9px 12px;
-        border: 2px solid var(--green);
-        color: var(--text);
-        background: var(--green-soft);
-        font-weight: 700;
-      }
+      .tfrow button.selected{padding:9px 12px;border:2px solid #2563eb;outline:1px solid #2563eb;outline-offset:1px;color:var(--text);background:var(--surface);font-weight:700}
 
       .tfrow button:disabled {
         color: var(--text);
@@ -481,9 +504,7 @@
                 <div class="stats">
                   <span>Câu <b id="number">1</b>/<b id="total">0</b>
                   </span>
-                  <span>Điểm: <b id="score">0</b>
-                  </span>
-                  <span>Chuỗi đúng: <b id="streak">0</b>
+<span>Chuỗi đúng: <b id="streak">0</b>
                   </span>
                   <span>Thời gian: <b id="timer">0s</b>
                   </span>
@@ -496,19 +517,17 @@
                 </p>
                 <h2 id="question">
                 </h2>
-                <div id="mcq">
+                <div id="questionImages" class="question-images" hidden></div>
+                <div id="mcq"></div><div id="tf" hidden>
                 </div>
-                <div id="tf" hidden>
-                </div>
-                <p>
-                  <button id="submitTF" hidden>Chấm Đúng / Sai</button> <button id="next" hidden>Câu tiếp theo</button>
+                <div id="sa" hidden><input id="saInput" type="text" inputmode="decimal" autocomplete="off" aria-label="Đáp án số"><p id="saHelp">Chấp nhận cả dấu . hoặc , làm dấu thập phân.</p><p id="saFeedback" hidden></p><div id="saExplanation" class="explanation" hidden></div><button id="submitSA">Nộp đáp án</button></div>
+                <div id="explanation" class="explanation" hidden></div>
+                <p><button id="submitTF" hidden>Chấm Đúng / Sai</button> <button id="next" hidden>Câu tiếp theo</button>
                   </p>
                 </section>
                 <section id="result" hidden>
                   <h2>Kết quả</h2>
-                    <p>Điểm: <b id="finalScore">0</b>
-                    </p>
-                    <p>Đúng: <b id="finalRight">0</b> · Sai / hết giờ: <b id="finalWrong">0</b>
+<p>Đúng: <b id="finalRight">0</b> · Sai / hết giờ: <b id="finalWrong">0</b>
                     </p>
                     <p>Tỉ lệ đúng: <b id="finalPct">0%</b>
                     </p>
@@ -526,7 +545,7 @@ function applyTheme(theme){document.documentElement.dataset.theme=theme;const da
 const savedTheme=localStorage.getItem("quiz-theme");
 applyTheme(savedTheme||"light");
 themeToggle.addEventListener("click",()=>{const next=document.documentElement.dataset.theme==="dark"?"light":"dark";applyTheme(next);localStorage.setItem("quiz-theme",next);});
-let questions=[],index=0,score=0,streak=0,history=[],timer=null,totalTime=0,left=0,tfChoices={};
+let questions=[],index=0,streak=0,history=[],timer=null,totalTime=0,left=0,tfChoices={};
 const subject=$("subject"),exam=$("exam"),scope=$("scope"),scopeGroup=$("scopeGroup"),startBtn=$("startBtn");
 let subjects=[];
 const manifestUrl="https://raw.githubusercontent.com/vm-khoi/12/main/data/index.json?v="+Date.now();
@@ -593,12 +612,13 @@ async function startGame(){
  try{
   const files=selectedExam.files.length===1?selectedExam.files:(scope.value==="all"?selectedExam.files:[selectedExam.files[Number(scope.value)]]);
   const loaded=await Promise.all(files.map(f=>fetch("https://raw.githubusercontent.com/vm-khoi/12/main/"+f.path.split("/").map(encodeURIComponent).join("/"),{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("Không tải được "+f.path);return r.json();})));
-  const bank=loaded.flat(),mcqs=bank.filter(q=>q.type!=="tf").map(q=>{const opts=shuffle(q.options);return {...q,type:"mcq",options:opts,correctIndex:opts.indexOf(q.correctText)};}),tfs=bank.filter(q=>q.type==="tf").map(q=>{const ids=q.subQuestions.map(s=>s.id);const contents=shuffle(q.subQuestions);return {...q,subQuestions:ids.map((id,i)=>({...contents[i],id}))};});
-  questions=shuffle([...shuffle(mcqs),...shuffle(tfs)]);
+  const bank=loaded.flat(),normalized=bank.map(q=>({...q,type:["short","short_answer"].includes(q.type)?"short":q.type||"mcq"}));
+  const mcqs=normalized.filter(q=>q.type==="mcq").map(q=>{const opts=shuffle(q.options||[]);return {...q,options:opts,correctIndex:opts.indexOf(q.correctText)};});
+  const tfs=normalized.filter(q=>q.type==="tf");
+  const sas=normalized.filter(q=>q.type==="short");
+  questions=shuffle([...shuffle(mcqs),...shuffle(tfs),...shuffle(sas)]);
   if(!questions.length)throw Error("Bộ câu hỏi đang chọn không có dữ liệu.");
-  index=0;score=0;streak=0;history=[];
-  $("start").hidden=true;$("result").hidden=true;$("game").hidden=false;
-  $("total").textContent=questions.length;$("score").textContent="0";$("streak").textContent="0";
+  index=0;streak=0;history=[];$("start").hidden=true;$("result").hidden=true;$("game").hidden=false;$("total").textContent=questions.length;$("streak").textContent="0";
   $("status").textContent="";
   showQuestion();
  }catch(e){
@@ -606,15 +626,56 @@ async function startGame(){
  }
 }
 discoverSubjects().catch(e=>{$("status").textContent="Lỗi tải danh sách môn học: "+e.message;startBtn.disabled=true;});
-function qTime(q){if(q.type==="tf")return 50;const len=(q.q+" "+q.options.join(" ")).length;return len<120?15:len<220?25:35;}
-function showQuestion(){clearInterval(timer);tfChoices={};$("submitTF").dataset.graded="false";$("submitTF").textContent="Chấm Đúng / Sai";const q=questions[index];$("number").textContent=index+1;$("question").textContent=q.q;$("next").hidden=true;$("submitTF").hidden=true;$("mcq").innerHTML="";$("tf").innerHTML="";$("kind").textContent=q.type==="tf"?"Trắc nghiệm Đúng / Sai":"Trắc nghiệm chọn một đáp án";if(q.type==="tf"){q.subQuestions.forEach(s=>{const row=document.createElement("div");row.className="tfrow";row.dataset.id=s.id;const p=document.createElement("p");p.textContent=s.id+") "+s.text;const controls=document.createElement("div");["Đúng","Sai"].forEach((label,i)=>{const b=document.createElement("button");b.textContent=label;b.onclick=()=>chooseTF(s.id,i===0,b);b.className="choice";controls.append(b);});row.append(p,controls);$("tf").append(row);});$("tf").hidden=false;$("mcq").hidden=true;$("submitTF").hidden=false;$("submitTF").disabled=true;}else{q.options.forEach((o,i)=>{const b=document.createElement("button");b.className="option";b.textContent=["A","B","C","D"][i]+". "+o;b.onclick=()=>answerMCQ(i);$("mcq").append(b);});$("tf").hidden=true;$("mcq").hidden=false;}startTimer(qTime(q));}
+function qTime(q){if(q.type==="tf")return 50;if(q.type==="short")return 30;const len=(q.q+" "+(q.options||[]).join(" ")).length;return len<120?15:len<220?25:35;}
+function splitTableRow(line){return line.trim().replace(/^\|/,"").replace(/\|$/,"").split("|").map(cell=>cell.trim());}
+function isTableSeparator(line){const cells=splitTableRow(line);return cells.length>1&&cells.every(cell=>/^:?-{3,}:?$/.test(cell));}
+function isTableRow(line){return line.includes("|")&&splitTableRow(line).length>1;}
+function renderRichText(container,value){
+ container.replaceChildren();
+ const lines=String(value??"").replace(/\r\n?/g,"\n").split("\n");
+ let i=0;
+ while(i<lines.length){
+  if(i+1<lines.length&&isTableRow(lines[i])&&isTableSeparator(lines[i+1])){
+   const headers=splitTableRow(lines[i]),rows=[];i+=2;
+   while(i<lines.length&&isTableRow(lines[i])){rows.push(splitTableRow(lines[i]));i++;}
+   const wrap=document.createElement("div");wrap.className="data-table-wrap";
+   const table=document.createElement("table");table.className="data-table";
+   const thead=document.createElement("thead"),headRow=document.createElement("tr");
+   headers.forEach(value=>{const th=document.createElement("th");th.scope="col";th.textContent=value;headRow.append(th);});
+   thead.append(headRow);table.append(thead);const tbody=document.createElement("tbody");
+   rows.forEach(cells=>{const row=document.createElement("tr");headers.forEach((_,index)=>{const td=document.createElement("td");td.textContent=cells[index]??"";row.append(td);});tbody.append(row);});
+   table.append(tbody);wrap.append(table);container.append(wrap);continue;
+  }
+  const line=document.createElement("span");line.className="rich-text-line";line.textContent=lines[i++];container.append(line);
+  if(i<lines.length)container.append(document.createElement("br"));
+ }
+ container.classList.add("rich-text");
+}
+function showQuestion(){
+ clearInterval(timer);tfChoices={};$("submitTF").dataset.graded="false";$("submitTF").textContent="Chấm Đúng / Sai";$("submitSA").disabled=false;$("submitSA").textContent="Nộp đáp án";$("saInput").disabled=false;$("saInput").value="";$("saInput").classList.remove("incorrect");$("saFeedback").hidden=true;$("saFeedback").textContent="";$("saExplanation").hidden=true;$("saExplanation").innerHTML="";
+ const q=questions[index];$("number").textContent=index+1;renderRichText($("question"),q.q);$("next").hidden=true;$("submitTF").hidden=true;$("submitSA").hidden=true;$("mcq").innerHTML="";$("tf").innerHTML="";$("questionImages").innerHTML="";$("explanation").innerHTML="";$("explanation").hidden=true;$("saExplanation").innerHTML="";$("saExplanation").hidden=true;
+ renderImages($("questionImages"),q.images);$("kind").textContent=q.type==="tf"?"Trắc nghiệm Đúng / Sai":q.type==="short"?"Câu hỏi trả lời ngắn":"Trắc nghiệm chọn một đáp án";
+ if(q.type==="tf"){(q.subQuestions||[]).forEach(sub=>{const row=document.createElement("div");row.className="tfrow";row.dataset.id=sub.id;const p=document.createElement("p");renderRichText(p,sub.id+") "+sub.text);const controls=document.createElement("div");["Đúng","Sai"].forEach((label,i)=>{const b=document.createElement("button");b.textContent=label;b.onclick=()=>chooseTF(sub.id,i===0,b);controls.append(b);});row.append(p,controls);$("tf").append(row);});$("tf").hidden=false;$("mcq").hidden=true;$("sa").hidden=true;$("submitTF").hidden=false;$("submitTF").disabled=true;
+ }else if(q.type==="short"){$("tf").hidden=true;$("mcq").hidden=true;$("sa").hidden=false;$("submitSA").hidden=false;
+ }else{(q.options||[]).forEach((o,i)=>{const b=document.createElement("button");b.className="option";b.textContent=["A","B","C","D"][i]+". "+o;b.onclick=()=>answerMCQ(i);$("mcq").append(b);});$("tf").hidden=true;$("mcq").hidden=false;$("sa").hidden=true;}
+ startTimer(qTime(q));
+}
+function asArray(v){return v==null||v===""?[]:Array.isArray(v)?v:[v];}
+function resolveImageSrc(src){if(subject.value!==""&&subjects[Number(subject.value)]?.label==="ĐL12"&&exam.value!==""&&subjects[Number(subject.value)]?.exams[Number(exam.value)]?.label==="CHKI"&&["E50.webp","Q37.webp"].includes(src))return "data/ĐL12/CHKI/images/"+src;return src;}
+function renderImages(el,values){el.innerHTML="";const imgs=asArray(values).filter(x=>typeof x==="string"&&x.trim());imgs.forEach(src=>{const img=document.createElement("img");img.src=resolveImageSrc(src);img.alt="Hình minh họa";img.loading="lazy";el.append(img);});el.hidden=!imgs.length;}
+function explanationContent(q){const v=q.explanation;if(v==null||v==="")return null;if(typeof v==="string")return {text:v,images:asArray(q.explanationImages)};if(Array.isArray(v))return {text:v.filter(x=>typeof x==="string").join("\n"),images:asArray(q.explanationImages).concat(v.filter(x=>x&&typeof x==="object").flatMap(x=>asArray(x.images||x.image)))};if(typeof v==="object")return {text:v.text||v.content||"",images:asArray(v.images||v.image).concat(asArray(q.explanationImages))};return null;}
+function showExplanation(q){const d=explanationContent(q),el=$("explanation");el.innerHTML="";if(!d||(!d.text&&!d.images.length)){el.hidden=true;return;}const h=document.createElement("h3");h.textContent="Giải thích";el.append(h);if(d.text){const p=document.createElement("div");p.className="explanation-text";renderRichText(p,d.text);el.append(p);}const imgs=document.createElement("div");imgs.className="explanation-images";renderImages(imgs,d.images);if(!imgs.hidden)el.append(imgs);el.hidden=false;}
 function startTimer(seconds){totalTime=seconds;left=seconds;updateTimer();timer=setInterval(()=>{left=Math.max(0,left-.1);updateTimer();if(left<=0){clearInterval(timer);timeoutQuestion();}},100);}
 function updateTimer(){$("timer").textContent=Math.ceil(left)+"s";$("bar").style.width=(left/totalTime*100)+"%";$("bar").style.backgroundColor=left/totalTime>.5?"#176b3b":left/totalTime>.2?"#c58a00":"#c62828";}
-function disableAll(){document.querySelectorAll("#mcq button,#tf button,#submitTF").forEach(b=>b.disabled=true);}
-function addHistory(correct,extra={}){history.push({q:questions[index],number:index+1,correct,timeout:false,time:totalTime-left,points:extra.points||0,...extra});}
-function timeoutQuestion(){disableAll();streak=0;$("streak").textContent=streak;addHistory(false,{timeout:true});$("next").hidden=false;}
-function award(base){const speed=Math.max(base/2,Math.round(base*(left/totalTime)));const bonus=streak>0?streak*100:0;streak++;score+=speed+bonus;$("score").textContent=score.toLocaleString("vi-VN");$("streak").textContent=streak;return speed+bonus;}
-function answerMCQ(selected){clearInterval(timer);const q=questions[index];disableAll();const ok=selected===q.correctIndex;let points=0;if(ok)points=award(1000);else{streak=0;$("streak").textContent=0;}[...$("mcq").children].forEach((b,i)=>{if(i===q.correctIndex)b.classList.add("correct");if(i===selected&&!ok)b.classList.add("wrong");});addHistory(ok,{selected,correctIndex:q.correctIndex,points});$("next").hidden=false;}
+function disableAll(){document.querySelectorAll("#mcq button,#tf button,#submitTF,#submitSA,#saInput").forEach(b=>b.disabled=true);}
+function addHistory(correct,extra={}){history.push({q:questions[index],number:index+1,correct,timeout:false,time:totalTime-left,...extra});}
+function timeoutQuestion(){const q=questions[index];disableAll();streak=0;$("streak").textContent=0;
+ if(q.type==="mcq"){[...$("mcq").children].forEach((b,i)=>{if(i===q.correctIndex)b.classList.add("correct");});addHistory(false,{timeout:true});}
+ else if(q.type==="tf"){const results={};(q.subQuestions||[]).forEach(sub=>{const selected=tfChoices[sub.id];results[sub.id]={selected,correct:sub.answer,isCorrect:selected===sub.answer};const row=[...$("tf").children].find(x=>x.dataset.id===sub.id);if(row){row.classList.add(selected===sub.answer?"correct":"wrong");[...row.querySelectorAll("button")].forEach((b,i)=>{if((i===0)===sub.answer)b.classList.add("correct");if((i===0)===selected)b.classList.add("selected");});}});addHistory(false,{timeout:true,tfResults:results});}
+ else{const expected=expectedAnswers(q);addHistory(false,{timeout:true,userAnswer:$("saInput").value,expected});showSAFeedback(false,expected);showSAExplanation(q);$("submitSA").textContent="Câu tiếp theo";$("submitSA").disabled=false;}
+ if(q.type!=="short")showExplanation(q);$("next").hidden=q.type==="short";
+}
+function answerMCQ(selected){clearInterval(timer);const q=questions[index];disableAll();const ok=selected===q.correctIndex;streak=ok?streak+1:0;$("streak").textContent=streak;[...$("mcq").children].forEach((b,i)=>{if(i===q.correctIndex)b.classList.add("correct");if(i===selected&&!ok)b.classList.add("wrong");});addHistory(ok,{selected,correctIndex:q.correctIndex});showExplanation(q);$("next").hidden=false;}
 function chooseTF(id,value,button){
  tfChoices[id]=value;
  button.parentElement.querySelectorAll("button").forEach(b=>b.classList.remove("selected"));
@@ -622,9 +683,14 @@ function chooseTF(id,value,button){
  const required=questions[index].subQuestions.length;
  $("submitTF").disabled=Object.keys(tfChoices).length!==required;
 }
-function submitTF(){const q=questions[index];if(Object.keys(tfChoices).length!==q.subQuestions.length){alert("Vui lòng chọn Đúng hoặc Sai cho tất cả các ý!");return;}clearInterval(timer);disableAll();let ok=true;const results={};q.subQuestions.forEach(s=>{const correct=tfChoices[s.id]===s.answer;results[s.id]={selected:tfChoices[s.id],correct:s.answer,isCorrect:correct};if(!correct)ok=false;const row=[...$("tf").children].find(x=>x.dataset.id===s.id);row.classList.add(correct?"correct":"wrong");});let points=0;if(ok)points=award(1200);else{streak=0;$("streak").textContent=0;}addHistory(ok,{tfResults:results,points});$("submitTF").dataset.graded="true";$("submitTF").textContent="Câu tiếp theo";$("submitTF").disabled=false;}
+function submitTF(){const q=questions[index];if(Object.keys(tfChoices).length!==q.subQuestions.length){alert("Vui lòng chọn Đúng hoặc Sai cho tất cả các ý!");return;}clearInterval(timer);disableAll();let ok=true;const results={};q.subQuestions.forEach(sub=>{const correct=tfChoices[sub.id]===sub.answer;results[sub.id]={selected:tfChoices[sub.id],correct:sub.answer,isCorrect:correct};if(!correct)ok=false;const row=[...$("tf").children].find(x=>x.dataset.id===sub.id);row.classList.add(correct?"correct":"wrong");[...row.querySelectorAll("button")].forEach((b,i)=>{if((i===0)===sub.answer)b.classList.add("correct");if((i===0)===tfChoices[sub.id])b.classList.add("selected");});});streak=ok?streak+1:0;$("streak").textContent=streak;addHistory(ok,{tfResults:results});showExplanation(q);$("submitTF").dataset.graded="true";$("submitTF").textContent="Câu tiếp theo";$("submitTF").disabled=false;}
+function expectedAnswers(q){return asArray(q.acceptedAnswers??q.acceptedAnswer??q.answers??q.correctText??q.answer??q.correctAnswer).map(x=>String(x).trim());}
+function numeric(v){const t=String(v??"").trim().replace(",",".");if(!/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)$/.test(t))return null;const n=Number(t);return Number.isFinite(n)?n:null;}
+function showSAFeedback(correct,expected){const input=$("saInput"),feedback=$("saFeedback");input.classList.toggle("incorrect",!correct);feedback.hidden=false;feedback.textContent="Đáp án đúng: "+expected.join(" / ");}
+function showSAExplanation(q){const d=explanationContent(q),el=$("saExplanation");el.innerHTML="";if(!d||(!d.text&&!d.images.length)){el.hidden=true;return;}const h=document.createElement("h3");h.textContent="Giải thích";el.append(h);if(d.text){const p=document.createElement("div");p.className="explanation-text";renderRichText(p,d.text);el.append(p);}const imgs=document.createElement("div");imgs.className="explanation-images";renderImages(imgs,d.images);if(!imgs.hidden)el.append(imgs);el.hidden=false;}
+function submitSA(){const q=questions[index],raw=$("saInput").value.trim(),value=numeric(raw),expected=expectedAnswers(q),valid=expected.map(numeric).filter(x=>x!==null);if(value===null){$("saHelp").textContent="Vui lòng nhập một số hợp lệ.";return;}clearInterval(timer);disableAll();const ok=valid.some(x=>x===value);streak=ok?streak+1:0;$("streak").textContent=streak;addHistory(ok,{userAnswer:raw,expected});showSAFeedback(ok,expected);showSAExplanation(q);$("submitSA").textContent="Câu tiếp theo";$("submitSA").disabled=false;$("next").hidden=true;}
 function nextQuestion(){index++;if(index<questions.length)showQuestion();else finish();}
-function finish(){clearInterval(timer);$("reviewDetails").open=false;$("game").hidden=true;$("result").hidden=false;const right=history.filter(x=>x.correct).length;const wrong=history.length-right;$("finalScore").textContent=score.toLocaleString("vi-VN");$("finalRight").textContent=right;$("finalWrong").textContent=wrong;$("finalPct").textContent=(right/history.length*100).toFixed(1)+"%";renderReview();}
+function finish(){clearInterval(timer);$("reviewDetails").open=false;$("game").hidden=true;$("result").hidden=false;const right=history.filter(x=>x.correct).length,wrong=history.length-right;$("finalRight").textContent=right;$("finalWrong").textContent=wrong;$("finalPct").textContent=(right/history.length*100).toFixed(1)+"%";renderReview();}
 function renderReview(){
  const box=$("review");
  box.innerHTML="";
@@ -635,15 +701,16 @@ function renderReview(){
   const title=document.createElement("h3");
   title.textContent="Câu "+h.number+(h.timeout?" · Hết giờ":"");
   const q=document.createElement("p");
-  q.textContent=h.q.q;
+  renderRichText(q,h.q.q);
   card.append(title,q);
+  renderImagesForReview(card,h.q.images);
   if(h.q.type==="tf"){
    h.q.subQuestions.forEach(sub=>{
     const result=h.tfResults?.[sub.id];
     const row=document.createElement("div");
     row.className="review-tfrow";
     const statement=document.createElement("p");
-    statement.textContent=sub.id+") "+sub.text;
+    renderRichText(statement,sub.id+") "+sub.text);
     const controls=document.createElement("div");
     [true,false].forEach(value=>{
      const button=document.createElement("button");
@@ -658,19 +725,22 @@ function renderReview(){
     row.append(statement,controls);
     card.append(row);
    });
+  }else if(h.q.type==="short"){const u=document.createElement("p");u.textContent="Câu trả lời của bạn: "+(h.userAnswer||"(không trả lời)");if(!h.correct)u.classList.add("review-answer-wrong");card.append(u);const a=document.createElement("p");a.textContent="Đáp án: "+(h.expected||expectedAnswers(h.q)).join(" / ");card.append(a);
   }else{
-   h.q.options.forEach((option,i)=>{
+   (h.q.options||[]).forEach((option,i)=>{
     const p=document.createElement("p");
     p.className="review-option"+(i===h.q.correctIndex?" correct":i===h.selected?" wrong":"");
     p.textContent=["A","B","C","D"][i]+". "+option;
     card.append(p);
    });
   }
+  const ex=explanationContent(h.q);if(ex&&(ex.text||ex.images.length)){const panel=document.createElement("div");panel.className="explanation";const heading=document.createElement("h3");heading.textContent="Giải thích";panel.append(heading);if(ex.text){const p=document.createElement("div");p.className="explanation-text";renderRichText(p,ex.text);panel.append(p);}const im=document.createElement("div");im.className="explanation-images";renderImages(im,ex.images);if(!im.hidden)panel.append(im);card.append(panel);}
   box.append(card);
  });
  $("reviewDetails").hidden=missed.length===0;
 }
+function renderImagesForReview(card,values){const imgs=asArray(values).filter(x=>typeof x==="string"&&x.trim());if(!imgs.length)return;const wrap=document.createElement("div");wrap.className="question-images";imgs.forEach(src=>{const img=document.createElement("img");img.src=resolveImageSrc(src);img.alt="Hình minh họa câu hỏi";img.loading="lazy";wrap.append(img);});card.append(wrap);}
 function restart(){clearInterval(timer);$("result").hidden=true;$("start").hidden=false;$("status").textContent="";}
-$("startBtn").onclick=startGame;$("submitTF").onclick=()=>{$("submitTF").dataset.graded==="true"?nextQuestion():submitTF();};$("next").onclick=nextQuestion;$("restart").onclick=restart;
+$("startBtn").onclick=startGame;$("submitTF").onclick=()=>{$("submitTF").dataset.graded==="true"?nextQuestion():submitTF();};$("submitSA").onclick=()=>{$("submitSA").textContent==="Câu tiếp theo"?nextQuestion():submitSA();};$("saInput").addEventListener("keydown",e=>{if(e.key==="Enter"&&!$("submitSA").disabled){$("submitSA").textContent==="Câu tiếp theo"?nextQuestion():submitSA();}});$("next").onclick=nextQuestion;$("restart").onclick=restart;
 </script></body>
                     </html>

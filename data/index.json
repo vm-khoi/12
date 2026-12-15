@@ -48,6 +48,32 @@
           ]
         }
       ]
+    },
+    {
+      "label": "ĐL12",
+      "exams": [
+        {
+          "label": "CHKI",
+          "files": [
+            {
+              "path": "data/ĐL12/CHKI/Dân cư & Xã hội.json",
+              "label": "Dân cư & Xã hội"
+            },
+            {
+              "path": "data/ĐL12/CHKI/Kinh tế.json",
+              "label": "Kinh tế"
+            },
+            {
+              "path": "data/ĐL12/CHKI/Dạng 2 - Đúng Sai.json",
+              "label": "Dạng 2 - Đúng Sai"
+            },
+            {
+              "path": "data/ĐL12/CHKI/Dạng 3 - Trả lời ngắn.json",
+              "label": "Dạng 3 - Trả lời ngắn"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,688 @@
+[
+  {
+    "id": 1,
+    "q": "Việc áp dụng rộng rãi các biện pháp thâm canh trong sản xuất lúa nhằm mục đích chủ yếu nào sau đây?",
+    "options": [
+      "Tăng nhanh diện tích.",
+      "Giảm mạnh sản lượng.",
+      "Nâng cao năng suất.",
+      "Phòng trừ dịch bệnh."
+    ],
+    "correctText": "Nâng cao năng suất.",
+    "explanation": {
+      "text": "Do áp dụng rộng rãi các biện pháp thâm canh nông nghiệp, đưa vào sử dụng phổ biến các giống mới nên năng suất lúa nước ta tăng nhanh, nhất là vụ lúa đông xuân."
+    }
+  },
+  {
+    "id": 2,
+    "q": "Phát triển cây công nghiệp lâu năm và chăn nuôi gia súc lớn là thế mạnh của vùng",
+    "options": [
+      "trung du và đồng bằng.",
+      "đồng bằng ven biển.",
+      "miền núi và đồng bằng.",
+      "trung du và miền núi."
+    ],
+    "correctText": "trung du và miền núi.",
+    "explanation": {
+      "text": "Trung du, miền núi thuận lợi cho phát triển cây công nghiệp, chăn nuôi gia súc lớn. Ở vùng đồng bằng với địa hình bằng phẳng, đất phù sa màu mỡ thuận lợi cho phát triển các cây ngắn ngày, thâm canh tăng vụ,..."
+    }
+  },
+  {
+    "id": 3,
+    "q": "Tính mùa vụ trong sản xuất nông nghiệp nhiệt đới nước ta chủ yếu do sự phân hóa của yếu tố tự nhiên nào sau đây?",
+    "options": [
+      "Đất đai.",
+      "Địa hình.",
+      "Khí hậu.",
+      "Sinh vật."
+    ],
+    "correctText": "Khí hậu.",
+    "explanation": {
+      "text": "Tính mùa vụ trong sản xuất nông nghiệp nhiệt đới nước ta chủ yếu do sự phân hóa về các yếu tố của khí hậu theo hướng Bắc - Nam; Đông - Tây và theo độ cao."
+    }
+  },
+  {
+    "id": 4,
+    "q": "Trong những năm qua, nội bộ ngành nông nghiệp của nước ta có sự chuyển dịch cơ cấu theo hướng nào sau đây?",
+    "options": [
+      "Tỉ trọng ngành trồng trọt giảm, tỉ trọng ngành chăn nuôi tăng.",
+      "Tỉ trọng ngành trồng trọt tăng, tỉ trọng ngành chăn nuôi giảm.",
+      "Tỉ trọng ngành trồng trọt tăng và dịch vụ nông nghiệp giảm.",
+      "Tỉ trọng ngành chăn nuôi giảm và dịch vụ nông nghiệp tăng."
+    ],
+    "correctText": "Tỉ trọng ngành trồng trọt giảm, tỉ trọng ngành chăn nuôi tăng.",
+    "explanation": {
+      "text": "Cơ cấu nông nghiệp đang có sự chuyển dịch theo hướng giảm tỉ trọng ngành trồng trọt, tăng tỉ trọng ngành chăn nuôi và dịch vụ nông nghiệp."
+    }
+  },
+  {
+    "id": 5,
+    "q": "Cơ cấu GDP phân theo thành phần kinh tế, thành phần nào sau đây có vai trò ngày càng quan trọng và tỉ trọng tăng nhanh nhất?",
+    "options": [
+      "Kinh tế nhà nước.",
+      "Kinh tế tập thể.",
+      "Có vốn đầu tư nước ngoài.",
+      "Kinh tế tư nhân."
+    ],
+    "correctText": "Có vốn đầu tư nước ngoài.",
+    "explanation": {
+      "text": "Trong cơ cấu GDP phân theo thành phần kinh tế, có vai trò ngày càng quan trọng và tỉ trọng tăng nhanh nhất là kinh tế có vốn đầu tư nước ngoài. Kinh tế có vốn đầu tư nước ngoài có vai trò lớn trong thu hút vốn đầu tư, công nghệ, phương thức quản lí hiện đại, góp phần thúc đẩy quá trình tham gia vào chuỗi giá trị sản xuất toàn cầu và hội nhập quốc tế của nước ta."
+    }
+  },
+  {
+    "id": 6,
+    "q": "Một mô hình sản xuất hàng hóa trong ngành chăn nuôi nước ta hiện nay là",
+    "options": [
+      "hợp tác xã chăn nuôi theo hình thức quảng canh.",
+      "kinh tế hộ gia đình sản xuất quy mô nhỏ, tự cấp.",
+      "chăn nuôi trang trại theo hình thức công nghiệp.",
+      "kinh tế hộ gia đình chăn nuôi hướng quảng canh."
+    ],
+    "correctText": "chăn nuôi trang trại theo hình thức công nghiệp.",
+    "explanation": {
+      "text": "Một mô hình sản xuất hàng hóa trong ngành chăn nuôi nước ta là chăn nuôi trang trại theo hình thức công nghiệp."
+    }
+  },
+  {
+    "id": 7,
+    "q": "Vùng đồng bằng có thế mạnh nào sau đây?",
+    "options": [
+      "Thâm canh, tăng vụ.",
+      "Cây lâu năm.",
+      "Khai thác khoáng sản.",
+      "Chăn nuôi gia súc lớn."
+    ],
+    "correctText": "Thâm canh, tăng vụ.",
+    "explanation": {
+      "text": "Ở vùng đồng bằng với địa hình bằng phẳng, đất phù sa màu mỡ thuận lợi cho phát triển các cây ngắn ngày, thâm canh tăng vụ. Chăn nuôi gia súc lớn, cây công nghiệp lâu năm và khai thác khoáng sản là thế mạnh ở trung du và miền núi."
+    }
+  },
+  {
+    "id": 8,
+    "q": "Điều kiện thúc đẩy ngành chăn nuôi phát triển không phải là",
+    "options": [
+      "thức ăn chăn nuôi đảm bảo.",
+      "thức ăn công nghiệp nhiều.",
+      "dịch vụ giống và thú y tốt.",
+      "dịch bệnh nhiều, thiên tai."
+    ],
+    "correctText": "dịch bệnh nhiều, thiên tai.",
+    "explanation": {
+      "text": "Những điều kiện thúc đẩy ngành chăn nuôi ở nước ta phát triển là cơ sở thức ăn chăn nuôi được đảm bảo tốt hơn từ hoa màu lương thực, đồng cỏ, phụ phẩm của ngành thủy sản, thức ăn chế biến công nghiệp. Đồng thời, các dịch vụ về giống, thú y đã có nhiều tiến bộ và đang phát triển rộng khắp."
+    }
+  },
+  {
+    "id": 9,
+    "q": "Vùng nào sau đây ở nước ta đứng đầu về diện tích và sản lượng lúa?",
+    "options": [
+      "Đồng bằng sông Cửu Long.",
+      "Duyên hải Nam Trung Bộ và Tây Nguyên.",
+      "Trung du và miền núi phía Bắc.",
+      "Đồng bằng sông Hồng."
+    ],
+    "correctText": "Đồng bằng sông Cửu Long.",
+    "explanation": {
+      "text": "Đồng bằng sông Cửu Long là vùng sản xuất lương thực lớn nhất, chiếm 53,8% diện tích gieo trồng và 55,5% sản lượng lúa cả nước (năm 2021). Đồng bằng sông Hồng là vùng sản xuất lương thực lớn thứ hai của nước ta."
+    }
+  },
+  {
+    "id": 10,
+    "q": "Ở nước ta hiện nay, cây ăn quả được trồng nhiều nhất ở vùng nào sau đây?",
+    "options": [
+      "Bắc Trung Bộ, Duyên hải Nam Trung Bộ và Tây Nguyên.",
+      "Trung du và miền núi phía Bắc, Bắc Trung Bộ.",
+      "Đồng bằng sông Hồng, Bắc Trung Bộ.",
+      "Đồng bằng sông Cửu Long, Đông Nam Bộ."
+    ],
+    "correctText": "Đồng bằng sông Cửu Long, Đông Nam Bộ.",
+    "explanation": {
+      "text": "Các mô hình trồng cây ăn quả hữu cơ, VietGAP, công nghệ cao được áp dụng rộng rãi để nâng cao chất lượng và giá trị sản phẩm. Cây ăn quả được trồng tập trung ở ba vùng: Đồng bằng sông Cửu Long, Trung du và miền núi phía Bắc, Đông Nam Bộ."
+    }
+  },
+  {
+    "id": 11,
+    "q": "Khu vực kinh tế Nhà nước có đặc điểm nào sau đây?",
+    "options": [
+      "Có tỉ trọng lớn nhất trong cơ cấu GDP.",
+      "Giữ vai trò chủ đạo trong nền kinh tế.",
+      "Phát huy các nguồn lực trong nhân dân.",
+      "Quản lí các hoạt động vui chơi giải trí."
+    ],
+    "correctText": "Giữ vai trò chủ đạo trong nền kinh tế.",
+    "explanation": {
+      "text": "Kinh tế Nhà nước giữ vai trò chủ đạo, nắm giữ những ngành then chốt và những lĩnh vực trọng yếu của nền kinh tế. Kinh tế Nhà nước có vai trò quan trọng trong việc ổn định kinh tế vĩ mô, định hướng phát triển kinh tế - xã hội chung của đất nước."
+    }
+  },
+  {
+    "id": 12,
+    "q": "Hiện nay ở nước ta có số lượng gia cầm tăng nhanh do",
+    "options": [
+      "công nghiệp chế biến phát triển.",
+      "nguồn thức ăn ngày càng nhiều.",
+      "thị trường nước ngoài rộng lớn.",
+      "khống chế được mọi dịch bệnh."
+    ],
+    "correctText": "công nghiệp chế biến phát triển.",
+    "explanation": {
+      "text": "Do sự phát triển mạnh của công nghiệp chế biến thức ăn nên số lượng gia cầm ở nước ta tăng nhanh. Năm 2021, tổng đàn gia cầm là 524,1 triệu con. Gà được nuôi nhiều ở vùng Đồng bằng sông Hồng và Đồng bằng sông Cửu Long với tỉ trọng lần lượt khoảng 23% và 22% tổng số lượng đàn gà cả nước (năm 2021). Vịt được nuôi nhiều nhất ở vùng Đồng bằng sông Cửu Long."
+    }
+  },
+  {
+    "id": 13,
+    "q": "Ngành kinh tế nào sau đây có đóng góp vào GDP cao nhất?",
+    "options": [
+      "Công nghiệp.",
+      "Dịch vụ.",
+      "Nông nghiệp.",
+      "Xây dựng."
+    ],
+    "correctText": "Dịch vụ.",
+    "explanation": {
+      "text": "Dịch vụ là ngành kinh tế có đóng góp vào GDP của cả nước lớn nhất và ngày càng tăng theo thời gian, năm 2021 đóng góp hơn 41% vào cơ cấu GDP theo ngành kinh tế."
+    }
+  },
+  {
+    "id": 14,
+    "q": "Ven các thành phố lớn hiện nay phát triển mạnh chăn nuôi gia súc lớn nào sau đây?",
+    "options": [
+      "Bò thit.",
+      "Bò sữa.",
+      "Trâu thịt.",
+      "Ngựa."
+    ],
+    "correctText": "Bò sữa.",
+    "explanation": {
+      "text": "Chăn nuôi bò sữa phát triển mạnh gần các thành phố, đô thị lớn như Hà Nội, TP Hồ Chí Minh nhằm đáp ứng nhu cầu ngày càng cao của người dân."
+    }
+  },
+  {
+    "id": 15,
+    "q": "Nguyên nhân nào làm tăng thêm tính bấp bênh trong sản xuất nông nghiệp của nước ta?",
+    "options": [
+      "Nhu cầu thị trường luôn biến đổi.",
+      "Kinh nghiệm của nguồn lao động.",
+      "Tính chất nhiệt đới ẩm gió mùa.",
+      "Sự phát triển của các ngành kinh tế."
+    ],
+    "correctText": "Tính chất nhiệt đới ẩm gió mùa.",
+    "explanation": {
+      "text": "Nguyên nhân làm tăng thêm tính bấp bênh trong sản xuất nông nghiệp của nước ta là tính chất nhiệt đới ẩm gió mùa. Bởi điều kiện này gây ra các khó khăn như độ ẩm cao (khó bảo quản nông sản), điều kiện nóng ẩm (dễ sinh dịch bệnh), nhiều thiên tai bão lũ,..."
+    }
+  },
+  {
+    "id": 16,
+    "q": "Đối với ngành chăn nuôi, khó khăn nào sau đây đã được khắc phục?",
+    "options": [
+      "Hiệu quả chăn nuôi chưa cao và chưa ổn định.",
+      "Dịch bệnh hại đe dọa tràn lan trên diện rộng.",
+      "Giống gia súc, gia cầm cho năng suất vẫn thấp.",
+      "Cơ sở thức ăn chăn nuôi không được đảm bảo."
+    ],
+    "correctText": "Cơ sở thức ăn chăn nuôi không được đảm bảo.",
+    "explanation": {
+      "text": "Cơ sở thức ăn cho chăn nuôi ngày càng được đảm bảo (đồng cỏ, sản phẩm ngành trồng trọt, thủy sản, thức ăn công nghiệp) -> Vậy khó khăn đã được khắc phục trong ngành chăn nuôi là đảm bảo được nguồn thức ăn."
+    }
+  },
+  {
+    "id": 17,
+    "q": "Các cây công nghiệp hàng năm có giá trị kinh tế cao của nước ta là",
+    "options": [
+      "cà phê, cao su, mía.",
+      "lạc, bông, hồ tiêu.",
+      "mía, lạc, đậu tương.",
+      "lạc, cao su, thuốc lá."
+    ],
+    "correctText": "mía, lạc, đậu tương.",
+    "explanation": {
+      "text": "- Cây công nghiệp hàng năm của nước ta phát triển không ổn định, diện tích có xu hướng giảm. Các cây công nghiệp hàng năm chủ yếu là mía, đậu tương, lạc, bông, đay, cói, dâu tằm,... - Hồ tiêu, cao su và cà phê là cây công nghiệp lâu năm."
+    }
+  },
+  {
+    "id": 18,
+    "q": "Phát biểu nào sau đây không đúng với ngành trồng lúa của đồng bằng sông Cửu Long?",
+    "options": [
+      "Đóng góp phần lớn lượng gạo xuất khẩu cả nước.",
+      "Là vùng có diện tích trồng lúa lớn thứ hai cả nước.",
+      "Bình quân lương thực đầu người cao nhất cả nước.",
+      "Chiếm trên 50% sản lượng lúa trong cả nước."
+    ],
+    "correctText": "Là vùng có diện tích trồng lúa lớn thứ hai cả nước.",
+    "explanation": {
+      "text": "Đặc điểm ngành sản xuất của Đồng bằng sông Cửu Long: - Là vùng sản xuất lương thực lớn nhất cả nước, có diện tích trồng lúa lớn nhất cả nước. - Chiếm trên 50% diện tích và 50% sản lượng lúa cả nước, bình quân lương thực đạt trên 1000 kg / năm (cao nhất nước ta). Đây cũng là vùng đóng góp phần lớn lượng gạo xuất khẩu của cả nước."
+    }
+  },
+  {
+    "id": 19,
+    "q": "Xu thế lớn tác động đến nền kinh tế - xã hội nước ta hiện nay là",
+    "options": [
+      "phát triển công nghệ cao và bền vững.",
+      "phát triển nền kinh tế tri thức, số hóa.",
+      "thúc đẩy công nghiệp hoá, hiện đại hoá.",
+      "toàn cầu hoá và khu vực hóa kinh tế."
+    ],
+    "correctText": "toàn cầu hoá và khu vực hóa kinh tế.",
+    "explanation": {
+      "text": "Toàn cầu hóa là sự liên kết giữa các quốc gia trên thế giới về nhiều mặt (kinh tế, văn hóa, xã hội,...) -> quá trình này có tác động mạnh mẽ đến mọi mặt của nền KT - XH, thúc đẩy đổi mới, hội nhập và phát triển của các nước trong đó có VN. Đây là xu hướng tất yếu của nền kinh tế thế giới."
+    }
+  },
+  {
+    "id": 20,
+    "q": "Yếu tố nào sau đây cho phép trồng trọt quanh năm, áp dụng các công thức luân canh, tăng vụ?",
+    "options": [
+      "Nguồn nước dồi dào.",
+      "Lượng nhiệt ẩm dồi dào.",
+      "Tài nguyên đất phong phú.",
+      "Khí hậu phân hóa đa dạng."
+    ],
+    "correctText": "Lượng nhiệt ẩm dồi dào."
+  },
+  {
+    "id": 21,
+    "q": "Thành phần kinh tế nào có số lượng doanh nghiệp thành lập mới hàng năm lớn nhất?",
+    "options": [
+      "Kinh tế Nhà nước.",
+      "Kinh tế tập thể.",
+      "Kinh tế tư nhân và kinh tế cá thể.",
+      "Kinh tế có vốn đầu tư nước ngoài."
+    ],
+    "correctText": "Kinh tế tư nhân và kinh tế cá thể."
+  },
+  {
+    "id": 22,
+    "q": "Khó khăn chủ yếu của ngành chăn nuôi ở nước ta hiện nay không phải là",
+    "options": [
+      "giống vật nuôi năng suất cao ít.",
+      "nguồn thức ăn còn chưa đảm bảo.",
+      "dịch bệnh phức tạp và diện rộng.",
+      "sản phẩm chất lượng chưa nhiều."
+    ],
+    "correctText": "nguồn thức ăn còn chưa đảm bảo.",
+    "explanation": {
+      "text": "Cơ sở thức ăn cho chăn nuôi ngày càng được đảm bảo (đồng cỏ, sản phẩm ngành trồng trọt, thủy sản, thức ăn công nghiệp). Vì vậy, nguồn thức ăn không còn là khó khăn trong ngành chăn nuôi của nước ta."
+    }
+  },
+  {
+    "id": 23,
+    "q": "Khu vực kinh tế có vốn đầu tư nước ngoài có đặc điểm nào sau đây?",
+    "options": [
+      "Có tỉ trọng nhỏ nhất trong cơ cấu GDP.",
+      "Giữ vai trò chủ đạo trong nền kinh tế.",
+      "Phát huy các nguồn lực trong nhân dân.",
+      "Có vai trò lớn trong thu hút vốn đầu tư."
+    ],
+    "correctText": "Có vai trò lớn trong thu hút vốn đầu tư.",
+    "explanation": {
+      "text": "Kinh tế có vốn đầu tư nước ngoài được hình thành và phát triển trong vài thập kỉ gần đây, song giữ vai trò quan trọng trong nền kinh tế quốc dân. Đặc biệt, có vai trò lớn trong thu hút vốn đầu tư, công nghệ, phương thức quản lí hiện đại, góp phần thúc đẩy quá trình tham gia vào chuỗi giá trị sản xuất toàn cầu và hội nhập quốc tế của nước ta."
+    }
+  },
+  {
+    "id": 24,
+    "q": "Xu hướng chuyển dịch trong khu vực I ở nước ta hiện nay",
+    "options": [
+      "giảm tỉ trọng ngành chăn nuôi.",
+      "tăng tỉ trọng ngành thủy sản.",
+      "tăng tỉ trọng ngành lâm nghiệp.",
+      "giảm tỉ trọng ngành thủy sản."
+    ],
+    "correctText": "tăng tỉ trọng ngành thủy sản.",
+    "explanation": {
+      "text": "Đối với nhóm ngành nông nghiệp, lâm nghiệp và thủy sản, cơ cấu dịch chuyển theo hướng tăng tỉ trọng của ngành thủy sản, giảm tỉ trọng của ngành nông nghiệp. Giá trị các sản phẩm nông nghiệp được nâng cao qua việc liên kết với công nghiệp chế biến, các dịch vụ nông nghiệp, theo chuỗi giá trị: sản xuất - chế biến - tiêu thụ."
+    }
+  },
+  {
+    "id": 25,
+    "q": "Năm 1995 Việt Nam gia nhập tổ chức nào sau đây?",
+    "options": [
+      "WTO.",
+      "EU.",
+      "ASEAN.",
+      "NAFTA."
+    ],
+    "correctText": "ASEAN.",
+    "explanation": {
+      "text": "Vào tháng 7 năm 1995 Việt Nam chính thức gia nhập ASEAN - Hiệp hội các quốc gia Đông Nam Á. Năm 2007, Việt Nam gia nhập tổ chức WTO; EU là Liên minh châu Âu và NAFTA là Hiệp định tự do Bắc Mĩ."
+    }
+  },
+  {
+    "id": 26,
+    "q": "Khu vực kinh tế ngoài Nhà nước có đặc điểm nào sau đây?",
+    "options": [
+      "Có tỉ trọng nhỏ nhất trong cơ cấu GDP.",
+      "Giữ vai trò chủ đạo trong nền kinh tế.",
+      "Phát huy các nguồn lực trong nhân dân.",
+      "Có vai trò lớn trong thu hút vốn đầu tư."
+    ],
+    "correctText": "Phát huy các nguồn lực trong nhân dân.",
+    "explanation": {
+      "text": "Khu vực kinh tế ngoài Nhà nước được khuyến khích phát triển ở tất cả các ngành, lĩnh vực mà pháp luật cho phép, nhất là trong lĩnh vực sản xuất, kinh doanh, dịch vụ. Đây là thành phần kinh tế phát huy nguồn lực trong nhân dân, tạo động lực thúc đẩy sự phát triển kinh tế của các địa phương và cả nước."
+    }
+  },
+  {
+    "id": 27,
+    "q": "Cây công nghiệp phát triển mạnh ở nước ta trong những năm qua chủ yếu là do",
+    "options": [
+      "mở rộng thị trường, công nghiệp chế biến phát triển.",
+      "diện tích đất rộng lớn và nguồn lao động chất lượng.",
+      "nguồn vốn đầu tư lớn, khí hậu thuận lợi, ít thiên tai.",
+      "mạng lưới sông ngòi dày đặc, đất rộng và nhiều vốn."
+    ],
+    "correctText": "mở rộng thị trường, công nghiệp chế biến phát triển.",
+    "explanation": {
+      "text": "Một trong những nguyên nhân khiến cây công nghiệp phát triển mạnh mẽ ở nước ta trong những năm qua là do sự phát triển mạnh của ngành công nghiệp chế biến, thị trường ngày càng mở rộng với nhiều sản phẩm nông nghiệp chất lượng dần thâm nhập được vào các thị trường khó tính như Hoa Kì, Nhật Bản, các quốc gia châu Âu,..."
+    }
+  },
+  {
+    "id": 28,
+    "q": "Thiên tai và các loại dịch bệnh là khó khăn trong ngành",
+    "options": [
+      "sản xuất công nghiệp.",
+      "các hoạt động dịch vụ.",
+      "sản xuất nông nghiệp.",
+      "du lịch và thương mại."
+    ],
+    "correctText": "sản xuất nông nghiệp.",
+    "explanation": {
+      "text": "Khí hậu thời tiết nước ta mang tính thất thường, thường xảy ra nhiều thiên tai (bão, lũ, hạn hán). Khí hậu nhiệt đới ẩm -> dịch bệnh dễ phát sinh và lan rộng -> Gây khó khăn cho sản xuất nông nghiệp."
+    }
+  },
+  {
+    "id": 29,
+    "q": "Các cây công nghiệp lâu năm có giá trị kinh tế cao của nước ta là",
+    "options": [
+      "cà phê, cao su, mía.",
+      "hồ tiêu, bông, chè.",
+      "cà phê, cao su, hồ tiêu.",
+      "điều, chè, thuốc lá."
+    ],
+    "correctText": "cà phê, cao su, hồ tiêu.",
+    "explanation": {
+      "text": "- Một số cây công nghiệp lâu năm có giá trị ngày càng được mở rộng, hình thành các vùng chuyên canh quy mô lớn như: cà phê, cao su, hồ tiêu, điều ở Tây Nguyên và Đông Nam Bộ; chè ở Trung du và miền núi phía Bắc, Tây Nguyên; - Mía, bông và thuốc lá là cây công nghiệp hàng năm."
+    }
+  },
+  {
+    "id": 30,
+    "q": "Vùng Đồng bằng sông Cửu Long có sản lượng lương thực lớn hơn vùng Đồng bằng sông Hồng chủ yếu do",
+    "options": [
+      "năng suất lúa cao hơn.",
+      "diện tích trồng cây lớn.",
+      "lịch sử trồng lâu đời.",
+      "nguồn lao động đông."
+    ],
+    "correctText": "diện tích trồng cây lớn.",
+    "explanation": {
+      "text": "Đồng bằng sông Cửu Long là vùng có diện tích đất phù sa màu mỡ lớn nhất cả nước thích hợp trồng các cây lương thực, đặc biệt là cây lúa nước. Chính vì vậy, Đồng bằng sông Cửu Long trở thành vùng trọng điểm lương thực và có sản lượng lương thực lớn nhất nước ta."
+    }
+  },
+  {
+    "id": 31,
+    "q": "Trong nội bộ từng ngành công nghiệp, xu thế chuyển dịch hiện nay ở nước ta là",
+    "options": [
+      "tăng tỉ trọng các sản phẩm được sản xuất bởi sức người, truyền thống.",
+      "tăng tỉ trọng các sản phẩm cao cấp, có chất lượng và có sức cạnh tranh.",
+      "giảm tỉ trọng sử dụng các sản phẩm chất lượng thấp và sản phẩm ngoại.",
+      "giảm tỉ trọng các sản phẩm thân thiện với môi trường, sản phẩm xanh."
+    ],
+    "correctText": "tăng tỉ trọng các sản phẩm cao cấp, có chất lượng và có sức cạnh tranh.",
+    "explanation": {
+      "text": "Trong nội bộ từng ngành công nghiệp, xu thế chuyển dịch hiện nay ở nước ta là tăng tỉ trọng các sản phẩm cao cấp, có chất lượng, có sức cạnh tranh để nhằm mục tiêu phát triển nền kinh tế hàng hóa, hướng ra thị trường xuất khẩu."
+    }
+  },
+  {
+    "id": 32,
+    "q": "Chiến lược quan trọng trong quá trình công nghiệp hóa, hiện đại hóa đất nước là",
+    "options": [
+      "chuyển dịch cơ cấu lãnh thổ kinh tế.",
+      "chuyển dịch cơ cấu thành phần kinh tế.",
+      "thúc đẩy quá trình đô thị hóa đất nước.",
+      "thúc đẩy chuyển dịch cơ cấu kinh tế."
+    ],
+    "correctText": "thúc đẩy chuyển dịch cơ cấu kinh tế.",
+    "explanation": {
+      "text": "Chiến lược quan trọng trong quá trình công nghiệp hóa, hiện đại hóa đất nước là thúc đẩy chuyển dịch cơ cấu kinh tế."
+    }
+  },
+  {
+    "id": 33,
+    "q": "Ngành chăn nuôi của nước ta hiện nay",
+    "options": [
+      "phân bố khá đồng đều ở khắp các vùng.",
+      "phát triển mạnh ở vùng biển và các đảo.",
+      "tập trung ở vùng lương thực và đông dân.",
+      "chỉ phát triển ở đồng bằng và các đô thị."
+    ],
+    "correctText": "tập trung ở vùng lương thực và đông dân.",
+    "explanation": {
+      "text": "- Chăn nuôi lợn đòi hỏi nguồn thức ăn quan trọng từ ngành trồng trọt (lương thực thực phẩm). - Lợn cung cấp nguồn thịt chủ yếu hằng ngày cho người dân ở nước ta. -> Chăn nuôi lợn tập trung ở vùng trọng điểm lương thực, thực phẩm và đông dân."
+    }
+  },
+  {
+    "id": 34,
+    "q": "Hướng phát triển của ngành nông nghiệp nước ta không phải là",
+    "options": [
+      "phát triển nông nghiệp hiệu quả, bền vững.",
+      "phát triển gắn liền với nhu cầu thị trường.",
+      "phát triển gắn với xây dựng nông thôn mới.",
+      "chú trọng ngành chăn nuôi hơn trồng trọt."
+    ],
+    "correctText": "chú trọng ngành chăn nuôi hơn trồng trọt.",
+    "explanation": {
+      "text": "Xu hướng phát triển của chăn nuôi nước ta là - Phát triển nông nghiệp hiệu quả, bền vững, tích hợp đa giá trị theo hướng nâng cao năng lực cạnh tranh. Sản xuất gắn với bảo quản sau thu hoạch, đẩy mạnh công nghiệp chế biến và phát triển thị trường nông sản. - Chuyển tư duy từ sản xuất nông nghiệp sang phát triển kinh tế nông nghiệp gắn với nhu cầu thị trường. - Phát triển nông nghiệp gắn với xây dựng nông thôn mới, hiện đại với quá trình đô thị hóa, có cơ sở hạ tầng, dịch vụ xã hội đồng bộ và tiệm cận với khu vực đô thị;..."
+    }
+  },
+  {
+    "id": 35,
+    "q": "Năng suất lúa cả năm của nước ta có xu hướng tăng chủ yếu do",
+    "options": [
+      "đẩy mạnh thâm canh.",
+      "phát triển quảng canh.",
+      "đẩy mạnh xen canh.",
+      "mở rộng đất canh tác."
+    ],
+    "correctText": "đẩy mạnh thâm canh.",
+    "explanation": {
+      "text": "Do áp dụng rộng rãi các biện pháp thâm canh nông nghiệp, đưa vào sử dụng đại trà các giống mới, nên năng suất lúa nước ta tăng mạnh, nhất là vụ lúa đông xuân"
+    }
+  },
+  {
+    "id": 36,
+    "q": "Sự chuyển dịch cơ cấu kinh tế theo lãnh thổ trong công nghiệp của nước ta không có sự hình thành khu vực nào sau đây?",
+    "options": [
+      "Khu tự trị.",
+      "Khu công nghiệp tập trung.",
+      "Khu chế xuất.",
+      "Khu công nghệ cao."
+    ],
+    "correctText": "Khu tự trị."
+  },
+  {
+    "id": 37,
+    "q": "Cho bảng số liệu (như hình). Để thể hiện cơ cấu diện tích và sản lượng lúa phân theo mùa vụ của nước ta năm 2023, biểu đồ nào sau đây thích hợp nhất?",
+    "images": ["Q37.webp"],
+    "options": [
+      "Kết hợp.",
+      "Cột ghép.",
+      "Miền.",
+      "Tròn."
+    ],
+    "correctText": "Tròn."
+  },
+  {
+    "id": 38,
+    "q": "Thành phần kinh tế có vốn đầu tư nước ngoài tăng nhanh do",
+    "options": [
+      "nước ta gia nhập WTO, mở cửa hội nhập.",
+      "nước ta đổi mới quản lí, giàu có tài nguyên.",
+      "tăng cường sự quản lí của tập thể, cá nhân.",
+      "thu hút đầu tư, mở rộng khu công nghiệp."
+    ],
+    "correctText": "nước ta gia nhập WTO, mở cửa hội nhập.",
+    "explanation": {
+      "text": "Sau đổi mới, nước ta chủ trương mở cửa hội nhập quốc tế theo hướng đa phương hóa. Đặc biệt, năm 2007 nước ta gia nhập WTO từ đó nhận được nhiều đầu tư và hợp tác song phương, đa phương hơn giúp nền kinh tế ngày càng phát triển, trong đó khu vực có vốn đầu tư nước ngoài tăng nhanh."
+    }
+  },
+  {
+    "id": 39,
+    "q": "Lương thực là mối quan tâm thường xuyên của Nhà nước ở nước ta hiện nay do",
+    "options": [
+      "nhiều thiên tai, đất trồng nhiều.",
+      "thiếu lao động sản xuất, vốn lớn.",
+      "dân số đông, có giá trị xuất khẩu.",
+      "diện tích đồng bằng lớn, ít nước."
+    ],
+    "correctText": "dân số đông, có giá trị xuất khẩu.",
+    "explanation": {
+      "text": "Lương thực là mối quan tâm thường xuyên của Nhà nước ta do nước ta có dân số đông, vì vậy việc sản xuất lương thực nhằm đáp ứng nhu cầu của đời sống, sản xuất. Đồng thời, sản xuất lương thực tạo ra nhiều sản phẩm có giá trị xuất khẩu mang lại nguồn ngoại tệ lớn."
+    }
+  },
+  {
+    "id": 40,
+    "q": "Thành phần kinh tế Nhà nước có vai trò chủ đạo trong nền kinh tế nước ta hiện nay do",
+    "options": [
+      "chiếm tỉ trọng cao nhất trong cơ cấu GDP, thu hút nguồn vốn đầu tư lớn.",
+      "nắm giữ những ngành then chốt, những lĩnh vực trọng yếu của nền kinh tế.",
+      "chi phối hoạt động của tất cả các thành phần kinh tế trong và ngoài nước.",
+      "có số lượng doanh nghiệp thành lập mới hàng năm nhiều nhất trên cả nước."
+    ],
+    "correctText": "nắm giữ những ngành then chốt, những lĩnh vực trọng yếu của nền kinh tế.",
+    "explanation": {
+      "text": "Kinh tế Nhà nước giữ vai trò chủ đạo, nắm giữ những ngành then chốt và những lĩnh vực trọng yếu của nền kinh tế. Kinh tế Nhà nước có vai trò quan trọng trong việc ổn định kinh tế vĩ mô, định hướng phát triển kinh tế - xã hội chung của đất nước."
+    }
+  },
+  {
+    "id": 41,
+    "q": "Điều kiện kinh tế - xã hội nào sau đây thuận lợi cho sản xuất cây công nghiệp ở nước ta?",
+    "options": [
+      "Đất đai đa dạng, nhiều loại đất màu mỡ.",
+      "Khí hậu thuận lợi và phân hóa đa dạng.",
+      "Công nghiệp chế biến phát triển, vốn lớn.",
+      "Nhiều giống năng suất cao, nhiều nước."
+    ],
+    "correctText": "Công nghiệp chế biến phát triển, vốn lớn.",
+    "explanation": {
+      "text": "Xác định từ khóa câu hỏi “điều kiện kinh tế - xã hội\" -> Loại trừ các yếu tố tự nhiên. Sản xuất cây công nghiệp phát triển trong những năm gần đây chủ yếu do sự phát triển của công nghiệp chế biến và sự đầu tư vốn lớn vào các hoạt động sản xuất."
+    }
+  },
+  {
+    "id": 42,
+    "q": "Hạn chế lớn của nền nông nghiệp nhiệt đới ở nước ta là",
+    "options": [
+      "tính bấp bênh trong sản xuất.",
+      "sản lượng cây trồng còn thấp.",
+      "chi phí sản xuất, hiệu quả thấp.",
+      "chất lượng các sản phẩm kém."
+    ],
+    "correctText": "tính bấp bênh trong sản xuất.",
+    "explanation": {
+      "text": "Một hạn chế lớn của nền nông nghiệp nhiệt đới ở nước ta là có tính bấp bênh trong sản xuất do đặc điểm thời tiết và khí hậu gây ra."
+    }
+  },
+  {
+    "id": 43,
+    "q": "Sản phẩm nào sau đây không phải là sản phẩm cây ăn quả chủ lực của Việt Nam?",
+    "options": [
+      "Nhãn.",
+      "Cam.",
+      "Kiwi.",
+      "Sầu riêng."
+    ],
+    "correctText": "Kiwi."
+  },
+  {
+    "id": 44,
+    "q": "Khu vực III có sự chuyển dịch theo hướng nào sau đây?",
+    "options": [
+      "Tăng tỉ trọng của ngành thủy sản và giảm tỉ trọng của ngành nông nghiệp.",
+      "Đa dạng, dựa trên nền tảng công nghệ hiện đại, tăng cường chuyển đổi số.",
+      "Tăng tỉ trọng công nghiệp chế biến và giảm tỉ trọng công nghiệp khai thác.",
+      "Khuyến khích phát triển tất cả các ngành, lĩnh vực mà pháp luật cho phép."
+    ],
+    "correctText": "Đa dạng, dựa trên nền tảng công nghệ hiện đại, tăng cường chuyển đổi số.",
+    "explanation": {
+      "text": "Nhóm ngành dịch vụ (khu vực III) phát triển theo hướng đa dạng, dựa trên nền tảng công nghệ hiện đại, tăng cường chuyển đổi số, đặc biệt là trong các lĩnh vực thương mại điện tử, tài chính ngân hàng, bảo hiểm, y tế, giáo dục, logistics, du lịch,..."
+    }
+  },
+  {
+    "id": 45,
+    "q": "Cơ cấu ngành kinh tế của nước ta đang chuyển dịch theo hướng nào sau đây?",
+    "options": [
+      "Tăng tỉ trọng khu vực I, giảm tỉ trọng khu vực II và III.",
+      "Giảm tỉ trọng khu vực I, tăng tỉ trọng khu vực II và III.",
+      "Tăng tỉ trọng khu vực I và III, giảm tỉ trọng khu vực II.",
+      "Giảm tỉ trọng khu vực II và I, tăng tỉ trọng khu vực III."
+    ],
+    "correctText": "Giảm tỉ trọng khu vực I, tăng tỉ trọng khu vực II và III.",
+    "explanation": {
+      "text": "Cơ cấu kinh tế theo ngành có sự chuyển dịch theo hướng: giảm tỉ trọng nhóm ngành nông nghiệp, lâm nghiệp và thủy sản (khu vực I); tăng tỉ trọng nhóm ngành công nghiệp và xây dựng (khu vực II), dịch vụ (khu vực III). Công nghiệp trở thành động lực chính trong tăng trưởng kinh tế của đất nước."
+    }
+  },
+  {
+    "id": 46,
+    "q": "Khu vực I có sự chuyển dịch theo hướng nào sau đây?",
+    "options": [
+      "Tăng tỉ trọng của ngành thủy sản, giảm tỉ trọng của ngành nông nghiệp.",
+      "Tăng tỉ trọng công nghiệp khai thác, giảm tỉ trọng công nghiệp chế biến.",
+      "Tăng tỉ trọng công nghiệp chế biến, giảm tỉ trọng công nghiệp khai thác.",
+      "Tăng tỉ trọng của ngành nông nghiệp, giảm tỉ trọng của ngành thủy sản."
+    ],
+    "correctText": "Tăng tỉ trọng của ngành thủy sản, giảm tỉ trọng của ngành nông nghiệp.",
+    "explanation": {
+      "text": "Đối với nhóm ngành nông nghiệp, lâm nghiệp và thủy sản (khu vực I), cơ cấu dịch chuyển theo hướng tăng tỉ trọng của ngành thủy sản, giảm tỉ trọng của ngành nông nghiệp. Giá trị các sản phẩm nông nghiệp được nâng cao qua việc liên kết với công nghiệp chế biến, các dịch vụ nông nghiệp, theo chuỗi giá trị: sản xuất - chế biến - tiêu thụ."
+    }
+  },
+  {
+    "id": 47,
+    "q": "Việt Nam là thành viên thứ bao nhiêu của WTO?",
+    "options": [
+      "149.",
+      "150.",
+      "151.",
+      "152."
+    ],
+    "correctText": "150.",
+    "explanation": {
+      "text": "WTO được thành lập nhằm mục đích loại bỏ hay giảm thiểu các rào cản thương mại để tiến tới tự do thương mại. Tính đến thời điểm hiện tại năm 2023, WTO bao gồm 164 thành viên trên tổng số 195 quốc gia và vùng lãnh thổ trên thế giới, năm 2007 Việt Nam chính thức là thành viên thứ 150 của WTO."
+    }
+  },
+  {
+    "id": 48,
+    "q": "Việt Nam là thành viên của những tổ chức nào sau đây?",
+    "options": [
+      "ASEAN, APEC, ASEM, WB.",
+      "ASEAN, EU, ASEM, WHO.",
+      "ASEAN, AU, ASEM, NAFTA.",
+      "ASEAN, EU, ASEM, WTO."
+    ],
+    "correctText": "ASEAN, APEC, ASEM, WB.",
+    "explanation": {
+      "text": "Việt Nam là thành viên của các tổ chức như Hiệp hội các nước Đông Nam Á (ASEAN), Diễn đàn kinh tế khu vực châu Á - Thái Bình Dương (APEC), Diễn đàn hợp tác Á - Âu (ASEM), Ngân hàng thế giới (WB). Còn EU - Liên minh châu Âu; NAFTA - Hiệp định thương mại mậu dịch Bắc Mĩ; AU - Liên minh châu Phi là những tổ chức Việt Nam không phải là thành viên."
+    }
+  },
+  {
+    "id": 49,
+    "q": "Sản lượng lương thực của nước ta tăng lên chủ yếu là do",
+    "options": [
+      "tăng diện tích canh tác.",
+      "tăng năng suất cây trồng.",
+      "đẩy mạnh khai hoang.",
+      "tăng số lượng lao động."
+    ],
+    "correctText": "tăng năng suất cây trồng.",
+    "explanation": {
+      "text": "Trong những năm qua, sản lượng lương thực của nước ta tăng lên chủ yếu là do tăng năng suất cây trồng nhờ nhiều giải pháp tích cực trong nông nghiệp, đẩy mạnh thâm canh và tăng vụ."
+    }
+  },
+  {
+    "id": 50,
+    "q": "Chuyển dịch cơ cấu ngành công nghiệp nước ta hiện nay",
+    "options": [
+      "giảm tỉ trọng công nghiệp khai thác, tăng công nghiệp chế biến.",
+      "tăng tỉ trọng công nghiệp khai thác, giảm công nghiệp chế biến.",
+      "chú trọng phát triển các ngành công nghiệp truyền thống, ít vốn.",
+      "phát triển công nghiệp sản xuất, phân phối điện và khai khoáng."
+    ],
+    "correctText": "giảm tỉ trọng công nghiệp khai thác, tăng công nghiệp chế biến.",
+    "explanation": {
+      "text": "Ngành công nghiệp chuyển dịch theo hướng giảm tỉ trọng nhóm ngành công nghiệp khai khoáng, tăng tỉ trọng nhóm ngành công nghiệp chế biến, chế tạo. Trong đó, chú trọng những ngành ứng dụng công nghệ cao, công nghiệp hỗ trợ từng bước được hình thành và phát triển."
+    }
+  }
+]

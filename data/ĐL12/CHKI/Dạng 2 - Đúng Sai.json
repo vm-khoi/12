@@ -1,0 +1,182 @@
+[
+  {
+    "type": "tf",
+    "id": 1,
+    "q": "Cho bảng số liệu:\nQuy mô dân số và tỉ lệ tăng dân số của Việt Nam giai đoạn 1999 - 2021\n| Năm | 1999 | 2009 | 2019 | 2021 |\n|---|---|---|---|---|\n| Quy mô dân số (triệu người) | 76,5 | 86,0 | 96,5 | 98,5 |\n| Tỉ lệ gia tăng dân số (%) | 1,51 | 1,06 | 1,15 | 0,94 |\n(Nguồn: Niên giám thống kê Việt Nam)",
+    "subQuestions": [
+      {
+        "id": "a",
+        "text": "Quy mô dân số nước ta ngày càng lớn.",
+        "answer": true
+      },
+      {
+        "id": "b",
+        "text": "Trung bình mỗi năm dân số nước ta tăng thêm khoảng 1 triệu người.",
+        "answer": true
+      },
+      {
+        "id": "c",
+        "text": "Tỉ lệ gia tăng dân số nước ta giai đoạn 1999 – 2021 không ngừng giảm.",
+        "answer": false
+      },
+      {
+        "id": "d",
+        "text": "Biểu đồ miền là dạng biểu đồ thích hợp nhất để thể hiện quy mô dân số và tỉ lệ tăng dân số của Việt Nam giai đoạn 1999 - 2021.",
+        "answer": false
+      }
+    ],
+    "explanation": {
+      "text": "a) ĐÚNG: Dân số tăng liên tục: 76,5 -> 86,0 -> 96,5 -> 98,5 triệu người.\nb) ĐÚNG: (98,5 - 76,5) : 22 năm = 1,0 triệu người/năm.\nc) SAI: Tỉ lệ có biến động: giảm 1,51% -> 1,06%, tăng lên 1,15% (2019) rồi giảm còn 0,94%.\nd) SAI: Hai đại lượng khác đơn vị (triệu người và %) nên dùng biểu đồ kết hợp cột – đường. Biểu đồ miền dùng để thể hiện chuyển dịch cơ cấu."
+    }
+  },
+  {
+    "type": "tf",
+    "id": 2,
+    "q": "Cho thông tin sau:\nNăm 2021, dân số của Đồng bằng sông Hồng có khoảng 23,2 triệu người (chiếm 23,6% số dân cả nước), mật độ dân số cao (1091 người/km²). Tỉ lệ dân thành thị khoảng 37,6%. Vùng có tỉ lệ lao động đã qua đào tạo cao nhất cả nước. Tỉ lệ lao động từ 15 tuổi trở lên chiếm 49,2% số dân của vùng, trong đó lao động đã qua đào tạo chiếm 37%.",
+    "subQuestions": [
+      {
+        "id": "a",
+        "text": "Đồng bằng sông Hồng có số dân đông, nguồn lao động dồi dào.",
+        "answer": true
+      },
+      {
+        "id": "b",
+        "text": "Dân số đông là lợi thế quan trọng nhất để phát triển kinh tế - xã hội của vùng.",
+        "answer": false
+      },
+      {
+        "id": "c",
+        "text": "Đồng bằng sông Hồng có mật độ dân số cao hơn Đồng bằng sông Cửu Long chủ yếu là do có lịch sử khai thác lãnh thổ lâu đời.",
+        "answer": true
+      },
+      {
+        "id": "d",
+        "text": "Nguồn lao động dồi dào, trình độ cao là điều kiện thuận lợi để vùng phát triển đa dạng nhiều ngành kinh tế và thu hút đầu tư.",
+        "answer": true
+      }
+    ],
+    "explanation": {
+      "text": "a) ĐÚNG: Vùng có 23,2 triệu người (23,6% cả nước), lao động từ 15 tuổi trở lên chiếm 49,2% số dân vùng.\nb) SAI: Dân số đông là một lợi thế nhưng không phải quan trọng nhất; chất lượng lao động (tỉ lệ qua đào tạo cao nhất cả nước) mới là thế mạnh nổi bật. Dân số đông còn gây sức ép về việc làm, môi trường.\nc) ĐÚNG: Đồng bằng sông Hồng có lịch sử khai thác lãnh thổ lâu đời nhất nước ta.\nd) ĐÚNG: Lao động đông và có chất lượng đáp ứng được nhiều ngành, kể cả ngành công nghệ cao, nên hấp dẫn nhà đầu tư."
+    }
+  },
+  {
+    "type": "tf",
+    "id": 3,
+    "q": "Cho bảng số liệu:\nCơ cấu GDP theo thành phần kinh tế ở nước ta giai đoạn 2010 - 2021 (Đơn vị: %)\n| Năm | 2010 | 2015 | 2020 | 2021 |\n|---|---|---|---|---|\n| Kinh tế Nhà nước | 29,3 | 22,8 | 20,7 | 21,2 |\n| Kinh tế ngoài Nhà nước | 43,0 | 50,6 | 50,5 | 50,0 |\n| Khu vực có vốn đầu tư nước ngoài | 15,2 | 17,5 | 20,0 | 20,0 |\n| Thuế sản phẩm trừ trợ cấp sản phẩm | 12,5 | 9,1 | 8,8 | 8,8 |\n(Nguồn: Niên giám thống kê Việt Nam)",
+    "subQuestions": [
+      {
+        "id": "a",
+        "text": "Cơ cấu theo thành phần kinh tế không có sự chuyển dịch tích cực.",
+        "answer": false
+      },
+      {
+        "id": "b",
+        "text": "Cơ cấu theo thành phần kinh tế có sự chuyển dịch phù hợp với đường lối phát triển kinh tế thị trường.",
+        "answer": true
+      },
+      {
+        "id": "c",
+        "text": "Trong giai đoạn 2010 – 2021, tỉ trọng khu vực kinh tế có vốn đầu tư nước ngoài tăng nhiều hơn khu vực ngoài Nhà nước.",
+        "answer": false
+      },
+      {
+        "id": "d",
+        "text": "Tỉ trọng khu vực kinh tế có vốn đầu tư nước ngoài tăng do chính sách mở cửa hội nhập.",
+        "answer": true
+      }
+    ],
+    "explanation": {
+      "text": "a) SAI: Cơ cấu có chuyển dịch tích cực: kinh tế ngoài Nhà nước (43,0% -> 50,0%) và vốn đầu tư nước ngoài (15,2% -> 20,0%) tăng; kinh tế Nhà nước giảm.\nb) ĐÚNG: Phát triển nền kinh tế nhiều thành phần: tăng tỉ trọng khu vực ngoài Nhà nước và khu vực có vốn đầu tư nước ngoài.\nc) SAI: Vốn đầu tư nước ngoài tăng 4,8% (20,0 - 15,2), còn ngoài Nhà nước tăng 7,0% (50,0 - 43,0).\nd) ĐÚNG: Mở cửa, hội nhập giúp thu hút ngày càng nhiều vốn đầu tư nước ngoài."
+    }
+  },
+  {
+    "type": "tf",
+    "id": 4,
+    "q": "Cho bảng số liệu sau:\nCơ cấu GDP theo thành phần kinh tế ở nước ta giai đoạn 2010 - 2021 (Đơn vị: %)\n| Năm | 2010 | 2015 | 2020 | 2021 |\n|---|---|---|---|---|\n| Kinh tế Nhà nước | 29,3 | 22,8 | 20,7 | 21,2 |\n| Kinh tế ngoài Nhà nước | 43,0 | 50,6 | 50,5 | 50,0 |\n| Khu vực có vốn đầu tư nước ngoài | 15,2 | 17,5 | 20,0 | 20,0 |\n| Thuế sản phẩm trừ trợ cấp sản phẩm | 12,5 | 9,1 | 8,8 | 8,8 |\n(Nguồn: Niên giám thống kê Việt Nam)",
+    "subQuestions": [
+      {
+        "id": "a",
+        "text": "Tỉ trọng khu vực kinh tế Nhà nước năm 2021 giảm so với năm 2010.",
+        "answer": true
+      },
+      {
+        "id": "b",
+        "text": "Khu vực ngoài Nhà nước chiếm tỉ trọng nhỏ nhất.",
+        "answer": false
+      },
+      {
+        "id": "c",
+        "text": "Khu vực kinh tế Nhà nước tuy giảm tỉ trọng nhưng vẫn giữ vai trò chủ đạo.",
+        "answer": true
+      },
+      {
+        "id": "d",
+        "text": "Khu vực có vốn đầu tư nước ngoài tăng nhanh tỉ trọng là do nước ta hội nhập thu hút vốn đầu tư nước ngoài.",
+        "answer": true
+      }
+    ],
+    "explanation": {
+      "text": "a) ĐÚNG: Giảm từ 29,3% xuống 21,2% (giảm 8,1%).\nb) SAI: Khu vực ngoài Nhà nước chiếm tỉ trọng lớn nhất (50,0% năm 2021).\nc) ĐÚNG: Kinh tế Nhà nước nắm các ngành, lĩnh vực then chốt, định hướng và điều tiết nền kinh tế.\nd) ĐÚNG: Tỉ trọng tăng 15,2% -> 20,0% nhờ hội nhập quốc tế và cải thiện môi trường đầu tư."
+    }
+  },
+  {
+    "type": "tf",
+    "id": 5,
+    "q": "Cho thông tin sau:\nNăm 2023, sản lượng lương thực có hạt đạt 47,9 triệu tấn, tăng 0,8 triệu tấn so với năm trước, trong đó sản lượng lúa đạt 43,5 triệu tấn tăng 795 nghìn tấn. Lúa đông xuân sản lượng đạt 20,2 triệu tấn; lúa hè thu sản lượng đạt 11 triệu tấn; lúa thu đông sản lượng đạt 4 triệu tấn; lúa mùa sản lượng ước đạt 8,23 triệu tấn.\nSản lượng lương thực nói chung và sản lượng lúa nói riêng tăng so với năm trước đã đáp ứng đầy đủ nhu cầu tiêu dùng trong nước, đảm bảo an ninh lương thực, phục vụ chế biến và xuất khẩu. Sản xuất lúa được thực hiện từ phát triển chiều rộng sang phát triển chiều sâu theo hướng nâng cao năng suất, chất lượng, hiệu quả, bền vững như đưa vào sản xuất các giống lúa chịu mặn cho vùng ven biển; ứng dụng quy trình sản xuất “1 phải 5 giảm” nhằm tiết kiệm vật tư đầu vào, giảm phát thải khí nhà kính và tăng thu nhập cho nông dân. (Nguồn: https://www.gso.gov.vn)",
+    "subQuestions": [
+      {
+        "id": "a",
+        "text": "Lúa là cây trồng chính trong sản xuất lương thực.",
+        "answer": true
+      },
+      {
+        "id": "b",
+        "text": "Sản lượng lúa thu đông chiếm tỉ trọng cao nhất.",
+        "answer": false
+      },
+      {
+        "id": "c",
+        "text": "Nhân tố chủ yếu dẫn đến sự phân hóa mùa vụ của nền nông nghiệp nước ta là khí hậu.",
+        "answer": true
+      },
+      {
+        "id": "d",
+        "text": "Năng suất và sản lượng lúa tăng do nước ta đẩy mạnh thâm canh và chuyên môn hóa.",
+        "answer": true
+      }
+    ],
+    "explanation": {
+      "text": "a) ĐÚNG: Lúa đạt 43,5/47,9 triệu tấn, chiếm khoảng 90,8% sản lượng lương thực có hạt.\nb) SAI: Lúa đông xuân cao nhất (20,2 triệu tấn, khoảng 46%); lúa thu đông thấp nhất (4 triệu tấn, khoảng 9%).\nc) ĐÚNG: Khí hậu nhiệt đới ẩm gió mùa, phân hóa theo Bắc – Nam và độ cao, quy định thời vụ.\nd) ĐÚNG: Thâm canh (giống mới, kĩ thuật “1 phải 5 giảm”) và vùng chuyên canh giúp tăng năng suất, sản lượng."
+    }
+  },
+  {
+    "type": "tf",
+    "id": 6,
+    "q": "Cho bảng số liệu sau:\nSố lượng trâu, bò và gia cầm ở nước ta giai đoạn 2010 - 2021 (Đơn vị: triệu con)\n| Vật nuôi / Năm | 2010 | 2015 | 2021 |\n|---|---|---|---|\n| Trâu | 2,9 | 2,6 | 2,3 |\n| Bò | 5,9 | 5,7 | 6,4 |\n| Gia cầm | 301,9 | 369,5 | 524,1 |\n(Nguồn: Niên giám thống kê Việt Nam các năm)",
+    "subQuestions": [
+      {
+        "id": "a",
+        "text": "Số lượng các loại vật nuôi đều tăng qua các năm.",
+        "answer": false
+      },
+      {
+        "id": "b",
+        "text": "Đàn gia cầm tăng mạnh và liên tục qua các năm.",
+        "answer": true
+      },
+      {
+        "id": "c",
+        "text": "Đàn bò có số lượng tăng mạnh nhất trong các vật nuôi.",
+        "answer": false
+      },
+      {
+        "id": "d",
+        "text": "Đàn trâu giảm mạnh và liên tục qua các năm.",
+        "answer": true
+      }
+    ],
+    "explanation": {
+      "text": "a) SAI: Trâu giảm liên tục (2,9 -> 2,3); bò giảm rồi mới tăng (5,9 -> 5,7 -> 6,4).\nb) ĐÚNG: 301,9 -> 369,5 -> 524,1 triệu con, tăng khoảng 1,74 lần.\nc) SAI: Gia cầm tăng mạnh nhất (+222,2 triệu con, khoảng 74%); bò chỉ tăng 0,5 triệu con (khoảng 8%).\nd) ĐÚNG: 2,9 -> 2,6 -> 2,3 triệu con, giảm khoảng 21%."
+    }
+  }
+]
