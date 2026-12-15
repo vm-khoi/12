@@ -47,6 +47,21 @@ jobs:
                       {"path": path.as_posix(), "label": path.stem}
                       for path in sorted(exam_dir.rglob("*.json"), key=lambda p: p.as_posix().casefold())
                   ]
+                  # Preserve the intended ĐL12 CHKI topic order on every regeneration.
+                  if subject_dir.name == "ĐL12" and exam_dir.name == "CHKI":
+                      import unicodedata
+                      def topic_key(item):
+                          name = unicodedata.normalize("NFD", item["label"].casefold())
+                          name = "".join(ch for ch in name if unicodedata.category(ch) != "Mn")
+                          priority = (
+                              0 if name.startswith("dan cu") else
+                              1 if name.startswith("kinh te") else
+                              2 if name.startswith("dang 2") else
+                              3 if name.startswith("dang 3") else
+                              4
+                          )
+                          return (priority, name)
+                      files.sort(key=topic_key)
                   if files:
                       exams.append({"label": exam_dir.name, "files": files})
 
