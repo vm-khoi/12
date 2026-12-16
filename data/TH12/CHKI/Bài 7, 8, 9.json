@@ -1,0 +1,398 @@
+[
+  {
+    "type": "mcq",
+    "id": 1,
+    "q": "HTML là",
+    "options": [
+      "ngôn ngữ lập trình dùng để viết các phần mềm ứng dụng.",
+      "ngôn ngữ đánh dấu siêu văn bản dùng để tạo trang web.",
+      "phần mềm trình duyệt dùng để hiển thị các trang web.",
+      "giao thức dùng để truyền các trang web trên Internet."
+    ],
+    "correctText": "ngôn ngữ đánh dấu siêu văn bản dùng để tạo trang web."
+  },
+  {
+    "type": "mcq",
+    "id": 2,
+    "q": "Trong HTML, thẻ đóng khác thẻ mở ở điểm nào?",
+    "options": [
+      "Có thêm dấu / ngay trước tên thẻ.",
+      "Có thêm dấu ! ngay trước tên thẻ.",
+      "Tên thẻ phải viết bằng chữ in hoa.",
+      "Được đặt trong cặp dấu ngoặc vuông."
+    ],
+    "correctText": "Có thêm dấu / ngay trước tên thẻ."
+  },
+  {
+    "type": "mcq",
+    "id": 3,
+    "q": "Thẻ nào sau đây là thẻ đơn (không có thẻ đóng)?",
+    "options": [
+      "<inlinecode><p></inlinecode>",
+      "<inlinecode><title></inlinecode>",
+      "<inlinecode><body></inlinecode>",
+      "<inlinecode><br></inlinecode>"
+    ],
+    "correctText": "<inlinecode><br></inlinecode>"
+  },
+  {
+    "type": "mcq",
+    "id": 4,
+    "q": "Nội dung đặt trong cặp thẻ <inlinecode><title></inlinecode> được hiển thị ở đâu?",
+    "options": [
+      "Ở dòng đầu tiên của vùng nội dung trang.",
+      "Ở cuối trang, phía dưới mọi nội dung khác.",
+      "Không hiển thị ở bất kì vị trí nào.",
+      "Trên thanh tab của cửa sổ trình duyệt."
+    ],
+    "correctText": "Trên thanh tab của cửa sổ trình duyệt."
+  },
+  {
+    "type": "mcq",
+    "id": 5,
+    "q": "Trong phần tử <inlinecode><p style=\"color:red\">Lớp 12A</p></inlinecode>, thành phần <inlinecode>style=\"color:red\"</inlinecode> có vai trò gì?",
+    "options": [
+      "Nội dung của phần tử.",
+      "Tên thẻ của phần tử.",
+      "Thuộc tính của phần tử.",
+      "Thẻ đóng của phần tử."
+    ],
+    "correctText": "Thuộc tính của phần tử."
+  },
+  {
+    "type": "mcq",
+    "id": 6,
+    "q": "Nội dung hiển thị trong vùng nội dung của trang web được đặt trong phần tử nào?",
+    "options": [
+      "<inlinecode><head></inlinecode>",
+      "<inlinecode><body></inlinecode>",
+      "<inlinecode><title></inlinecode>",
+      "<inlinecode><meta></inlinecode>"
+    ],
+    "correctText": "<inlinecode><body></inlinecode>"
+  },
+  {
+    "type": "mcq",
+    "id": 7,
+    "q": "Đoạn mã nào lồng các phần tử đúng quy tắc?",
+    "options": [
+      "<inlinecode><p><b>Xin chào</p></b></inlinecode>",
+      "<inlinecode><b><p>Xin chào</b></p></inlinecode>",
+      "<inlinecode><p><b>Xin chào</b></p></inlinecode>",
+      "<inlinecode><p><b>Xin chào<p></b></inlinecode>"
+    ],
+    "correctText": "<inlinecode><p><b>Xin chào</b></p></inlinecode>"
+  },
+  {
+    "type": "mcq",
+    "id": 8,
+    "q": "Cho đoạn mã:\n<codeblock>\n<html>\n<head><title>Lớp 12A</title></head>\n<body><h1>Chào mừng</h1></body>\n</html>\n</codeblock>\n\nPhát biểu nào đúng?",
+    "options": [
+      "Phần tử head và body cùng nằm trực tiếp trong phần tử html.",
+      "Phần tử title nằm trong phần tử body của trang web.",
+      "Dòng chữ Lớp 12A hiện ở đầu vùng nội dung trang.",
+      "Phần tử h1 nằm trong phần tử head của trang web."
+    ],
+    "correctText": "Phần tử head và body cùng nằm trực tiếp trong phần tử html."
+  },
+  {
+    "type": "mcq",
+    "id": 9,
+    "q": "Theo mặc định, thẻ nào tạo tiêu đề mục có cỡ chữ lớn nhất?",
+    "options": [
+      "<inlinecode><h6></inlinecode>",
+      "<inlinecode><h2></inlinecode>",
+      "<inlinecode><h1></inlinecode>",
+      "<inlinecode><h3></inlinecode>"
+    ],
+    "correctText": "<inlinecode><h1></inlinecode>"
+  },
+  {
+    "type": "mcq",
+    "id": 10,
+    "q": "Thẻ nào dùng để xuống dòng trong một đoạn văn mà không tạo đoạn mới?",
+    "options": [
+      "<inlinecode><hr></inlinecode>",
+      "<inlinecode><br></inlinecode>",
+      "<inlinecode><p></inlinecode>",
+      "<inlinecode><li></inlinecode>"
+    ],
+    "correctText": "<inlinecode><br></inlinecode>"
+  },
+  {
+    "type": "mcq",
+    "id": 11,
+    "q": "Cặp thẻ nào làm chữ in nghiêng?",
+    "options": [
+      "<inlinecode><b> ... </b></inlinecode>",
+      "<inlinecode><u> ... </u></inlinecode>",
+      "<inlinecode><sub> ... </sub></inlinecode>",
+      "<inlinecode><em> ... </em></inlinecode>"
+    ],
+    "correctText": "<inlinecode><em> ... </em></inlinecode>"
+  },
+  {
+    "type": "mcq",
+    "id": 12,
+    "q": "Để hiển thị công thức H₂O (số 2 thấp hơn dòng chữ), ta viết",
+    "options": [
+      "<inlinecode>H<sub>2</sub>O</inlinecode>",
+      "<inlinecode>H<sup>2</sup>O</inlinecode>",
+      "<inlinecode>H<small>2</small>O</inlinecode>",
+      "<inlinecode>H<mark>2</mark>O</inlinecode>"
+    ],
+    "correctText": "<inlinecode>H<sub>2</sub>O</inlinecode>"
+  },
+  {
+    "type": "mcq",
+    "id": 13,
+    "q": "Trong mã nguồn, bạn Nam gõ một đoạn văn trong cặp thẻ <inlinecode><p></inlinecode> và nhấn Enter để chia thành 3 dòng. Trên trình duyệt, đoạn văn hiển thị",
+    "options": [
+      "thành 3 dòng giống hệt như trong mã nguồn.",
+      "thành 3 đoạn văn, mỗi đoạn cách nhau một khoảng.",
+      "thành một đoạn, dấu xuống dòng trong mã nguồn được thu gọn như khoảng trắng.",
+      "bị báo lỗi vì đoạn văn có chứa dấu xuống dòng."
+    ],
+    "correctText": "thành một đoạn, dấu xuống dòng trong mã nguồn được thu gọn như khoảng trắng."
+  },
+  {
+    "type": "mcq",
+    "id": 14,
+    "q": "Phát biểu nào đúng về các thẻ tiêu đề mục từ h1 đến h6?",
+    "options": [
+      "Mặc định chữ in đậm, cỡ chữ giảm dần từ h1 đến h6.",
+      "Mặc định chữ in nghiêng, cỡ chữ tăng dần từ h1 đến h6.",
+      "Tiêu đề mục luôn nằm cùng dòng với đoạn văn tiếp theo.",
+      "Mỗi trang chỉ được dùng một tiêu đề mục ở mỗi cấp."
+    ],
+    "correctText": "Mặc định chữ in đậm, cỡ chữ giảm dần từ h1 đến h6."
+  },
+  {
+    "type": "mcq",
+    "id": 15,
+    "q": "Thẻ mở nào thiết lập phông chữ Tahoma và cỡ chữ 18 pixel cho đoạn văn?",
+    "options": [
+      "<inlinecode><p style=\"font-family=Tahoma; font-size=18px\"></inlinecode>",
+      "<inlinecode><p style=\"font-family:Tahoma; font-size:18px\"></inlinecode>",
+      "<inlinecode><p font-family=\"Tahoma\" font-size=\"18px\"></inlinecode>",
+      "<inlinecode><p style=\"font:Tahoma; size:18\"></inlinecode>"
+    ],
+    "correctText": "<inlinecode><p style=\"font-family:Tahoma; font-size:18px\"></inlinecode>"
+  },
+  {
+    "type": "mcq",
+    "id": 16,
+    "q": "Đoạn mã <inlinecode><p>Học <b><i>chăm</i></b> chỉ</p></inlinecode> hiển thị chữ “chăm” như thế nào?",
+    "options": [
+      "Chỉ in đậm.",
+      "Chỉ in nghiêng.",
+      "Vừa in đậm, vừa gạch chân.",
+      "Vừa in đậm, vừa in nghiêng."
+    ],
+    "correctText": "Vừa in đậm, vừa in nghiêng."
+  },
+  {
+    "type": "mcq",
+    "id": 17,
+    "q": "Thẻ nào tạo danh sách không xác định thứ tự?",
+    "options": [
+      "<inlinecode><ol></inlinecode>",
+      "<inlinecode><dl></inlinecode>",
+      "<inlinecode><ul></inlinecode>",
+      "<inlinecode><li></inlinecode>"
+    ],
+    "correctText": "<inlinecode><ul></inlinecode>"
+  },
+  {
+    "type": "mcq",
+    "id": 18,
+    "q": "Trong danh sách mô tả, thẻ <inlinecode><dd></inlinecode> dùng để",
+    "options": [
+      "khai báo thuật ngữ cần được mô tả.",
+      "khai báo nội dung mô tả cho thuật ngữ.",
+      "khai báo một mục của danh sách có thứ tự.",
+      "khai báo tiêu đề cho toàn bộ danh sách."
+    ],
+    "correctText": "khai báo nội dung mô tả cho thuật ngữ."
+  },
+  {
+    "type": "mcq",
+    "id": 19,
+    "q": "Thẻ nào tạo một ô tiêu đề của bảng (mặc định in đậm, căn giữa)?",
+    "options": [
+      "<inlinecode><th></inlinecode>",
+      "<inlinecode><td></inlinecode>",
+      "<inlinecode><tr></inlinecode>",
+      "<inlinecode><caption></inlinecode>"
+    ],
+    "correctText": "<inlinecode><th></inlinecode>"
+  },
+  {
+    "type": "mcq",
+    "id": 20,
+    "q": "Danh sách được khai báo bằng <inlinecode><ol type=\"I\" start=\"3\"></inlinecode> và có 2 mục. Hai mục được đánh thứ tự là",
+    "options": [
+      "3, 4.",
+      "C, D.",
+      "I, II.",
+      "III, IV."
+    ],
+    "correctText": "III, IV."
+  },
+  {
+    "type": "mcq",
+    "id": 21,
+    "q": "Muốn danh sách có thứ tự đánh bằng chữ cái thường a, b, c, ta dùng",
+    "options": [
+      "<inlinecode><ol type=\"a\"></inlinecode>",
+      "<inlinecode><ol type=\"A\"></inlinecode>",
+      "<inlinecode><ul type=\"a\"></inlinecode>",
+      "<inlinecode><ul start=\"a\"></inlinecode>"
+    ],
+    "correctText": "<inlinecode><ol type=\"a\"></inlinecode>"
+  },
+  {
+    "type": "mcq",
+    "id": 22,
+    "q": "Một bảng có 3 cặp thẻ <inlinecode><tr></inlinecode>, mỗi hàng có 4 cặp thẻ <inlinecode><td></inlinecode> (không gộp ô). Bảng có",
+    "options": [
+      "3 cột và 4 hàng.",
+      "4 cột và 3 hàng.",
+      "3 cột và 3 hàng.",
+      "4 cột và 4 hàng."
+    ],
+    "correctText": "4 cột và 3 hàng."
+  },
+  {
+    "type": "mcq",
+    "id": 23,
+    "q": "Để một ô dữ liệu trải ngang qua 2 cột, ta khai báo",
+    "options": [
+      "<inlinecode><td rowspan=\"2\"></inlinecode>",
+      "<inlinecode><tr colspan=\"2\"></inlinecode>",
+      "<inlinecode><td colspan=\"2\"></inlinecode>",
+      "<inlinecode><table colspan=\"2\"></inlinecode>"
+    ],
+    "correctText": "<inlinecode><td colspan=\"2\"></inlinecode>"
+  },
+  {
+    "type": "mcq",
+    "id": 24,
+    "q": "Phát biểu nào đúng về thẻ <inlinecode><caption></inlinecode>?",
+    "options": [
+      "Đặt ngoài thẻ <inlinecode><table></inlinecode>, nội dung hiện ở cuối trang web.",
+      "Dùng để tạo một ô tiêu đề cho mỗi cột của bảng.",
+      "Dùng để tạo đường viền bao quanh toàn bộ bảng.",
+      "Đặt ngay sau <inlinecode><table></inlinecode>, mặc định hiện làm tiêu đề phía trên bảng."
+    ],
+    "correctText": "Đặt ngay sau <inlinecode><table></inlinecode>, mặc định hiện làm tiêu đề phía trên bảng."
+  },
+  {
+    "type": "tf",
+    "id": 25,
+    "q": "Cho tệp gioithieu.html:\n<codeblock>\n<!DOCTYPE html>\n<html>\n<head>\n  <meta charset=\"UTF-8\">\n  <title>Giới thiệu lớp</title>\n</head>\n<body>\n  <h1>Lớp 12A</h1>\n  <!-- Phần giới thiệu -->\n  <p>Sĩ số: 36 học sinh</p>\n</body>\n</html>\n</codeblock>",
+    "subQuestions": [
+      {
+        "id": "a",
+        "text": "Dòng chữ “Giới thiệu lớp” hiện trên thanh tab của trình duyệt.",
+        "answer": true
+      },
+      {
+        "id": "b",
+        "text": "Dòng chữ “Phần giới thiệu” hiển thị trên trang, ngay dưới tiêu đề “Lớp 12A”.",
+        "answer": false
+      },
+      {
+        "id": "c",
+        "text": "Nếu bỏ dòng <inlinecode><meta charset=\"UTF-8\"></inlinecode> thì chữ tiếng Việt có thể bị lỗi hiển thị.",
+        "answer": true
+      },
+      {
+        "id": "d",
+        "text": "Nếu chuyển cặp thẻ <inlinecode><title></inlinecode> vào trong <inlinecode><body></inlinecode> thì trang vẫn đúng cấu trúc HTML.",
+        "answer": false
+      }
+    ]
+  },
+  {
+    "type": "tf",
+    "id": 26,
+    "q": "Cho đoạn mã:\n<codeblock>\n<h2 style=\"color:blue\">THÔNG BÁO</h2>\n<p style=\"font-family:Arial; font-size:16px\">Lớp 12A nộp bài    <b>trước thứ Sáu</b>.\nCác bạn nhớ <em>mang máy tính</em>.</p>\n</codeblock>",
+    "subQuestions": [
+      {
+        "id": "a",
+        "text": "Tiêu đề “THÔNG BÁO” là tiêu đề mục cấp 2, có chữ màu xanh dương.",
+        "answer": true
+      },
+      {
+        "id": "b",
+        "text": "Cụm từ “trước thứ Sáu” được in đậm.",
+        "answer": true
+      },
+      {
+        "id": "c",
+        "text": "Câu “Các bạn nhớ mang máy tính.” nằm ở dòng mới vì trong mã nguồn đã xuống dòng.",
+        "answer": false
+      },
+      {
+        "id": "d",
+        "text": "Bốn dấu cách liên tiếp sau chữ “bài” được hiển thị đủ bốn dấu cách.",
+        "answer": false
+      }
+    ]
+  },
+  {
+    "type": "tf",
+    "id": 27,
+    "q": "Cho đoạn mã:\n<codeblock>\n<ol type=\"A\" start=\"2\">\n  <li>Toán</li>\n  <li>Tin học\n    <ul>\n      <li>Bài 7</li>\n      <li>Bài 8</li>\n    </ul>\n  </li>\n  <li>Vật lí</li>\n</ol>\n</codeblock>",
+    "subQuestions": [
+      {
+        "id": "a",
+        "text": "Mục “Toán” được đánh thứ tự là B.",
+        "answer": true
+      },
+      {
+        "id": "b",
+        "text": "Mục “Vật lí” được đánh thứ tự là C.",
+        "answer": false
+      },
+      {
+        "id": "c",
+        "text": "“Bài 7”, “Bài 8” là danh sách con không xác định thứ tự, hiện có dấu đầu dòng.",
+        "answer": false
+      },
+      {
+        "id": "d",
+        "text": "Nếu đổi <inlinecode><ol></inlinecode> thành <inlinecode><ul></inlinecode> (và <inlinecode></ol></inlinecode> thành <inlinecode></ul></inlinecode>) thì Toán, Tin học, Vật lí vẫn được đánh thứ tự B, C, D.",
+        "answer": false
+      }
+    ]
+  },
+  {
+    "type": "tf",
+    "id": 28,
+    "q": "Cho đoạn mã:\n<codeblock>\n<table border=\"1\">\n  <caption>LỊCH TRỰC NHẬT</caption>\n  <tr><th>Thứ</th><th>Tổ</th></tr>\n  <tr><td>Hai</td><td rowspan=\"2\">Tổ 1</td></tr>\n  <tr><td>Ba</td></tr>\n  <tr><td colspan=\"2\">Thứ Bảy: nghỉ</td></tr>\n</table>\n</codeblock>",
+    "subQuestions": [
+      {
+        "id": "a",
+        "text": "Bảng có 4 hàng và 2 cột.",
+        "answer": true
+      },
+      {
+        "id": "b",
+        "text": "Ô “Tổ 1” trải dọc qua 2 hàng: hàng “Hai” và hàng “Ba”.",
+        "answer": true
+      },
+      {
+        "id": "c",
+        "text": "Hàng “Ba” thiếu một ô nên bảng sẽ bị báo lỗi, không hiển thị.",
+        "answer": false
+      },
+      {
+        "id": "d",
+        "text": "Dòng chữ “LỊCH TRỰC NHẬT” nằm trong ô đầu tiên của hàng thứ nhất.",
+        "answer": false
+      }
+    ]
+  }
+]

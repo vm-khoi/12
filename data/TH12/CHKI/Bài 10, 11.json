@@ -1,0 +1,368 @@
+[
+  {
+    "type": "mcq",
+    "id": 1,
+    "q": "Liên kết ngoài là",
+    "options": [
+      "liên kết tới một vị trí khác trong cùng trang.",
+      "liên kết tới một trang khác trong cùng website.",
+      "liên kết tới một trang thuộc website khác.",
+      "liên kết tới một tệp ảnh trong cùng website."
+    ],
+    "correctText": "liên kết tới một trang thuộc website khác."
+  },
+  {
+    "type": "mcq",
+    "id": 2,
+    "q": "Thuộc tính nào của thẻ <inlinecode><a></inlinecode> chứa địa chỉ của tài liệu được liên kết tới?",
+    "options": ["src", "link", "id", "href"],
+    "correctText": "href"
+  },
+  {
+    "type": "mcq",
+    "id": 3,
+    "q": "Phát biểu nào đúng về siêu văn bản?",
+    "options": [
+      "Siêu văn bản chỉ chứa dữ liệu dạng chữ, không có liên kết.",
+      "Siêu văn bản có thể chứa dữ liệu đa phương tiện và siêu liên kết.",
+      "Siêu văn bản phải được đọc tuần tự từ đầu đến cuối.",
+      "Tệp .txt tạo bằng Notepad cũng là một siêu văn bản."
+    ],
+    "correctText": "Siêu văn bản có thể chứa dữ liệu đa phương tiện và siêu liên kết."
+  },
+  {
+    "type": "mcq",
+    "id": 4,
+    "q": "Để chèn liên kết tới trang https://www.example.com với nội dung hiển thị là “Trang web của tôi”, ta dùng đoạn mã nào?",
+    "options": [
+      "<inlinecode><a href=\"https://www.example.com\">Trang web của tôi</a></inlinecode>",
+      "<inlinecode><link href=\"https://www.example.com\">Trang web của tôi</link></inlinecode>",
+      "<inlinecode><a url=\"https://www.example.com\">Trang web của tôi</a></inlinecode>",
+      "<inlinecode><a href=\"Trang web của tôi\">https://www.example.com</a></inlinecode>"
+    ],
+    "correctText": "<a href=\"https://www.example.com\">Trang web của tôi</a>"
+  },
+  {
+    "type": "mcq",
+    "id": 5,
+    "q": "Trong đoạn mã <inlinecode><a href=\"https://vnu.edu.vn\">ĐHQGHN</a></inlinecode>, dòng chữ “ĐHQGHN” là",
+    "options": [
+      "nội dung sẽ hiển thị trên trang đích.",
+      "địa chỉ URL của trang đích được liên kết.",
+      "văn bản hiển thị tại vị trí đặt liên kết.",
+      "tên tệp HTML của trang đích được liên kết."
+    ],
+    "correctText": "văn bản hiển thị tại vị trí đặt liên kết."
+  },
+  {
+    "type": "mcq",
+    "id": 6,
+    "q": "Đường dẫn nào sau đây là đường dẫn tuyệt đối?",
+    "options": [
+      "<inlinecode>bai_tap/bai_tap_1.html</inlinecode>",
+      "<inlinecode>https://www.nxbgd.vn/</inlinecode>",
+      "<inlinecode>../index.html</inlinecode>",
+      "<inlinecode>#Thong_tin</inlinecode>"
+    ],
+    "correctText": "https://www.nxbgd.vn/"
+  },
+  {
+    "type": "mcq",
+    "id": 7,
+    "q": "Trong URL <inlinecode>https://hanhtrangso.nxbgd.vn/sach-dien-tu</inlinecode>, thành phần <inlinecode>hanhtrangso.nxbgd.vn</inlinecode> là",
+    "options": [
+      "giao thức.",
+      "đường dẫn chi tiết.",
+      "mã định danh đoạn.",
+      "tên miền."
+    ],
+    "correctText": "tên miền."
+  },
+  {
+    "type": "mcq",
+    "id": 8,
+    "q": "Cho cấu trúc thư mục sau:\n<codeblock>\nweb/\n├── index.html\n├── thong_tin.html\n├── images/\n│   ├── sun.png\n│   └── star.gif\n└── bai_tap/\n    ├── bai_tap_1.html\n    ├── bai_tap_2.html\n    └── on_tap/\n        └── bai_tap_on_tap.html\n</codeblock>\nTrong tệp <inlinecode>index.html</inlinecode>, giá trị <inlinecode>href</inlinecode> đúng để liên kết tới tệp <inlinecode>bai_tap_2.html</inlinecode> là",
+    "options": [
+      "\"bai_tap_2.html\"",
+      "\"bai_tap/on_tap/bai_tap_2.html\"",
+      "\"bai_tap/bai_tap_2.html\"",
+      "\"web/bai_tap_2.html\""
+    ],
+    "correctText": "\"bai_tap/bai_tap_2.html\""
+  },
+  {
+    "type": "mcq",
+    "id": 9,
+    "q": "Cho cấu trúc thư mục sau:\n<codeblock>\nweb/\n├── index.html\n├── thong_tin.html\n├── images/\n│   ├── sun.png\n│   └── star.gif\n└── bai_tap/\n    ├── bai_tap_1.html\n    ├── bai_tap_2.html\n    └── on_tap/\n        └── bai_tap_on_tap.html\n</codeblock>\nTrong tệp <inlinecode>bai_tap_1.html</inlinecode>, giá trị <inlinecode>href</inlinecode> đúng để tạo liên kết quay lại <inlinecode>index.html</inlinecode> là",
+    "options": [
+      "\"../index.html\"",
+      "\"index.html\"",
+      "\"../bai_tap/index.html\"",
+      "\"bai_tap/index.html\""
+    ],
+    "correctText": "\"../index.html\""
+  },
+  {
+    "type": "mcq",
+    "id": 10,
+    "q": "Cho cấu trúc thư mục sau:\n<codeblock>\nweb/\n├── index.html\n├── thong_tin.html\n├── images/\n│   ├── sun.png\n│   └── star.gif\n└── bai_tap/\n    ├── bai_tap_1.html\n    ├── bai_tap_2.html\n    └── on_tap/\n        └── bai_tap_on_tap.html\n</codeblock>\nTrong tệp <inlinecode>bai_tap_on_tap.html</inlinecode>, giá trị <inlinecode>href</inlinecode> đúng để liên kết tới <inlinecode>thong_tin.html</inlinecode> là",
+    "options": [
+      "\"../thong_tin.html\"",
+      "\"../../thong_tin.html\"",
+      "\"on_tap/thong_tin.html\"",
+      "\"thong_tin.html\""
+    ],
+    "correctText": "\"../../thong_tin.html\""
+  },
+  {
+    "type": "mcq",
+    "id": 11,
+    "q": "Trang web có bảng <inlinecode><table id=\"CLBTT\"></inlinecode>. Đoạn mã nào tạo liên kết tới bảng này trong cùng trang?",
+    "options": [
+      "<inlinecode><a href=\"CLBTT\">Lịch hoạt động</a></inlinecode>",
+      "<inlinecode><a id=\"#CLBTT\">Lịch hoạt động</a></inlinecode>",
+      "<inlinecode><a src=\"#CLBTT\">Lịch hoạt động</a></inlinecode>",
+      "<inlinecode><a href=\"#CLBTT\">Lịch hoạt động</a></inlinecode>"
+    ],
+    "correctText": "<a href=\"#CLBTT\">Lịch hoạt động</a>"
+  },
+  {
+    "type": "mcq",
+    "id": 12,
+    "q": "Đoạn mã <inlinecode><a href=\"thong_tin.html\"><img src=\"images/sun.png\" alt=\"Xem thông tin\"></a></inlinecode> cho kết quả nào?",
+    "options": [
+      "Hiện ảnh sun.png, nháy vào ảnh thì mở thong_tin.html.",
+      "Hiện dòng chữ “thong_tin.html” màu xanh, có gạch chân.",
+      "Hiện ảnh sun.png nhưng nháy vào ảnh không mở trang nào.",
+      "Báo lỗi vì thẻ <inlinecode><a></inlinecode> không được phép chứa thẻ <inlinecode><img></inlinecode>."
+    ],
+    "correctText": "Hiện ảnh sun.png, nháy vào ảnh thì mở thong_tin.html."
+  },
+  {
+    "type": "mcq",
+    "id": 13,
+    "q": "Đoạn mã nào dùng đúng thẻ HTML và thuộc tính chỉ nguồn để chèn ảnh hinh.jpg vào trang web?",
+    "options": [
+      "<inlinecode><img url=\"hinh.jpg\"></inlinecode>",
+      "<inlinecode><img href=\"hinh.jpg\"></inlinecode>",
+      "<inlinecode><img src=\"hinh.jpg\"></inlinecode>",
+      "<inlinecode><img>hinh.jpg</img></inlinecode>"
+    ],
+    "correctText": "<img src=\"hinh.jpg\">"
+  },
+  {
+    "type": "mcq",
+    "id": 14,
+    "q": "Thuộc tính nào là bắt buộc trong cú pháp chèn ảnh bằng thẻ <inlinecode><img></inlinecode>, dùng để chỉ đường dẫn tới tệp ảnh?",
+    "options": ["alt", "width", "height", "src"],
+    "correctText": "src"
+  },
+  {
+    "type": "mcq",
+    "id": 15,
+    "q": "Thuộc tính alt của thẻ <inlinecode><img></inlinecode> có tác dụng gì?",
+    "options": [
+      "Hiển thị dòng chú thích khi di chuột qua ảnh.",
+      "Cung cấp văn bản thay thế khi ảnh không hiển thị.",
+      "Chỉ ra đường dẫn tới tệp ảnh cần chèn vào trang.",
+      "Thiết lập chiều rộng, chiều cao hiển thị của ảnh."
+    ],
+    "correctText": "Cung cấp văn bản thay thế khi ảnh không hiển thị."
+  },
+  {
+    "type": "mcq",
+    "id": 16,
+    "q": "Ảnh có định dạng nào sau đây cần chuyển đổi sang định dạng được trình duyệt hỗ trợ trước khi chèn vào trang web?",
+    "options": ["TIFF", "PNG", "GIF", "WebP"],
+    "correctText": "TIFF"
+  },
+  {
+    "type": "mcq",
+    "id": 17,
+    "q": "Ảnh a.png có kích thước gốc 800 × 600 pixel. Với câu lệnh <inlinecode><img src=\"a.png\" alt=\"Ảnh minh họa\" height=\"300\"></inlinecode>, ảnh hiển thị có kích thước (rộng × cao) là",
+    "options": [
+      "800 × 300",
+      "600 × 300",
+      "300 × 300",
+      "400 × 300"
+    ],
+    "correctText": "400 × 300"
+  },
+  {
+    "type": "mcq",
+    "id": 18,
+    "q": "Phát biểu nào đúng về thẻ <inlinecode><img></inlinecode>?",
+    "options": [
+      "Là thẻ đơn, không cần thẻ đóng.",
+      "Là thẻ đôi, bắt buộc có thẻ đóng <inlinecode></img></inlinecode>.",
+      "Chỉ dùng để chèn ảnh có định dạng .jpg.",
+      "Bắt buộc khai báo cả width và height."
+    ],
+    "correctText": "Là thẻ đơn, không cần thẻ đóng."
+  },
+  {
+    "type": "mcq",
+    "id": 19,
+    "q": "Định dạng video nào sau đây hiển thị được trực tiếp trên hầu hết trình duyệt?",
+    "options": ["avi", "mp4", "mp3", "wav"],
+    "correctText": "mp4"
+  },
+  {
+    "type": "mcq",
+    "id": 20,
+    "q": "Thuộc tính nào của thẻ <inlinecode><video></inlinecode> giúp hiển thị nút phát/tạm dừng và điều khiển âm lượng?",
+    "options": ["autoplay", "poster", "controls", "muted"],
+    "correctText": "controls"
+  },
+  {
+    "type": "mcq",
+    "id": 21,
+    "q": "Thuộc tính nào sau đây không áp dụng cho thẻ <inlinecode><audio></inlinecode>?",
+    "options": ["src", "controls", "autoplay", "poster"],
+    "correctText": "poster"
+  },
+  {
+    "type": "mcq",
+    "id": 22,
+    "q": "Khi có nhiều tệp video ở các định dạng khác nhau, ta dùng thẻ nào bên trong <inlinecode><video></video></inlinecode> để khai báo từng tệp?",
+    "options": [
+      "<inlinecode><file></inlinecode>",
+      "<inlinecode><source></inlinecode>",
+      "<inlinecode><src></inlinecode>",
+      "<inlinecode><link></inlinecode>"
+    ],
+    "correctText": "<source>"
+  },
+  {
+    "type": "mcq",
+    "id": 23,
+    "q": "Thẻ nào dùng để tạo khung nội tuyến, hiển thị một trang web khác ngay trong trang hiện tại?",
+    "options": [
+      "<inlinecode><frame></inlinecode>",
+      "<inlinecode><div></inlinecode>",
+      "<inlinecode><iframe></inlinecode>",
+      "<inlinecode><inline></inlinecode>"
+    ],
+    "correctText": "<iframe>"
+  },
+  {
+    "type": "mcq",
+    "id": 24,
+    "q": "Trang web có khung <inlinecode><iframe name=\"khung\" width=\"600\" height=\"400\"></iframe></inlinecode>. Đoạn mã nào tạo liên kết để mở trang a.html bên trong khung đó?",
+    "options": [
+      "<inlinecode><a href=\"a.html\" target=\"khung\">Xem</a></inlinecode>",
+      "<inlinecode><a href=\"a.html\" id=\"khung\">Xem</a></inlinecode>",
+      "<inlinecode><a src=\"a.html\" target=\"khung\">Xem</a></inlinecode>",
+      "<inlinecode><iframe href=\"a.html\" target=\"khung\">Xem</iframe></inlinecode>"
+    ],
+    "correctText": "<a href=\"a.html\" target=\"khung\">Xem</a>"
+  },
+  {
+    "type": "tf",
+    "id": 25,
+    "q": "Cho cấu trúc thư mục sau:\n<codeblock>\nweb/\n├── index.html\n├── thong_tin.html\n├── images/\n│   ├── sun.png\n│   └── star.gif\n└── bai_tap/\n    ├── bai_tap_1.html\n    ├── bai_tap_2.html\n    └── on_tap/\n        └── bai_tap_on_tap.html\n</codeblock>\nTrong tệp <inlinecode>index.html</inlinecode>, bạn An viết hai liên kết:\n<codeblock>\n<a href=\"https://www.nxbgd.vn/\">Nhà xuất bản Giáo dục</a>\n<a href=\"bai_tap/bai_tap_1.html\">Bài tập 1</a>\n</codeblock>",
+    "subQuestions": [
+      {
+        "id": "a",
+        "text": "Liên kết thứ nhất là liên kết ngoài, sử dụng đường dẫn tuyệt đối.",
+        "answer": true
+      },
+      {
+        "id": "b",
+        "text": "Liên kết thứ hai dùng đường dẫn tương đối; đích liên kết được xác định từ thư mục chứa trang hiện tại.",
+        "answer": true
+      },
+      {
+        "id": "c",
+        "text": "Nếu chép nguyên dòng mã thứ hai sang tệp <inlinecode>thong_tin.html</inlinecode> thì liên kết vẫn dẫn đúng tới <inlinecode>bai_tap_1.html</inlinecode>.",
+        "answer": true
+      },
+      {
+        "id": "d",
+        "text": "Nếu chép nguyên dòng mã thứ hai sang tệp <inlinecode>bai_tap_2.html</inlinecode> thì liên kết vẫn dẫn đúng tới <inlinecode>bai_tap_1.html</inlinecode>.",
+        "answer": false
+      }
+    ]
+  },
+  {
+    "type": "tf",
+    "id": 26,
+    "q": "Trong tệp CLB.html có các đoạn mã sau:\n<codeblock>\n<a href=\"#CLBTT\">Theo dõi lịch hoạt động các CLB Thể thao</a>\n...\n<table id=\"CLBTT\" border=\"1\">\n  <caption>Lịch hoạt động các CLB Thể thao</caption>\n...\n</table>\n</codeblock>",
+    "subQuestions": [
+      {
+        "id": "a",
+        "text": "Khi nháy vào dòng chữ “Theo dõi lịch hoạt động các CLB Thể thao”, trình duyệt chuyển tới bảng lịch hoạt động trong cùng trang.",
+        "answer": true
+      },
+      {
+        "id": "b",
+        "text": "Có thể đặt thêm <inlinecode>id=\"CLBTT\"</inlinecode> cho một đoạn văn khác trong cùng trang mà vẫn tuân thủ quy tắc về tính duy nhất của id.",
+        "answer": false
+      },
+      {
+        "id": "c",
+        "text": "Nếu viết <inlinecode>href=\"CLBTT\"</inlinecode> (bỏ dấu #) thì liên kết vẫn hoạt động như cũ.",
+        "answer": false
+      },
+      {
+        "id": "d",
+        "text": "Thuộc tính id của bảng đóng vai trò mã định danh đoạn, đánh dấu vị trí đích của liên kết.",
+        "answer": true
+      }
+    ]
+  },
+  {
+    "type": "tf",
+    "id": 27,
+    "q": "Ảnh heart.png có kích thước gốc rộng 262 pixel, cao 257 pixel, được chèn bằng câu lệnh:\n<codeblock>\n<img src=\"images/heart.png\" alt=\"Trái tim\" width=\"131\">\n</codeblock>",
+    "subQuestions": [
+      {
+        "id": "a",
+        "text": "Ảnh hiển thị với chiều rộng 131 pixel; chiều cao được tính tự động theo tỉ lệ ảnh gốc (128,5 pixel).",
+        "answer": true
+      },
+      {
+        "id": "b",
+        "text": "Nếu thư mục images không có tệp heart.png, văn bản “Trái tim” trong alt được dùng thay thế cho ảnh.",
+        "answer": true
+      },
+      {
+        "id": "c",
+        "text": "Nếu xóa thuộc tính src thì ảnh vẫn hiển thị vì đã có thuộc tính alt.",
+        "answer": false
+      },
+      {
+        "id": "d",
+        "text": "Nếu sửa thành <inlinecode>width=\"200\" height=\"120\"</inlinecode> thì ảnh vẫn giữ nguyên tỉ lệ của ảnh gốc.",
+        "answer": false
+      }
+    ]
+  },
+  {
+    "type": "tf",
+    "id": 28,
+    "q": "Cho đoạn mã HTML sau:\n<codeblock>\n<video width=\"320\" height=\"240\" controls poster=\"images/bia.png\">\n  <source src=\"movie.mp4\" type=\"video/mp4\">\n  <source src=\"movie.ogg\" type=\"video/ogg\">\n  Trình duyệt của bạn không hỗ trợ HTML video\n</video>\n<iframe src=\"CLB.html\" width=\"600\" height=\"400\"></iframe>\n</codeblock>",
+    "subQuestions": [
+      {
+        "id": "a",
+        "text": "Trình duyệt hiển thị các nút điều khiển như phát/tạm dừng, âm lượng cho video.",
+        "answer": true
+      },
+      {
+        "id": "b",
+        "text": "Trước khi video được phát, ảnh bia.png được hiển thị trong khung video.",
+        "answer": true
+      },
+      {
+        "id": "c",
+        "text": "Dòng chữ “Trình duyệt của bạn không hỗ trợ HTML video” luôn hiển thị bên dưới video.",
+        "answer": false
+      },
+      {
+        "id": "d",
+        "text": "Thẻ <inlinecode><iframe></inlinecode> hiển thị nội dung trang CLB.html trong một khung rộng 600 pixel, cao 400 pixel ngay trong trang hiện tại.",
+        "answer": true
+      }
+    ]
+  }
+]

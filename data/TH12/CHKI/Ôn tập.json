@@ -1,0 +1,296 @@
+[
+  {
+    "type": "mcq",
+    "id": 1,
+    "q": "Danh sách mô tả được tạo bằng các thẻ nào?",
+    "options": [
+      "<inlinecode><ol>, <li></inlinecode>",
+      "<inlinecode><ul>, <li></inlinecode>",
+      "<inlinecode><table>, <tr></inlinecode>",
+      "<inlinecode><dl>, <dt>, <dd></inlinecode>"
+    ],
+    "correctText": "<dl>, <dt>, <dd>"
+  },
+  {
+    "type": "mcq",
+    "id": 2,
+    "q": "Việc làm nào sau đây thể hiện ứng xử nhân văn khi tham gia mạng xã hội?",
+    "options": [
+      "Đăng ảnh của bạn khác lên mạng khi chưa được bạn đó đồng ý.",
+      "Chia sẻ ngay tin tức giật gân dù chưa rõ nguồn gốc thông tin.",
+      "Bình luận góp ý lịch sự, tôn trọng ý kiến của người khác.",
+      "Dùng từ ngữ chê bai khi bình luận về ngoại hình người khác."
+    ],
+    "correctText": "Bình luận góp ý lịch sự, tôn trọng ý kiến của người khác."
+  },
+  {
+    "type": "mcq",
+    "id": 3,
+    "q": "Đoạn mã <inlinecode><p>x<sup>2</sup> + y<sub>1</sub></p></inlinecode> hiển thị trên trình duyệt là",
+    "options": [
+      "x₂ + y¹",
+      "x² + y₁",
+      "x² + y¹",
+      "x₂ + y₁"
+    ],
+    "correctText": "x² + y₁"
+  },
+  {
+    "type": "mcq",
+    "id": 4,
+    "q": "Thư mục website chứa tệp <inlinecode>index.html</inlinecode> và thư mục <inlinecode>lop</inlinecode>. Trong thư mục <inlinecode>lop</inlinecode> có tệp <inlinecode>lienhe.html</inlinecode>. Trong tệp <inlinecode>index.html</inlinecode>, đoạn mã nào tạo đúng liên kết tới <inlinecode>lienhe.html</inlinecode>?",
+    "options": [
+      "<inlinecode><a href=\"lienhe.html\">Liên hệ</a></inlinecode>",
+      "<inlinecode><a href=\"../lienhe.html\">Liên hệ</a></inlinecode>",
+      "<inlinecode><a href=\"lop/lienhe.html\">Liên hệ</a></inlinecode>",
+      "<inlinecode><a src=\"lop/lienhe.html\">Liên hệ</a></inlinecode>"
+    ],
+    "correctText": "<a href=\"lop/lienhe.html\">Liên hệ</a>"
+  },
+  {
+    "type": "mcq",
+    "id": 5,
+    "q": "Đoạn mã HTML <inlinecode><video src=\"clip.mp4\" width=\"400\" controls poster=\"images/bia.png\"></video></inlinecode> có tác dụng gì?",
+    "options": [
+      "Hiện khung video rộng 400 pixel có bộ điều khiển. Ảnh bia.png được dùng làm ảnh đại diện trước khi video bắt đầu phát.",
+      "Tự động phát clip.mp4 ngay khi trang hiển thị và không hiện nút điều khiển nào.",
+      "Hiện ảnh bia.png thay cho video. Nháy vào ảnh thì tệp clip.mp4 được tải về máy.",
+      "Hiện khung video rộng 400 pixel có bộ điều khiển. Ảnh bia.png hiện sau khi phát xong."
+    ],
+    "correctText": "Hiện khung video rộng 400 pixel có bộ điều khiển. Ảnh bia.png được dùng làm ảnh đại diện trước khi video bắt đầu phát."
+  },
+  {
+    "type": "mcq",
+    "id": 6,
+    "q": "Tệp HTML thường được lưu với phần mở rộng nào?",
+    "options": [
+      ".docx",
+      ".txt",
+      ".exe",
+      ".html"
+    ],
+    "correctText": ".html"
+  },
+  {
+    "type": "mcq",
+    "id": 7,
+    "q": "Cặp thẻ nào tạo một hàng của bảng?",
+    "options": [
+      "<inlinecode><td> ... </td></inlinecode>",
+      "<inlinecode><th> ... </th></inlinecode>",
+      "<inlinecode><tr> ... </tr></inlinecode>",
+      "<inlinecode><caption> ... </caption></inlinecode>"
+    ],
+    "correctText": "<tr> ... </tr>"
+  },
+  {
+    "type": "mcq",
+    "id": 8,
+    "q": "Thuộc tính của một phần tử HTML được khai báo ở đâu?",
+    "options": [
+      "Trong thẻ mở, sau tên thẻ.",
+      "Trong thẻ đóng, sau tên thẻ.",
+      "Giữa thẻ mở và thẻ đóng, ngay trước phần nội dung.",
+      "Trong phần tử head, tách riêng khỏi phần tử cần khai báo."
+    ],
+    "correctText": "Trong thẻ mở, sau tên thẻ."
+  },
+  {
+    "type": "mcq",
+    "id": 9,
+    "q": "Thẻ nào dùng để tạo siêu liên kết trong trang web?",
+    "options": [
+      "<inlinecode><link></inlinecode>",
+      "<inlinecode><a></inlinecode>",
+      "<inlinecode><href></inlinecode>",
+      "<inlinecode><url></inlinecode>"
+    ],
+    "correctText": "<a>"
+  },
+  {
+    "type": "mcq",
+    "id": 10,
+    "q": "Thẻ nào dùng để chèn âm thanh vào trang web?",
+    "options": [
+      "<inlinecode><sound></inlinecode>",
+      "<inlinecode><music></inlinecode>",
+      "<inlinecode><mp3></inlinecode>",
+      "<inlinecode><audio></inlinecode>"
+    ],
+    "correctText": "<audio>"
+  },
+  {
+    "type": "mcq",
+    "id": 11,
+    "q": "HTML có bao nhiêu cấp tiêu đề mục (từ <inlinecode><h1></inlinecode> trở đi)?",
+    "options": [
+      "3.",
+      "4.",
+      "6.",
+      "8."
+    ],
+    "correctText": "6."
+  },
+  {
+    "type": "mcq",
+    "id": 12,
+    "q": "Thẻ nào dùng để chèn ảnh vào trang web?",
+    "options": [
+      "<inlinecode><img></inlinecode>",
+      "<inlinecode><image></inlinecode>",
+      "<inlinecode><pic></inlinecode>",
+      "<inlinecode><src></inlinecode>"
+    ],
+    "correctText": "<img>"
+  },
+  {
+    "type": "mcq",
+    "id": 13,
+    "q": "Thẻ nào khai báo một mục trong danh sách có thứ tự và danh sách không thứ tự?",
+    "options": [
+      "<inlinecode><dt></inlinecode>",
+      "<inlinecode><dd></inlinecode>",
+      "<inlinecode><tr></inlinecode>",
+      "<inlinecode><li></inlinecode>"
+    ],
+    "correctText": "<li>"
+  },
+  {
+    "type": "mcq",
+    "id": 14,
+    "q": "Cho phần tử <inlinecode><h2 id=\"muc1\">Giới thiệu</h2></inlinecode>. Phát biểu nào đúng?",
+    "options": [
+      "id là tên thẻ, còn muc1 là nội dung của phần tử.",
+      "Thẻ mở là <inlinecode><h2 id=\"muc1\"></inlinecode>, nội dung là Giới thiệu.",
+      "Phần tử này dùng thẻ đơn nên không cần thẻ đóng <inlinecode></h2></inlinecode>.",
+      "Giới thiệu là giá trị của thuộc tính id trong phần tử."
+    ],
+    "correctText": "Thẻ mở là <h2 id=\"muc1\">, nội dung là Giới thiệu."
+  },
+  {
+    "type": "mcq",
+    "id": 15,
+    "q": "Trong nhóm chat của lớp, một bạn đăng ảnh chế kèm lời chế giễu một bạn khác. Cách ứng xử nào phù hợp nhất?",
+    "options": [
+      "Thả biểu tượng cảm xúc cười để cả nhóm thấy vui vẻ hơn.",
+      "Chia sẻ ảnh đó lên trang cá nhân để nhiều người cùng biết.",
+      "Lập nhóm chat riêng để tiếp tục bàn tán về bạn bị chế giễu.",
+      "Không chia sẻ tiếp, nhắc bạn gỡ ảnh, báo GVCN khi cần thiết."
+    ],
+    "correctText": "Không chia sẻ tiếp, nhắc bạn gỡ ảnh, báo GVCN khi cần thiết."
+  },
+  {
+    "type": "mcq",
+    "id": 16,
+    "q": "Cho đoạn mã:\n<codeblock>\n<table border=\"1\">\n  <tr><td colspan=\"3\">Lớp 12A</td></tr>\n  <tr><td>Tổ 1</td><td>Tổ 2</td><td>Tổ 3</td></tr>\n</table>\n</codeblock>\n\nPhát biểu nào đúng?",
+    "options": [
+      "Bảng có 3 hàng, 2 cột. Ô “Lớp 12A” trải dọc qua 3 hàng.",
+      "Bảng có 2 hàng, 3 cột. Ô “Lớp 12A” trải ngang qua 3 cột.",
+      "Bảng có 2 hàng, 4 cột. Hàng đầu thiếu 2 ô nên bị báo lỗi.",
+      "Bảng có 2 hàng, 3 cột. Ô “Lớp 12A” là ô tiêu đề in đậm."
+    ],
+    "correctText": "Bảng có 2 hàng, 3 cột. Ô “Lớp 12A” trải ngang qua 3 cột."
+  },
+  {
+    "type": "mcq",
+    "id": 17,
+    "q": "Theo cách hiển thị mặc định, thẻ <inlinecode><hr></inlinecode> dùng để",
+    "options": [
+      "tạo một đường kẻ ngang trên trang web.",
+      "xuống dòng trong cùng một đoạn văn bản.",
+      "tạo tiêu đề mục ở cấp cao nhất của trang.",
+      "làm nổi bật nội dung bằng cách tô màu nền."
+    ],
+    "correctText": "tạo một đường kẻ ngang trên trang web."
+  },
+  {
+    "type": "mcq",
+    "id": 18,
+    "q": "Ảnh hoa.jpg có kích thước gốc rộng 400 pixel, cao 300 pixel. Đoạn mã HTML <inlinecode><img src=\"hoa.jpg\" alt=\"Hoa\" width=\"200\"></inlinecode> hiển thị ảnh có kích thước",
+    "options": [
+      "rộng 200 pixel, cao 300 pixel.",
+      "rộng 200 pixel, cao 150 pixel.",
+      "rộng 400 pixel, cao 150 pixel.",
+      "rộng 200 pixel, cao 200 pixel."
+    ],
+    "correctText": "rộng 200 pixel, cao 150 pixel."
+  },
+  {
+    "type": "mcq",
+    "id": 19,
+    "q": "Danh sách được khai báo bằng <inlinecode><ol type=\"i\"></inlinecode> và có 3 mục. Ba mục được đánh thứ tự là",
+    "options": [
+      "i, ii, iii.",
+      "1, 2, 3.",
+      "a, b, c.",
+      "I, II, III."
+    ],
+    "correctText": "i, ii, iii."
+  },
+  {
+    "type": "mcq",
+    "id": 20,
+    "q": "Thẻ nào tạo khung nội tuyến để hiển thị một trang web khác ngay trong trang hiện tại?",
+    "options": [
+      "<inlinecode><frame></inlinecode>",
+      "<inlinecode><embed></inlinecode>",
+      "<inlinecode><iframe></inlinecode>",
+      "<inlinecode><video></inlinecode>"
+    ],
+    "correctText": "<iframe>"
+  },
+  {
+    "type": "tf",
+    "id": 21,
+    "q": "Cho đoạn mã HTML sau:\n<codeblock>\n<h1 style=\"color:red\">HỘI CHỢ XUÂN</h1>\n<h3>Thời gian</h3>\n<p style=\"font-family:Tahoma; font-size:20px\">Sáng <b>thứ Bảy</b>, ngày <i>16/01/2027</i>.<br>Địa điểm: sân trường.</p>\n</codeblock>",
+    "subQuestions": [
+      {
+        "id": "a",
+        "text": "Tiêu đề “HỘI CHỢ XUÂN” là tiêu đề mục cấp cao nhất, có chữ màu đỏ.",
+        "answer": true
+      },
+      {
+        "id": "b",
+        "text": "Cụm từ “16/01/2027” được hiển thị có gạch chân.",
+        "answer": false
+      },
+      {
+        "id": "c",
+        "text": "Dòng “Địa điểm: sân trường.” hiển thị ở dòng mới nhưng vẫn thuộc cùng một đoạn văn.",
+        "answer": true
+      },
+      {
+        "id": "d",
+        "text": "Tiêu đề “Thời gian” có cỡ chữ lớn hơn tiêu đề “HỘI CHỢ XUÂN”.",
+        "answer": false
+      }
+    ]
+  },
+  {
+    "type": "tf",
+    "id": 22,
+    "q": "Cho đoạn mã HTML sau:\n<codeblock>\n<table border=\"1\">\n  <caption>KẾT QUẢ HỘI THAO</caption>\n  <tr><th>Lớp</th><th>Bóng đá</th><th>Cầu lông</th></tr>\n  <tr><td>12A</td><td>Nhất</td><td rowspan=\"2\">Đồng hạng Nhì</td></tr>\n  <tr><td>12B</td><td>Nhì</td></tr>\n  <tr><td colspan=\"3\">Lớp 12C không tham gia</td></tr>\n</table>\n</codeblock>",
+    "subQuestions": [
+      {
+        "id": "a",
+        "text": "Theo mặc định, các ô tạo bởi thẻ <inlinecode><th></inlinecode> có chữ in đậm và được căn giữa.",
+        "answer": true
+      },
+      {
+        "id": "b",
+        "text": "Dòng chữ “KẾT QUẢ HỘI THAO” hiển thị làm tiêu đề ở phía dưới bảng.",
+        "answer": false
+      },
+      {
+        "id": "c",
+        "text": "Bảng có 4 hàng và 3 cột.",
+        "answer": true
+      },
+      {
+        "id": "d",
+        "text": "Ô “Đồng hạng Nhì” trải ngang qua 2 cột của hàng lớp 12A.",
+        "answer": false
+      }
+    ]
+  }
+]

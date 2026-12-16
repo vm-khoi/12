@@ -46,6 +46,23 @@
               "label": "Ôn tập Tổng hợp (2)"
             }
           ]
+        },
+        {
+          "label": "CHKI",
+          "files": [
+            {
+              "path": "data/TH12/CHKI/Bài 7, 8, 9.json",
+              "label": "Bài 7, 8, 9"
+            },
+            {
+              "path": "data/TH12/CHKI/Bài 10, 11.json",
+              "label": "Bài 10, 11"
+            },
+            {
+              "path": "data/TH12/CHKI/Ôn tập.json",
+              "label": "Ôn tập"
+            }
+          ]
         }
       ]
     },

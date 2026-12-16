@@ -1,0 +1,772 @@
+[
+  {
+    "type": "mcq",
+    "id": 1,
+    "q": "Dòng <inlinecode><!DOCTYPE html></inlinecode> ở đầu tệp HTML có ý nghĩa gì?",
+    "options": [
+      "Phần tử gốc chứa toàn bộ nội dung hiển thị trên trang web.",
+      "Khai báo kiểu tài liệu HTML để trình duyệt dùng chế độ chuẩn, không phải là phần tử HTML.",
+      "Khai báo bảng mã UTF-8 giúp trình duyệt hiển thị đúng chữ tiếng Việt.",
+      "Tạo một dòng chú thích giải thích mã nguồn cho người lập trình."
+    ],
+    "correctText": "Khai báo kiểu tài liệu HTML để trình duyệt dùng chế độ chuẩn, không phải là phần tử HTML.",
+    "explanation": "Dòng <!DOCTYPE html> đặt ở dòng đầu tiên để khai báo kiểu tài liệu HTML, giúp trình duyệt dùng chế độ chuẩn và không được xem là phần tử HTML."
+  },
+  {
+    "type": "mcq",
+    "id": 2,
+    "q": "Thành phần nào sau đây là chú thích trong HTML và không hiển thị trên trang web?",
+    "options": [
+      "<inlinecode><meta name=\"note\"></inlinecode>",
+      "<inlinecode><title>Nội dung ghi chú</title></inlinecode>",
+      "<inlinecode><!-- Nội dung ghi chú --></inlinecode>",
+      "<inlinecode><!DOCTYPE note></inlinecode>"
+    ],
+    "correctText": "<inlinecode><!-- Nội dung ghi chú --></inlinecode>",
+    "explanation": "Chú thích trong HTML được viết trong cặp dấu <!-- ... --> và không hiển thị trên trang web."
+  },
+  {
+    "type": "mcq",
+    "id": 3,
+    "q": "Để trang web hiển thị đúng các kí tự tiếng Việt, trong phần tử <inlinecode><head></inlinecode> thường khai báo thẻ nào?",
+    "options": [
+      "<inlinecode><title lang=\"vi\"></title></inlinecode>",
+      "<inlinecode><body charset=\"UTF-8\"></body></inlinecode>",
+      "<inlinecode><!DOCTYPE UTF-8></inlinecode>",
+      "<inlinecode><meta charset=\"UTF-8\"></inlinecode>"
+    ],
+    "correctText": "<inlinecode><meta charset=\"UTF-8\"></inlinecode>",
+    "explanation": "Thẻ <meta charset=\"UTF-8\"> nằm trong <head> dùng để khai báo bảng mã UTF-8 giúp hiển thị đúng tiếng Việt."
+  },
+  {
+    "type": "mcq",
+    "id": 4,
+    "q": "Phát biểu nào đúng về cấu trúc cây thông tin của một tệp HTML chuẩn?",
+    "options": [
+      "Phần tử <inlinecode><html></inlinecode> là gốc duy nhất; <inlinecode><head></inlinecode> và <inlinecode><body></inlinecode> là hai phần tử con đặt nối tiếp nhau.",
+      "Phần tử <inlinecode><head></inlinecode> chứa phần tử <inlinecode><body></inlinecode> và nằm trong <inlinecode><!DOCTYPE html></inlinecode>.",
+      "Một tệp HTML có thể có nhiều phần tử gốc <inlinecode><html></inlinecode> đặt song song với nhau.",
+      "Phần tử <inlinecode><title></inlinecode> có thể chứa các phần tử con như <inlinecode><h1></inlinecode> và <inlinecode><p></inlinecode>."
+    ],
+    "correctText": "Phần tử <inlinecode><html></inlinecode> là gốc duy nhất; <inlinecode><head></inlinecode> và <inlinecode><body></inlinecode> là hai phần tử con đặt nối tiếp nhau.",
+    "explanation": "Phần tử <html> là phần tử gốc (root) duy nhất; <head> và <body> là hai phần tử con trực tiếp của <html>, đặt nối tiếp nhau (không lồng vào nhau)."
+  },
+  {
+    "type": "mcq",
+    "id": 5,
+    "q": "Công cụ nào sau đây là phần mềm hỗ trợ soạn thảo tệp HTML, không phải trình duyệt web?",
+    "options": [
+      "Mozilla Firefox",
+      "Notepad++",
+      "Google Chrome",
+      "Microsoft Edge"
+    ],
+    "correctText": "Notepad++",
+    "explanation": "Notepad++ (cùng với Notepad, Sublime Text) là phần mềm soạn thảo HTML; Firefox, Chrome, Microsoft Edge là các trình duyệt web."
+  },
+  {
+    "type": "mcq",
+    "id": 6,
+    "q": "Thẻ nào tạo một khối chứa nội dung bắt đầu trên dòng mới, khác với thẻ <inlinecode><span></inlinecode>?",
+    "options": [
+      "<inlinecode><mark></inlinecode>",
+      "<inlinecode><em></inlinecode>",
+      "<inlinecode><div></inlinecode>",
+      "<inlinecode><small></inlinecode>"
+    ],
+    "correctText": "<inlinecode><div></inlinecode>",
+    "explanation": "Thẻ <div> tạo một khối chứa nội dung bắt đầu trên dòng mới, còn <span> nhóm nội dung nội tuyến và mặc định không tự tạo dòng mới."
+  },
+  {
+    "type": "mcq",
+    "id": 7,
+    "q": "Đoạn mã <inlinecode><p>Giá cũ <del>500</del> nay còn <mark>350</mark></p></inlinecode> hiển thị các từ “500” và “350” theo mặc định như thế nào?",
+    "options": [
+      "“500” được gạch chân; “350” được in đậm màu đỏ.",
+      "“500” có nét gạch ngang giữa chữ; “350” được tô màu nền vàng.",
+      "“500” có cỡ chữ nhỏ hơn; “350” được viết thành chỉ số trên.",
+      "“500” bị ẩn khỏi trang; “350” được in nghiêng nhấn mạnh."
+    ],
+    "correctText": "“500” có nét gạch ngang giữa chữ; “350” được tô màu nền vàng.",
+    "explanation": "Thẻ <del> đánh dấu xoá bằng nét gạch ngang giữa chữ, còn thẻ <mark> đánh dấu nội dung bằng cách tô nền (mặc định màu vàng)."
+  },
+  {
+    "type": "mcq",
+    "id": 8,
+    "q": "Trong HTML5, thẻ <inlinecode><big></inlinecode> đã lỗi thời. Để thay đổi cỡ chữ cho một phần tử văn bản, nên thay thế bằng cách nào?",
+    "options": [
+      "Dùng cặp thẻ tiêu đề <inlinecode><h1> ... </h1></inlinecode> cho mọi đoạn văn.",
+      "Dùng thuộc tính <inlinecode>size</inlinecode> đặt trực tiếp trong thẻ đóng.",
+      "Dùng cặp thẻ <inlinecode><small> ... </small></inlinecode> lồng hai lần liên tiếp.",
+      "Dùng đặc tính <inlinecode>font-size</inlinecode> trong thuộc tính <inlinecode>style</inlinecode>."
+    ],
+    "correctText": "Dùng đặc tính <inlinecode>font-size</inlinecode> trong thuộc tính <inlinecode>style</inlinecode>.",
+    "explanation": "Thẻ <big> đã lỗi thời trong HTML5, cần thay bằng font-size trong thuộc tính style; không dùng <h1> chỉ để làm chữ to."
+  },
+  {
+    "type": "mcq",
+    "id": 9,
+    "q": "Khai báo thuộc tính <inlinecode>style</inlinecode> nào sau đây đúng cú pháp khi thiết lập phông chữ Times New Roman và chữ màu đỏ theo hệ RGB?",
+    "options": [
+      "<inlinecode>style=\"font-family='Times New Roman', color=rgb(255,0,0)\"</inlinecode>",
+      "<inlinecode>style=\"font-family:Times New Roman; color:rgb(255;0;0)\"</inlinecode>",
+      "<inlinecode>style=\"font-family:'Times New Roman'; color:rgb(255,0,0)\"</inlinecode>",
+      "<inlinecode>style=\"font:'Times New Roman'; rgb(255,0,0)\"</inlinecode>"
+    ],
+    "correctText": "<inlinecode>style=\"font-family:'Times New Roman'; color:rgb(255,0,0)\"</inlinecode>",
+    "explanation": "Nhiều định dạng trong style viết theo dạng tên:giá trị ngăn cách bằng dấu chấm phẩy; tên phông chữ có dấu cách đặt trong dấu nháy đơn."
+  },
+  {
+    "type": "mcq",
+    "id": 10,
+    "q": "So với cặp thẻ <inlinecode><b></inlinecode> và <inlinecode><i></inlinecode>, cặp thẻ <inlinecode><strong></inlinecode> và <inlinecode><em></inlinecode> được khuyến khích dùng khi muốn",
+    "options": [
+      "tạo tiêu đề mục chính và tiêu đề mục phụ thay cho <inlinecode><h1></inlinecode>, <inlinecode><h2></inlinecode>.",
+      "thể hiện ý nghĩa tầm quan trọng hoặc sự nhấn giọng của nội dung.",
+      "tạo đường kẻ ngang và ngắt dòng trong cùng một đoạn văn.",
+      "đánh dấu xoá hoặc tô màu nền vàng cho nội dung quan trọng."
+    ],
+    "correctText": "thể hiện ý nghĩa tầm quan trọng hoặc sự nhấn giọng của nội dung.",
+    "explanation": "<strong> và <em> có cùng tác dụng hiển thị như <b>, <i> nhưng mang ý nghĩa ngữ nghĩa: <strong> thể hiện tầm quan trọng, <em> thể hiện sự nhấn giọng."
+  },
+  {
+    "type": "mcq",
+    "id": 11,
+    "q": "Để tạo danh sách không xác định thứ tự có kí tự đầu dòng là hình vuông, ta viết thẻ mở nào?",
+    "options": [
+      "<inlinecode><ol style=\"list-style-type:square\"></inlinecode>",
+      "<inlinecode><ul type=\"square\"></inlinecode>",
+      "<inlinecode><dl style=\"list-style-type:square\"></inlinecode>",
+      "<inlinecode><ul style=\"list-style-type:square\"></inlinecode>"
+    ],
+    "correctText": "<inlinecode><ul style=\"list-style-type:square\"></inlinecode>",
+    "explanation": "Với danh sách không thứ tự <ul>, chọn kí tự đầu dòng bằng thuộc tính list-style-type trong style (disc, circle, square, none)."
+  },
+  {
+    "type": "mcq",
+    "id": 12,
+    "q": "Trong danh sách mô tả tạo bởi thẻ <inlinecode><dl></inlinecode>, cặp thẻ <inlinecode><dt></inlinecode> dùng để làm gì?",
+    "options": [
+      "Khai báo thuật ngữ hoặc nhãn của mục cần mô tả.",
+      "Khai báo phần mô tả chi tiết, mặc định thụt vào.",
+      "Khai báo một mục có đánh số thứ tự tự động.",
+      "Khai báo tiêu đề nằm phía trên toàn bộ bảng."
+    ],
+    "correctText": "Khai báo thuật ngữ hoặc nhãn của mục cần mô tả.",
+    "explanation": "Trong <dl>, thẻ <dt> khai báo thuật ngữ (hoặc nhãn), còn thẻ <dd> khai báo phần mô tả tương ứng."
+  },
+  {
+    "type": "mcq",
+    "id": 13,
+    "q": "Để lồng một danh sách con vào bên trong một mục của danh sách cha, ta đặt cặp thẻ của danh sách con ở đâu?",
+    "options": [
+      "Ngay sau thẻ đóng <inlinecode></ol></inlinecode> hoặc <inlinecode></ul></inlinecode> của danh sách cha.",
+      "Bên trong cặp thẻ <inlinecode><li> ... </li></inlinecode> của mục tương ứng.",
+      "Bên trong cặp thẻ <inlinecode><dt> ... </dt></inlinecode> nằm ngoài danh sách cha.",
+      "Ngay trước thẻ mở <inlinecode><ol></inlinecode> hoặc <inlinecode><ul></inlinecode> của danh sách cha."
+    ],
+    "correctText": "Bên trong cặp thẻ <inlinecode><li> ... </li></inlinecode> của mục tương ứng.",
+    "explanation": "Muốn lồng danh sách, đặt thẻ <ul> hoặc <ol> của danh sách con bên trong cặp thẻ <li> ... </li> của mục tương ứng."
+  },
+  {
+    "type": "mcq",
+    "id": 14,
+    "q": "Trong đoạn mã tạo bảng có sử dụng <inlinecode><td rowspan=\"3\">Khối 12</td></inlinecode> tại hàng đầu tiên, hai hàng tiếp theo cần xử lí như thế nào tại vị trí cột tương ứng?",
+    "options": [
+      "Vẫn viết đủ cặp thẻ <inlinecode><td></td></inlinecode> rỗng ở cả hai hàng.",
+      "Khai báo thêm <inlinecode>rowspan=\"1\"</inlinecode> ở các ô thuộc hai hàng dưới.",
+      "Bỏ qua cặp thẻ <inlinecode><td> ... </td></inlinecode> tại vị trí cột đó.",
+      "Đặt thêm thẻ <inlinecode><tr></inlinecode> lồng vào bên trong ô đang gộp."
+    ],
+    "correctText": "Bỏ qua cặp thẻ <inlinecode><td> ... </td></inlinecode> tại vị trí cột đó.",
+    "explanation": "Khi đặt rowspan=\"3\" ở hàng đầu tiên, ở hai hàng tiếp theo cần bỏ qua cặp thẻ <td>/<th> tại vị trí cột tương ứng."
+  },
+  {
+    "type": "mcq",
+    "id": 15,
+    "q": "Nhận xét nào đúng khi so sánh tệp <inlinecode>.docx</inlinecode> (tạo bởi Microsoft Word) và tệp <inlinecode>.txt</inlinecode> (tạo bởi Notepad)?",
+    "options": [
+      "Cả hai loại tệp đều là siêu văn bản vì đều chứa nội dung văn bản.",
+      "Tệp <inlinecode>.txt</inlinecode> là siêu văn bản vì mở được trực tiếp bằng trình duyệt.",
+      "Chỉ tệp <inlinecode>.txt</inlinecode> mới chứa được hình ảnh, âm thanh và siêu liên kết.",
+      "Tệp <inlinecode>.docx</inlinecode> có thể là siêu văn bản; tệp <inlinecode>.txt</inlinecode> thì không."
+    ],
+    "correctText": "Tệp <inlinecode>.docx</inlinecode> có thể là siêu văn bản; tệp <inlinecode>.txt</inlinecode> thì không.",
+    "explanation": "Tệp .docx có thể chứa văn bản, hình ảnh, siêu liên kết nên có thể là siêu văn bản; tệp .txt chỉ chứa văn bản thuần tuý nên không phải siêu văn bản."
+  },
+  {
+    "type": "mcq",
+    "id": 16,
+    "q": "Cho cấu trúc thư mục website sau:\n<codeblock>\nweb/\n├── index.html\n├── thong_tin.html\n├── images/\n│   ├── sun.png\n│   └── star.gif\n└── bai_tap/\n    ├── bai_tap_1.html\n    ├── bai_tap_2.html\n    └── on_tap/\n        └── bai_tap_on_tap.html\n</codeblock>\nTrong tệp <inlinecode>bai_tap_2.html</inlinecode>, giá trị <inlinecode>src</inlinecode> đúng để chèn ảnh <inlinecode>sun.png</inlinecode> là",
+    "options": [
+      "\"../images/sun.png\"",
+      "\"images/sun.png\"",
+      "\"../../images/sun.png\"",
+      "\"../sun.png\""
+    ],
+    "correctText": "\"../images/sun.png\"",
+    "explanation": "Tệp bai_tap_2.html nằm trong thư mục bai_tap/. Dùng ../ để lùi lên một cấp về thư mục web/, sau đó vào images/sun.png."
+  },
+  {
+    "type": "mcq",
+    "id": 17,
+    "q": "Cho cấu trúc thư mục website sau:\n<codeblock>\nweb/\n├── index.html\n├── thong_tin.html\n├── images/\n│   ├── sun.png\n│   └── star.gif\n└── bai_tap/\n    ├── bai_tap_1.html\n    ├── bai_tap_2.html\n    └── on_tap/\n        └── bai_tap_on_tap.html\n</codeblock>\nTrong tệp <inlinecode>bai_tap_on_tap.html</inlinecode>, giá trị <inlinecode>href</inlinecode> đúng để liên kết tới tệp <inlinecode>bai_tap_1.html</inlinecode> là",
+    "options": [
+      "\"../../bai_tap_1.html\"",
+      "\"../bai_tap_1.html\"",
+      "\"bai_tap_1.html\"",
+      "\"../on_tap/bai_tap_1.html\""
+    ],
+    "correctText": "\"../bai_tap_1.html\"",
+    "explanation": "Tệp bai_tap_on_tap.html nằm trong thư mục bai_tap/on_tap/. Dùng ../ lùi lên một cấp tới thư mục bai_tap/, nơi chứa bai_tap_1.html."
+  },
+  {
+    "type": "mcq",
+    "id": 18,
+    "q": "Để tạo liên kết chuyển nhanh tới một phần tử nằm ở vị trí khác trong cùng trang web, bước đầu tiên cần thực hiện là gì?",
+    "options": [
+      "Đặt thuộc tính <inlinecode>name</inlinecode> cho tệp HTML trong thư mục mẹ.",
+      "Viết thẻ <inlinecode><a></inlinecode> dùng thuộc tính <inlinecode>src</inlinecode> thay cho <inlinecode>href</inlinecode>.",
+      "Đặt thuộc tính <inlinecode>id</inlinecode> có giá trị duy nhất cho phần tử đích.",
+      "Tạo một tệp HTML mới đặt cùng thư mục với trang hiện tại."
+    ],
+    "correctText": "Đặt thuộc tính <inlinecode>id</inlinecode> có giá trị duy nhất cho phần tử đích.",
+    "explanation": "Liên kết trong cùng trang gồm 2 bước: Bước 1 đặt thuộc tính id duy nhất cho phần tử đích; Bước 2 tạo liên kết với href=\"#mã_định_danh\"."
+  },
+  {
+    "type": "mcq",
+    "id": 19,
+    "q": "Lỗi nào khiến liên kết <inlinecode><a href=\"thong_tin\">Thông tin</a></inlinecode> đặt trong trang <inlinecode>index.html</inlinecode> không mở được tệp <inlinecode>thong_tin.html</inlinecode> ở cùng thư mục?",
+    "options": [
+      "Thiếu dấu <inlinecode>#</inlinecode> đặt trước tên tệp trong thuộc tính <inlinecode>href</inlinecode>.",
+      "Thiếu giao thức <inlinecode>https://</inlinecode> ở đầu đường dẫn tương đối.",
+      "Sử dụng thuộc tính <inlinecode>href</inlinecode> thay vì thuộc tính <inlinecode>src</inlinecode>.",
+      "Thiếu phần mở rộng <inlinecode>.html</inlinecode> của tên tệp đích."
+    ],
+    "correctText": "Thiếu phần mở rộng <inlinecode>.html</inlinecode> của tên tệp đích.",
+    "explanation": "Khi liên kết tới tệp trong cùng thư mục, đường dẫn tương đối cần ghi đầy đủ tên tệp kèm phần mở rộng, tức là \"thong_tin.html\"."
+  },
+  {
+    "type": "mcq",
+    "id": 20,
+    "q": "Ảnh <inlinecode>1.png</inlinecode> có kích thước gốc rộng 720 pixel, cao 450 pixel. Khi chèn bằng câu lệnh <inlinecode><img src=\"images/1.png\" alt=\"Chiếc lá\" width=\"600\"></inlinecode>, ảnh hiển thị trên trang web có kích thước (rộng × cao) là bao nhiêu?",
+    "options": [
+      "600 × 375 pixel.",
+      "600 × 450 pixel.",
+      "600 × 330 pixel.",
+      "720 × 375 pixel."
+    ],
+    "correctText": "600 × 375 pixel.",
+    "explanation": "Khi chỉ khai báo width=\"600\", chiều cao được tính theo tỉ lệ ảnh gốc: 450 × 600 ÷ 720 = 375 pixel."
+  },
+  {
+    "type": "mcq",
+    "id": 21,
+    "q": "Những định dạng tệp âm thanh nào phổ biến và được hầu hết trình duyệt hiện tại hỗ trợ khi dùng thẻ <inlinecode><audio></inlinecode>?",
+    "options": [
+      "mp4, webm, avi.",
+      "mp3, wav, ogg.",
+      "png, jpeg, gif.",
+      "tiff, eps, webp."
+    ],
+    "correctText": "mp3, wav, ogg.",
+    "explanation": "Ba định dạng tệp âm thanh phổ biến được hỗ trợ bởi hầu hết trình duyệt hiện tại là mp3, wav và ogg."
+  },
+  {
+    "type": "mcq",
+    "id": 22,
+    "q": "Trên một số trình duyệt như Google Chrome, để video có thuộc tính <inlinecode>autoplay</inlinecode> tự động phát ngay khi hiển thị, thường cần kết hợp thêm thuộc tính nào?",
+    "options": [
+      "<inlinecode>poster</inlinecode>",
+      "<inlinecode>alt</inlinecode>",
+      "<inlinecode>muted</inlinecode>",
+      "<inlinecode>target</inlinecode>"
+    ],
+    "correctText": "<inlinecode>muted</inlinecode>",
+    "explanation": "Một số trình duyệt thường chặn video tự phát khi có âm thanh, nhưng cho phép chạy ngay khi hiển thị nếu có thuộc tính muted (tắt tiếng)."
+  },
+  {
+    "type": "mcq",
+    "id": 23,
+    "q": "Khi muốn nhúng một video từ YouTube vào trang web của mình bằng thẻ <inlinecode><iframe></inlinecode>, thao tác đúng trên YouTube là gì?",
+    "options": [
+      "Sao chép địa chỉ trang chủ YouTube rồi gán vào thuộc tính <inlinecode>alt</inlinecode> của thẻ <inlinecode><img></inlinecode>.",
+      "Đặt đường dẫn video YouTube vào trong cặp thẻ <inlinecode><title> ... </title></inlinecode>.",
+      "Chọn Chia sẻ → Tải xuống → đổi tên tệp thành <inlinecode>iframe.html</inlinecode>.",
+      "Chọn Chia sẻ → Nhúng → sao chép đoạn mã <inlinecode><iframe ...></inlinecode> dán vào trang web."
+    ],
+    "correctText": "Chọn Chia sẻ → Nhúng → sao chép đoạn mã <inlinecode><iframe ...></inlinecode> dán vào trang web.",
+    "explanation": "Để nhúng video YouTube vào trang web, chọn Chia sẻ → Nhúng → sao chép đoạn mã <iframe ...> và dán vào trang."
+  },
+  {
+    "type": "mcq",
+    "id": 24,
+    "q": "Để nhấp vào liên kết <inlinecode><a></inlinecode> và mở trang đích ngay bên trong một khung nội tuyến <inlinecode><iframe></inlinecode>, cần khai báo cặp thuộc tính nào?",
+    "options": [
+      "Đặt <inlinecode>name</inlinecode> cho <inlinecode><iframe></inlinecode> và đặt <inlinecode>target</inlinecode> của <inlinecode><a></inlinecode> bằng giá trị tên đó.",
+      "Đặt <inlinecode>id</inlinecode> cho <inlinecode><iframe></inlinecode> và đặt <inlinecode>href</inlinecode> của <inlinecode><a></inlinecode> bằng giá trị <inlinecode>id</inlinecode> đó.",
+      "Đặt <inlinecode>src</inlinecode> cho <inlinecode><a></inlinecode> và đặt <inlinecode>alt</inlinecode> của <inlinecode><iframe></inlinecode> trùng nhau.",
+      "Đặt <inlinecode>controls</inlinecode> cho <inlinecode><iframe></inlinecode> và đặt <inlinecode>poster</inlinecode> cho thẻ <inlinecode><a></inlinecode>."
+    ],
+    "correctText": "Đặt <inlinecode>name</inlinecode> cho <inlinecode><iframe></inlinecode> và đặt <inlinecode>target</inlinecode> của <inlinecode><a></inlinecode> bằng giá trị tên đó.",
+    "explanation": "Để mở liên kết bên trong khung nội tuyến, cần đặt thuộc tính name cho <iframe> và đặt thuộc tính target của thẻ <a> bằng tên đó (chỉ dùng id cho khung là chưa đủ)."
+  },
+  {
+    "type": "tf",
+    "id": 25,
+    "q": "Cho đoạn mã HTML sau:\n<codeblock>\n<!DOCTYPE html>\n<html>\n<head>\n  <meta charset=\"UTF-8\">\n  <title>Câu lạc bộ Tin học</title>\n</head>\n<body>\n  <!-- Danh sách thành viên -->\n  <div style=\"color:rgb(0,0,255)\">\n    <p>Họ tên: <mark>Minh Anh</mark></p>\n    <p>Lớp: <span style=\"font-family:'Times New Roman'; font-size:18px\">12A1</span></p>\n  </div>\n</body>\n</html>\n</codeblock>",
+    "subQuestions": [
+      {
+        "id": "a",
+        "text": "Dòng <inlinecode><!DOCTYPE html></inlinecode> là phần tử gốc trong cây thông tin của trang web.",
+        "answer": false
+      },
+      {
+        "id": "b",
+        "text": "Nội dung “Danh sách thành viên” không hiển thị trên trang web vì nằm trong chú thích HTML.",
+        "answer": true
+      },
+      {
+        "id": "c",
+        "text": "Phần tử <inlinecode><div></inlinecode> tạo một khối bắt đầu trên dòng mới, còn <inlinecode><span></inlinecode> mặc định không tự tạo dòng mới.",
+        "answer": true
+      },
+      {
+        "id": "d",
+        "text": "Cụm từ “Minh Anh” được tô màu nền vàng theo mặc định và chữ “12A1” có cỡ chữ 18 pixel.",
+        "answer": true
+      }
+    ],
+    "explanation": "<!DOCTYPE html> không phải phần tử HTML (phần tử gốc là <html>). Chú thích <!-- ... --> không hiển thị trên trang. <div> tạo khối trên dòng mới, <span> không tự tạo dòng mới. <mark> mặc định tô nền vàng và font-size:18px quy định cỡ chữ 18 pixel."
+  },
+  {
+    "type": "tf",
+    "id": 26,
+    "q": "Cho đoạn mã HTML tạo bảng sau:\n<codeblock>\n<table style=\"border:1px solid black; width:80%\">\n  <caption>KẾT QUẢ THI ĐUA</caption>\n  <tr>\n    <th rowspan=\"2\">Khối</th>\n    <th colspan=\"2\">Điểm</th>\n  </tr>\n  <tr>\n    <th>Tuần 1</th>\n    <th>Tuần 2</th>\n  </tr>\n  <tr>\n    <td>12</td>\n    <td>95</td>\n    <td>98</td>\n  </tr>\n</table>\n</codeblock>",
+    "subQuestions": [
+      {
+        "id": "a",
+        "text": "Bảng có chiều rộng bằng 80% khối bao ngoài và có đường viền bao quanh bên ngoài bảng.",
+        "answer": true
+      },
+      {
+        "id": "b",
+        "text": "Do đã đặt <inlinecode>border:1px solid black</inlinecode> ở thẻ <inlinecode><table></inlinecode> nên mọi ô <inlinecode><th></inlinecode> và <inlinecode><td></inlinecode> bên trong cũng tự động có khung viền từng ô.",
+        "answer": false
+      },
+      {
+        "id": "c",
+        "text": "Bảng gồm có 3 hàng và 3 cột.",
+        "answer": true
+      },
+      {
+        "id": "d",
+        "text": "Ô “Khối” trải dọc qua 2 hàng và ô “Điểm” trải ngang qua 2 cột.",
+        "answer": true
+      }
+    ],
+    "explanation": "Đặt style=\"border:1px solid black\" ở <table> chỉ tạo khung ngoài của bảng; muốn có khung cho từng ô phải khai báo riêng cho <th> và <td>. Bảng có 3 hàng (3 cặp <tr>), 3 cột (Khối, Tuần 1, Tuần 2), ô Khối gộp 2 hàng (rowspan=\"2\") và ô Điểm gộp 2 cột (colspan=\"2\")."
+  },
+  {
+    "type": "tf",
+    "id": 27,
+    "q": "Cho cấu trúc thư mục website sau:\n<codeblock>\nweb/\n├── index.html\n├── thong_tin.html\n├── images/\n│   ├── sun.png\n│   └── star.gif\n└── bai_tap/\n    ├── bai_tap_1.html\n    ├── bai_tap_2.html\n    └── on_tap/\n        └── bai_tap_on_tap.html\n</codeblock>",
+    "subQuestions": [
+      {
+        "id": "a",
+        "text": "Trong tệp <inlinecode>thong_tin.html</inlinecode>, câu lệnh <inlinecode><img src=\"images/star.gif\" alt=\"Ngôi sao\"></inlinecode> hiển thị đúng ảnh <inlinecode>star.gif</inlinecode>.",
+        "answer": true
+      },
+      {
+        "id": "b",
+        "text": "Trong tệp <inlinecode>bai_tap_on_tap.html</inlinecode>, liên kết <inlinecode><a href=\"../../images/sun.png\">Ảnh Mặt Trời</a></inlinecode> dẫn đúng tới tệp <inlinecode>sun.png</inlinecode>.",
+        "answer": true
+      },
+      {
+        "id": "c",
+        "text": "Trong tệp <inlinecode>index.html</inlinecode>, đường dẫn <inlinecode>href=\"bai_tap\\bai_tap_1.html\"</inlinecode> sử dụng đúng dấu phân cách thư mục của đường dẫn tương đối HTML.",
+        "answer": false
+      },
+      {
+        "id": "d",
+        "text": "Trong tệp <inlinecode>bai_tap_1.html</inlinecode>, câu lệnh <inlinecode><a href=\"../thong_tin.html\"><img src=\"../images/sun.png\" alt=\"Thông tin\"></a></inlinecode> tạo ảnh liên kết dẫn tới <inlinecode>thong_tin.html</inlinecode>.",
+        "answer": true
+      }
+    ],
+    "explanation": "Từ thong_tin.html (trong web/), đường dẫn tới star.gif là images/star.gif. Từ bai_tap_on_tap.html (trong web/bai_tap/on_tap/), ../../ lùi 2 cấp về web/ rồi vào images/sun.png. Đường dẫn tương đối HTML phải dùng dấu / chứ không dùng \\. Từ bai_tap_1.html (trong web/bai_tap/), ../ lùi lên web/ để tới thong_tin.html và images/sun.png."
+  },
+  {
+    "type": "tf",
+    "id": 28,
+    "q": "Cho đoạn mã HTML sau:\n<codeblock>\n<audio src=\"audio/quoc_ca.mp3\" controls autoplay></audio>\n<a href=\"the_thao.html\" target=\"khung\">CLB Thể thao</a>\n<iframe name=\"khung\" src=\"CLB.html\" width=\"600\" height=\"400\"></iframe>\n</codeblock>",
+    "subQuestions": [
+      {
+        "id": "a",
+        "text": "Thẻ <inlinecode><audio></inlinecode> là thẻ đôi và hiển thị nút phát/tạm dừng, điều khiển âm lượng nhờ thuộc tính <inlinecode>controls</inlinecode>.",
+        "answer": true
+      },
+      {
+        "id": "b",
+        "text": "Có thể bổ sung thêm thuộc tính <inlinecode>poster=\"images/bia.png\"</inlinecode> cho thẻ <inlinecode><audio></inlinecode> để hiện ảnh đại diện trước khi phát nhạc.",
+        "answer": false
+      },
+      {
+        "id": "c",
+        "text": "Khi trang web vừa tải xong, khung nội tuyến hiển thị nội dung của trang <inlinecode>CLB.html</inlinecode> với chiều rộng 600 pixel và chiều cao 400 pixel.",
+        "answer": true
+      },
+      {
+        "id": "d",
+        "text": "Khi người dùng nháy vào dòng chữ “CLB Thể thao”, nội dung trang <inlinecode>the_thao.html</inlinecode> sẽ mở ngay trong khung nội tuyến <inlinecode>khung</inlinecode>.",
+        "answer": true
+      }
+    ],
+    "explanation": "Thẻ <audio> là thẻ đôi, dùng controls để hiện nút điều khiển và không hỗ trợ các thuộc tính width, height, poster. Thẻ <iframe> hiển thị CLB.html rộng 600 pixel, cao 400 pixel; khi nháy liên kết có target=\"khung\" trùng với name=\"khung\" của <iframe>, trang đích sẽ mở trong khung đó."
+  },
+  {
+    "type": "mcq",
+    "id": 29,
+    "q": "Quy tắc nào đúng về việc viết hoa hay viết thường tên thẻ HTML?",
+    "options": [
+      "Tên thẻ bắt buộc phải viết bằng chữ thường, nếu viết hoa sẽ bị lỗi.",
+      "Tên thẻ bắt buộc phải viết bằng chữ in hoa để phân biệt với văn bản.",
+      "Tên thẻ không phân biệt chữ hoa, chữ thường nhưng nên viết chữ thường.",
+      "Thẻ mở viết chữ thường, còn thẻ đóng phải viết chữ in hoa."
+    ],
+    "correctText": "Tên thẻ không phân biệt chữ hoa, chữ thường nhưng nên viết chữ thường.",
+    "explanation": "Tên thẻ HTML không phân biệt chữ hoa hay chữ thường, tuy nhiên theo quy ước mặc định thì nên viết bằng chữ thường."
+  },
+  {
+    "type": "mcq",
+    "id": 30,
+    "q": "Khi dùng phần mềm soạn thảo văn bản để tạo trang web, lỗi nào sau đây khiến tệp không hiển thị dưới dạng trang web khi mở bằng trình duyệt?",
+    "options": [
+      "Lưu tệp với phần mở rộng <inlinecode>.txt</inlinecode> thay vì <inlinecode>.html</inlinecode>.",
+      "Đặt thẻ <inlinecode><meta charset=\"UTF-8\"></inlinecode> bên trong phần tử <inlinecode><head></inlinecode>.",
+      "Đặt nhiều thẻ <inlinecode><p></inlinecode> nối tiếp nhau bên trong phần tử <inlinecode><body></inlinecode>.",
+      "Viết các chú thích giải thích mã nguồn trong cặp dấu <inlinecode><!-- ... --></inlinecode>."
+    ],
+    "correctText": "Lưu tệp với phần mở rộng <inlinecode>.txt</inlinecode> thay vì <inlinecode>.html</inlinecode>.",
+    "explanation": "Tệp HTML phải có phần mở rộng .html (hoặc .htm). Lưu tệp đuôi .txt thay vì .html là lỗi hay gặp khiến tệp không được xử lí như trang HTML."
+  },
+  {
+    "type": "mcq",
+    "id": 31,
+    "q": "Trong mã nguồn HTML của một đoạn văn bản, nhiều dấu cách liên tiếp được gõ giữa hai từ sẽ hiển thị trên trình duyệt như thế nào?",
+    "options": [
+      "Giữ nguyên đầy đủ số lượng dấu cách đã gõ trong mã nguồn.",
+      "Được thu gọn thành một dấu cách duy nhất.",
+      "Tự động chuyển đổi thành dấu xuống dòng.",
+      "Bị xoá bỏ hoàn toàn khiến hai từ dính liền vào nhau."
+    ],
+    "correctText": "Được thu gọn thành một dấu cách duy nhất.",
+    "explanation": "Theo cách hiển thị mặc định, nhiều dấu cách liên tiếp và dấu xuống dòng (phím Enter) trong văn bản HTML được thu gọn thành một dấu cách."
+  },
+  {
+    "type": "mcq",
+    "id": 32,
+    "q": "Nội dung bên trong cặp thẻ đoạn văn <inlinecode><p> ... </p></inlinecode> không được phép chứa phần tử nào sau đây?",
+    "options": [
+      "Các thẻ định dạng chữ như <inlinecode><b></inlinecode>, <inlinecode><em></inlinecode>.",
+      "Hình ảnh chèn bằng thẻ <inlinecode><img></inlinecode>.",
+      "Thẻ ngắt dòng <inlinecode><br></inlinecode> và thẻ <inlinecode><span></inlinecode>.",
+      "Tiêu đề mục, danh sách hoặc phần tử dạng khối khác."
+    ],
+    "correctText": "Tiêu đề mục, danh sách hoặc phần tử dạng khối khác.",
+    "explanation": "Nội dung đoạn <p> có thể chứa chữ, hình ảnh, phần tử nội tuyến khác nhưng không được chứa tiêu đề, danh sách hay phần tử dạng khối khác."
+  },
+  {
+    "type": "mcq",
+    "id": 33,
+    "q": "Nếu chỉ muốn trang trí gạch chân cho văn bản bằng thuộc tính <inlinecode>style</inlinecode> trong HTML5, ta sử dụng khai báo nào?",
+    "options": [
+      "<inlinecode>text-decoration:underline</inlinecode>",
+      "<inlinecode>font-style:underline</inlinecode>",
+      "<inlinecode>font-family:underline</inlinecode>",
+      "<inlinecode>border:underline</inlinecode>"
+    ],
+    "correctText": "<inlinecode>text-decoration:underline</inlinecode>",
+    "explanation": "Theo lưu ý trong Bài 8, nếu chỉ muốn trang trí gạch chân cho văn bản thì dùng text-decoration:underline trong thuộc tính style."
+  },
+  {
+    "type": "mcq",
+    "id": 34,
+    "q": "Khai báo thuộc tính <inlinecode>style</inlinecode> nào sau đây bị trình duyệt bỏ qua phần định dạng cỡ chữ do viết sai cú pháp?",
+    "options": [
+      "<inlinecode><p style=\"font-size:18px\">Nội dung</p></inlinecode>",
+      "<inlinecode><p style=\"font-size:large\">Nội dung</p></inlinecode>",
+      "<inlinecode><p style=\"font-size:18\">Nội dung</p></inlinecode>",
+      "<inlinecode><p style=\"font-size:20px; color:blue\">Nội dung</p></inlinecode>"
+    ],
+    "correctText": "<inlinecode><p style=\"font-size:18\">Nội dung</p></inlinecode>",
+    "explanation": "Khi dùng giá trị số khác 0 cho font-size, bắt buộc phải ghi kèm đơn vị (như px, mm, cm...). Quên đơn vị khiến trình duyệt bỏ qua định dạng đó."
+  },
+  {
+    "type": "mcq",
+    "id": 35,
+    "q": "Cặp thẻ <inlinecode><small> ... </small></inlinecode> có tác dụng gì khi hiển thị văn bản trên trình duyệt?",
+    "options": [
+      "Tô màu nền vàng cho đoạn văn bản được chọn.",
+      "Giảm cỡ chữ của nội dung bên trong cặp thẻ.",
+      "Đưa nội dung lên vị trí chỉ số trên.",
+      "Đánh dấu xoá bằng nét gạch ngang giữa chữ."
+    ],
+    "correctText": "Giảm cỡ chữ của nội dung bên trong cặp thẻ.",
+    "explanation": "Thẻ <small> dùng để giảm cỡ chữ (chữ nhỏ hơn), còn <mark> tô nền, <sup> làm chỉ số trên và <del> gạch ngang giữa chữ."
+  },
+  {
+    "type": "mcq",
+    "id": 36,
+    "q": "Danh sách có thứ tự được khai báo bằng <inlinecode><ol type=\"A\" start=\"4\"></inlinecode> và gồm 3 mục. Ba mục đó được đánh thứ tự là",
+    "options": [
+      "4, 5, 6.",
+      "C, D, E.",
+      "D, E, F.",
+      "d, e, f."
+    ],
+    "correctText": "D, E, F.",
+    "explanation": "Kiểu type=\"A\" đánh chữ cái in hoa (A, B, C, D...) và start=\"4\" bắt đầu từ chữ cái thứ 4 là D, tiếp theo là E, F."
+  },
+  {
+    "type": "mcq",
+    "id": 37,
+    "q": "Khi dùng danh sách không thứ tự <inlinecode><ul></inlinecode>, muốn các mục không hiển thị kí tự đầu dòng nào thì đặt <inlinecode>list-style-type</inlinecode> bằng giá trị nào?",
+    "options": [
+      "<inlinecode>disc</inlinecode>",
+      "<inlinecode>circle</inlinecode>",
+      "<inlinecode>square</inlinecode>",
+      "<inlinecode>none</inlinecode>"
+    ],
+    "correctText": "<inlinecode>none</inlinecode>",
+    "explanation": "Các giá trị của list-style-type gồm disc (chấm tròn đặc), circle (vòng tròn rỗng), square (hình vuông) và none (không có kí tự đầu dòng)."
+  },
+  {
+    "type": "mcq",
+    "id": 38,
+    "q": "Khi dùng thuộc tính <inlinecode>style=\"border:1px solid black\"</inlinecode> để tạo đường viền cho từng ô bên trong bảng (không chỉ khung ngoài bảng), cần đặt thuộc tính này ở các thẻ nào?",
+    "options": [
+      "Chỉ cần đặt ở thẻ <inlinecode><table></inlinecode>.",
+      "Đặt ở các thẻ <inlinecode><th></inlinecode> và <inlinecode><td></inlinecode>.",
+      "Chỉ cần đặt ở thẻ <inlinecode><caption></inlinecode>.",
+      "Đặt ở thẻ <inlinecode><body></inlinecode> bao ngoài bảng."
+    ],
+    "correctText": "Đặt ở các thẻ <inlinecode><th></inlinecode> và <inlinecode><td></inlinecode>.",
+    "explanation": "Đặt style=\"border:...\" ở <table> chỉ tạo khung ngoài của bảng; đặt ở <th>, <td> mới tạo khung cho từng ô."
+  },
+  {
+    "type": "mcq",
+    "id": 39,
+    "q": "Theo lưu ý trong Bài 9 về điều chỉnh kích thước bảng bằng <inlinecode>style</inlinecode>, vì sao không nên lạm dụng đơn vị <inlinecode>px</inlinecode> cho chiều rộng bảng?",
+    "options": [
+      "Vì đơn vị <inlinecode>px</inlinecode> chỉ áp dụng được cho thẻ <inlinecode><img></inlinecode>, không dùng được cho bảng.",
+      "Vì đơn vị <inlinecode>px</inlinecode> luôn làm bảng bị mất đường viền khung.",
+      "Vì các thiết bị có kích thước và số điểm ảnh khác nhau nên có thể hiển thị không như mong đợi.",
+      "Vì trình duyệt hiện đại chỉ chấp nhận đơn vị <inlinecode>%</inlinecode> trong mọi thuộc tính <inlinecode>style</inlinecode>."
+    ],
+    "correctText": "Vì các thiết bị có kích thước và số điểm ảnh khác nhau nên có thể hiển thị không như mong đợi.",
+    "explanation": "SGK Bài 9 lưu ý: không nên dùng kích thước theo px do các thiết bị hiển thị có sự khác nhau về kích thước và số điểm ảnh có thể dẫn đến hiển thị không đúng như mong đợi."
+  },
+  {
+    "type": "mcq",
+    "id": 40,
+    "q": "Cho cấu trúc thư mục website sau:\n<codeblock>\nweb/\n├── index.html\n├── thong_tin.html\n├── images/\n│   ├── sun.png\n│   └── star.gif\n└── bai_tap/\n    ├── bai_tap_1.html\n    ├── bai_tap_2.html\n    └── on_tap/\n        └── bai_tap_on_tap.html\n</codeblock>\nTrong tệp <inlinecode>bai_tap_1.html</inlinecode>, giá trị <inlinecode>href</inlinecode> đúng để liên kết tới tệp <inlinecode>bai_tap_on_tap.html</inlinecode> là",
+    "options": [
+      "\"bai_tap_on_tap.html\"",
+      "\"on_tap/bai_tap_on_tap.html\"",
+      "\"bai_tap/on_tap/bai_tap_on_tap.html\"",
+      "\"../on_tap/bai_tap_on_tap.html\""
+    ],
+    "correctText": "\"on_tap/bai_tap_on_tap.html\"",
+    "explanation": "Tệp bai_tap_1.html nằm trong thư mục bai_tap/, cùng cấp với thư mục con on_tap/, nên đi xuống thư mục con dùng on_tap/bai_tap_on_tap.html."
+  },
+  {
+    "type": "mcq",
+    "id": 41,
+    "q": "Cho cấu trúc thư mục website sau:\n<codeblock>\nweb/\n├── index.html\n├── thong_tin.html\n├── images/\n│   ├── sun.png\n│   └── star.gif\n└── bai_tap/\n    ├── bai_tap_1.html\n    ├── bai_tap_2.html\n    └── on_tap/\n        └── bai_tap_on_tap.html\n</codeblock>\nTrong tệp <inlinecode>bai_tap_on_tap.html</inlinecode>, giá trị <inlinecode>src</inlinecode> đúng để chèn ảnh <inlinecode>star.gif</inlinecode> là",
+    "options": [
+      "\"../images/star.gif\"",
+      "\"images/star.gif\"",
+      "\"../../images/star.gif\"",
+      "\"../../star.gif\""
+    ],
+    "correctText": "\"../../images/star.gif\"",
+    "explanation": "Từ bai_tap_on_tap.html (trong web/bai_tap/on_tap/), cần dùng ../../ để lùi lên 2 cấp về thư mục web/, rồi đi vào images/star.gif."
+  },
+  {
+    "type": "mcq",
+    "id": 42,
+    "q": "Khi thiết lập thuộc tính <inlinecode>id</inlinecode> cho một phần tử HTML để làm đích đến cho liên kết trong cùng trang, quy tắc bắt buộc đối với giá trị <inlinecode>id</inlinecode> là gì?",
+    "options": [
+      "Phải là duy nhất, chỉ xuất hiện một lần trong toàn bộ trang web.",
+      "Phải bắt đầu bằng dấu <inlinecode>#</inlinecode> ngay trong thuộc tính <inlinecode>id</inlinecode>.",
+      "Phải đặt trùng tên với tên của tệp HTML đang chứa phần tử đó.",
+      "Chỉ được phép gán cho thẻ <inlinecode><table></inlinecode>, không gán cho thẻ khác."
+    ],
+    "correctText": "Phải là duy nhất, chỉ xuất hiện một lần trong toàn bộ trang web.",
+    "explanation": "Giá trị của thuộc tính id phải là duy nhất trong trang (chỉ xuất hiện duy nhất một lần trong toàn bộ trang web), và chỉ thêm dấu # ở giá trị href=\"#id\" khi tạo liên kết."
+  },
+  {
+    "type": "mcq",
+    "id": 43,
+    "q": "Theo mặc định, khi đặt thẻ <inlinecode><img></inlinecode> vào giữa hai cụm từ trong một đoạn văn bản <inlinecode><p></inlinecode>, ảnh được hiển thị như thế nào?",
+    "options": [
+      "Tự động tách thành một khối riêng ở dòng mới bên dưới đoạn văn.",
+      "Chèn ngay trong dòng văn bản và không tạo ngắt dòng.",
+      "Hiển thị làm hình nền phủ toàn bộ phía sau văn bản.",
+      "Chỉ hiện phần văn bản trong <inlinecode>alt</inlinecode>, ẩn ảnh khi nằm trong <inlinecode><p></inlinecode>."
+    ],
+    "correctText": "Chèn ngay trong dòng văn bản và không tạo ngắt dòng.",
+    "explanation": "Mặc định, thẻ <img> chèn hình ảnh ngay trong dòng văn bản và không tạo ngắt dòng (như minh hoạ Hình 11.1 trong SGK)."
+  },
+  {
+    "type": "mcq",
+    "id": 44,
+    "q": "Một bức ảnh có kích thước gốc rộng 960 pixel, cao 540 pixel. Nếu chèn ảnh bằng câu lệnh <inlinecode><img src=\"anh.png\" alt=\"Ảnh nền\" width=\"480\"></inlinecode> thì ảnh hiển thị có chiều cao bao nhiêu pixel?",
+    "options": [
+      "540 pixel.",
+      "360 pixel.",
+      "270 pixel.",
+      "240 pixel."
+    ],
+    "correctText": "270 pixel.",
+    "explanation": "Khi chỉ khai báo width=\"480\", chiều cao được tính theo tỉ lệ ảnh gốc: 540 × 480 ÷ 960 = 270 pixel."
+  },
+  {
+    "type": "mcq",
+    "id": 45,
+    "q": "Ngoài định dạng <inlinecode>mp4</inlinecode>, định dạng tệp video nào sau đây được nêu là phổ biến và được hầu hết các trình duyệt hỗ trợ khi dùng thẻ <inlinecode><video></inlinecode>?",
+    "options": [
+      "<inlinecode>webm</inlinecode>",
+      "<inlinecode>tiff</inlinecode>",
+      "<inlinecode>wav</inlinecode>",
+      "<inlinecode>eps</inlinecode>"
+    ],
+    "correctText": "<inlinecode>webm</inlinecode>",
+    "explanation": "Hai định dạng tệp video phổ biến được nêu trong Bài 11 là mp4 và webm (còn wav là âm thanh; tiff, eps là định dạng ảnh)."
+  },
+  {
+    "type": "mcq",
+    "id": 46,
+    "q": "Cách viết nào sau đây mắc lỗi thường gặp khi sử dụng các thẻ chèn đa phương tiện?",
+    "options": [
+      "<inlinecode><img src=\"images/sun.png\" alt=\"Mặt Trời\"></inlinecode>",
+      "<inlinecode><audio src=\"audio/nhac.mp3\" controls></audio></inlinecode>",
+      "<inlinecode><video src=\"clip.mp4\" width=\"400\" muted></video></inlinecode>",
+      "<inlinecode><audio src=\"audio/nhac.mp3\" width=\"300\" poster=\"bia.png\"></audio></inlinecode>"
+    ],
+    "correctText": "<inlinecode><audio src=\"audio/nhac.mp3\" width=\"300\" poster=\"bia.png\"></audio></inlinecode>",
+    "explanation": "Thẻ <audio> không có các thuộc tính width, height và poster; cho <audio> các thuộc tính này là một lỗi hay gặp."
+  },
+  {
+    "type": "tf",
+    "id": 47,
+    "q": "Cho đoạn mã HTML sau:\n<codeblock>\n<H2 style=\"color:red; text-decoration:underline\">THÔNG BÁO</H2>\n<p>Nước tinh khiết <strong>H<sub>2</sub>O</strong> có giá <small>10.000đ</small>.</p>\n</codeblock>",
+    "subQuestions": [
+      {
+        "id": "a",
+        "text": "Thẻ <inlinecode><H2></inlinecode> viết bằng chữ in hoa vẫn có tác dụng tương tự <inlinecode><h2></inlinecode> vì tên thẻ HTML không phân biệt chữ hoa, chữ thường.",
+        "answer": true
+      },
+      {
+        "id": "b",
+        "text": "Tiêu đề “THÔNG BÁO” hiển thị chữ màu đỏ và có gạch chân.",
+        "answer": true
+      },
+      {
+        "id": "c",
+        "text": "Công thức “H₂O” được in đậm và số 2 hiển thị ở vị trí chỉ số trên (cao hơn dòng chữ).",
+        "answer": false
+      },
+      {
+        "id": "d",
+        "text": "Nếu đặt thêm một thẻ tiêu đề <inlinecode><h3></inlinecode> lồng vào bên trong cặp thẻ <inlinecode><p> ... </p></inlinecode> thì vẫn đúng quy tắc chứa nội dung của đoạn văn.",
+        "answer": false
+      }
+    ],
+    "explanation": "Tên thẻ HTML không phân biệt hoa thường. style=\"color:red; text-decoration:underline\" tạo chữ đỏ có gạch chân. <sub> là chỉ số dưới chứ không phải chỉ số trên. Nội dung của thẻ <p> không được chứa tiêu đề, danh sách hoặc phần tử dạng khối khác."
+  },
+  {
+    "type": "tf",
+    "id": 48,
+    "q": "Cho đoạn mã HTML sau:\n<codeblock>\n<dl>\n  <dt><b>HTML</b></dt>\n  <dd>Ngôn ngữ đánh dấu siêu văn bản.</dd>\n</dl>\n<table border=\"1\">\n  <caption>LỊCH HỌC</caption>\n  <tr><th>Thứ</th><th>Môn</th></tr>\n  <tr><td>Hai</td><td>Tin học</td></tr>\n</table>\n</codeblock>",
+    "subQuestions": [
+      {
+        "id": "a",
+        "text": "Cặp thẻ <inlinecode><dl></inlinecode> tạo danh sách mô tả, trong đó nội dung của <inlinecode><dd></inlinecode> mặc định thụt vào và không đánh số.",
+        "answer": true
+      },
+      {
+        "id": "b",
+        "text": "Trong danh sách mô tả trên, “HTML” là thuật ngữ cần mô tả và được hiển thị in đậm nhờ thẻ <inlinecode><b></inlinecode>.",
+        "answer": true
+      },
+      {
+        "id": "c",
+        "text": "Có thể đưa thẻ <inlinecode><caption>LỊCH HỌC</caption></inlinecode> ra ngoài, đặt ngay phía trên thẻ mở <inlinecode><table></inlinecode> để làm tiêu đề bảng.",
+        "answer": false
+      },
+      {
+        "id": "d",
+        "text": "Bảng trên có 2 hàng và 2 cột, trong đó nội dung các ô <inlinecode><th></inlinecode> mặc định được in đậm và căn giữa.",
+        "answer": true
+      }
+    ],
+    "explanation": "Trong <dl>, <dt> là thuật ngữ và <dd> là phần mô tả mặc định thụt vào, không đánh số. Thẻ <caption> bắt buộc đặt ngay sau <table> và trước <tr> đầu tiên; đặt <caption> ngoài <table> là sai. Bảng có 2 cặp <tr> và mỗi hàng có 2 ô."
+  },
+  {
+    "type": "tf",
+    "id": 49,
+    "q": "Cho cấu trúc thư mục website sau:\n<codeblock>\nweb/\n├── index.html\n├── thong_tin.html\n├── images/\n│   ├── sun.png\n│   └── star.gif\n└── bai_tap/\n    ├── bai_tap_1.html\n    ├── bai_tap_2.html\n    └── on_tap/\n        └── bai_tap_on_tap.html\n</codeblock>\nXét các câu lệnh đặt trong một số tệp HTML của website trên:",
+    "subQuestions": [
+      {
+        "id": "a",
+        "text": "Trong tệp <inlinecode>thong_tin.html</inlinecode>, liên kết <inlinecode><a href=\"bai_tap/on_tap/bai_tap_on_tap.html\">Ôn tập</a></inlinecode> dẫn đúng tới tệp <inlinecode>bai_tap_on_tap.html</inlinecode>.",
+        "answer": true
+      },
+      {
+        "id": "b",
+        "text": "Trong tệp <inlinecode>bai_tap_1.html</inlinecode>, liên kết <inlinecode><a href=\"bai_tap_2.html\">Bài 2</a></inlinecode> dẫn đúng tới tệp <inlinecode>bai_tap_2.html</inlinecode>.",
+        "answer": true
+      },
+      {
+        "id": "c",
+        "text": "Trong tệp <inlinecode>index.html</inlinecode>, câu lệnh <inlinecode><a src=\"thong_tin.html\">Giới thiệu</a></inlinecode> tạo liên kết hợp lệ tới <inlinecode>thong_tin.html</inlinecode>.",
+        "answer": false
+      },
+      {
+        "id": "d",
+        "text": "Trong tệp <inlinecode>index.html</inlinecode>, liên kết <inlinecode><a href=\"https://hanhtrangso.nxbgd.vn/sach-dien-tu\">Sách điện tử</a></inlinecode> là liên kết ngoài, dùng đường dẫn tuyệt đối.",
+        "answer": true
+      }
+    ],
+    "explanation": "Từ thong_tin.html (trong web/), đi qua hai cấp thư mục con tới bai_tap/on_tap/bai_tap_on_tap.html là đúng. bai_tap_1.html và bai_tap_2.html nằm cùng thư mục bai_tap/ nên chỉ cần ghi tên tệp. Thẻ <a> dùng thuộc tính href chứ không dùng src. Đường dẫn bắt đầu bằng https:// là đường dẫn tuyệt đối tới website ngoài."
+  },
+  {
+    "type": "tf",
+    "id": 50,
+    "q": "Cho đoạn mã HTML sau:\n<codeblock>\n<img src=\"images/heart.png\" alt=\"Trái tim\" width=\"200\" height=\"120\">\n<video width=\"320\" height=\"240\" controls>\n  <source src=\"movie.mp4\" type=\"video/mp4\">\n  <source src=\"movie.ogg\" type=\"video/ogg\">\n  Trình duyệt của bạn không hỗ trợ HTML video\n</video>\n</codeblock>\nBiết ảnh <inlinecode>heart.png</inlinecode> có kích thước gốc rộng 262 pixel, cao 257 pixel.",
+    "subQuestions": [
+      {
+        "id": "a",
+        "text": "Ảnh <inlinecode>heart.png</inlinecode> hiển thị với kích thước 200 × 120 pixel nhưng có thể bị méo do hai chiều khai báo không đúng tỉ lệ ảnh gốc.",
+        "answer": true
+      },
+      {
+        "id": "b",
+        "text": "Thẻ <inlinecode><img></inlinecode> là thẻ đơn nên không cần viết thẻ đóng <inlinecode></img></inlinecode>.",
+        "answer": true
+      },
+      {
+        "id": "c",
+        "text": "Khi có hai thẻ <inlinecode><source></inlinecode> trong <inlinecode><video></inlinecode>, trình duyệt sẽ phát song song cả hai tệp <inlinecode>movie.mp4</inlinecode> và <inlinecode>movie.ogg</inlinecode> cùng lúc.",
+        "answer": false
+      },
+      {
+        "id": "d",
+        "text": "Các tệp ảnh định dạng <inlinecode>TIFF</inlinecode> hoặc <inlinecode>EPS</inlinecode> luôn hiển thị trực tiếp bằng thẻ <inlinecode><img></inlinecode> trên trình duyệt mà không cần chuyển đổi định dạng.",
+        "answer": false
+      }
+    ],
+    "explanation": "Khai báo cả width=\"200\" và height=\"120\" không theo tỉ lệ gốc 262:257 làm ảnh có thể bị méo. <img> là thẻ đơn, không có </img>. Trình duyệt xét các thẻ <source> lần lượt từ trên xuống và chọn một nguồn đầu tiên hỗ trợ để phát. Ảnh TIFF, EPS cần chuyển đổi sang định dạng được trình duyệt hỗ trợ (PNG, JPEG, GIF, WebP...)."
+  }
+]

@@ -13,6 +13,8 @@
         --text: #1d2922;
         --muted: #647268;
         --border: #cbd8ce;
+        --code-bg: #f7f7f7;
+        --code-border: #dedede;
         --green: #176b3b;
         --green-soft: #bfe8cc;
         --red: #b42332;
@@ -28,6 +30,8 @@
         --text: #edf5ef;
         --muted: #aab9af;
         --border: #3b4a41;
+        --code-bg: #292e34;
+        --code-border: #59616b;
         --green: #72d49a;
         --green-soft: #193e2a;
         --red: #ff929b;
@@ -210,6 +214,8 @@
       .explanation-text{font-style:italic;white-space:pre-wrap}
       .rich-text{min-width:0}
       .rich-text-line{white-space:pre-wrap}
+      .question-code{display:block;max-width:100%;margin:12px 0;padding:14px 16px;overflow-x:auto;border:1px solid var(--code-border);background:var(--code-bg);color:var(--text);font: .9rem/1.55 ui-monospace,SFMono-Regular,Consolas,monospace;text-align:left;white-space:pre;tab-size:2}
+      .question-inline-code{display:inline;padding:.12em .38em;border:1px solid var(--code-border);border-radius:4px;background:var(--code-bg);color:var(--text);font: .9em ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre-wrap}.question-code code{font:inherit}
       .data-table-wrap{max-width:100%;margin:12px 0;overflow-x:auto;border:1px solid var(--border);background:var(--surface)}
       .data-table{width:100%;border-collapse:collapse;font-size:.94rem;line-height:1.45;text-align:left}
       .data-table th,.data-table td{min-width:88px;padding:9px 12px;border:1px solid var(--border);white-space:pre-wrap}
@@ -632,23 +638,54 @@ function isTableSeparator(line){const cells=splitTableRow(line);return cells.len
 function isTableRow(line){return line.includes("|")&&splitTableRow(line).length>1;}
 function renderRichText(container,value){
  container.replaceChildren();
- const lines=String(value??"").replace(/\r\n?/g,"\n").split("\n");
- let i=0;
- while(i<lines.length){
-  if(i+1<lines.length&&isTableRow(lines[i])&&isTableSeparator(lines[i+1])){
-   const headers=splitTableRow(lines[i]),rows=[];i+=2;
-   while(i<lines.length&&isTableRow(lines[i])){rows.push(splitTableRow(lines[i]));i++;}
-   const wrap=document.createElement("div");wrap.className="data-table-wrap";
-   const table=document.createElement("table");table.className="data-table";
-   const thead=document.createElement("thead"),headRow=document.createElement("tr");
-   headers.forEach(value=>{const th=document.createElement("th");th.scope="col";th.textContent=value;headRow.append(th);});
-   thead.append(headRow);table.append(thead);const tbody=document.createElement("tbody");
-   rows.forEach(cells=>{const row=document.createElement("tr");headers.forEach((_,index)=>{const td=document.createElement("td");td.textContent=cells[index]??"";row.append(td);});tbody.append(row);});
-   table.append(tbody);wrap.append(table);container.append(wrap);continue;
+ const source=String(value??"").replace(/\r\n?/g,"\n");
+ const appendInline=(target,text)=>{
+  const token=/<inlinecode>([\s\S]*?)<\/inlinecode>/gi;
+  let last=0,match;
+  while((match=token.exec(text))){
+   if(match.index>last)target.append(document.createTextNode(text.slice(last,match.index)));
+   const code=document.createElement("code");code.className="question-inline-code";code.textContent=match[1];
+   target.append(code);last=token.lastIndex;
   }
-  const line=document.createElement("span");line.className="rich-text-line";line.textContent=lines[i++];container.append(line);
-  if(i<lines.length)container.append(document.createElement("br"));
- }
+  if(last<text.length)target.append(document.createTextNode(text.slice(last)));
+ };
+ const parts=source.split(/(<codeblock>[\s\S]*?<\/codeblock>)/gi);
+ parts.forEach(part=>{
+  if(!part)return;
+  if(/^<codeblock>[\s\S]*<\/codeblock>$/i.test(part)){
+   let content=part.replace(/^<codeblock>/i,"").replace(/<\/codeblock>$/i,"");
+   content=content.replace(/^\n/,"").replace(/\n$/,"");
+   const pre=document.createElement("pre");pre.className="question-code";
+   const code=document.createElement("code");code.textContent=content;
+   pre.append(code);container.append(pre);return;
+  }
+  const lines=part.split("\n");
+  const isCodeLine=line=>/^\s*(?:<!doctype\b|<\/?[a-z][\w:-]*(?:\s|>|\/)|<!--)/i.test(line);
+  const isCodeRunStart=i=>isCodeLine(lines[i])&&i+1<lines.length&&isCodeLine(lines[i+1]);
+  let i=0;
+  while(i<lines.length){
+   if(isCodeRunStart(i)){
+    const codeLines=[];
+    while(i<lines.length&&isCodeLine(lines[i]))codeLines.push(lines[i++]);
+    const pre=document.createElement("pre");pre.className="question-code";
+    const code=document.createElement("code");code.textContent=codeLines.join("\n");
+    pre.append(code);container.append(pre);continue;
+   }
+   if(i+1<lines.length&&isTableRow(lines[i])&&isTableSeparator(lines[i+1])){
+    const headers=splitTableRow(lines[i]),rows=[];i+=2;
+    while(i<lines.length&&isTableRow(lines[i])){rows.push(splitTableRow(lines[i]));i++;}
+    const wrap=document.createElement("div");wrap.className="data-table-wrap";
+    const table=document.createElement("table");table.className="data-table";
+    const thead=document.createElement("thead"),headRow=document.createElement("tr");
+    headers.forEach(value=>{const th=document.createElement("th");th.scope="col";th.textContent=value;headRow.append(th);});
+    thead.append(headRow);table.append(thead);const tbody=document.createElement("tbody");
+    rows.forEach(cells=>{const row=document.createElement("tr");headers.forEach((_,index)=>{const td=document.createElement("td");td.textContent=cells[index]??"";row.append(td);});tbody.append(row);});
+    table.append(tbody);wrap.append(table);container.append(wrap);continue;
+   }
+   const line=document.createElement("span");line.className="rich-text-line";appendInline(line,lines[i++]);container.append(line);
+   if(i<lines.length)container.append(document.createElement("br"));
+  }
+ });
  container.classList.add("rich-text");
 }
 function showQuestion(){
@@ -657,7 +694,7 @@ function showQuestion(){
  renderImages($("questionImages"),q.images);$("kind").textContent=q.type==="tf"?"Trắc nghiệm Đúng / Sai":q.type==="short"?"Câu hỏi trả lời ngắn":"Trắc nghiệm chọn một đáp án";
  if(q.type==="tf"){(q.subQuestions||[]).forEach(sub=>{const row=document.createElement("div");row.className="tfrow";row.dataset.id=sub.id;const p=document.createElement("p");renderRichText(p,sub.id+") "+sub.text);const controls=document.createElement("div");["Đúng","Sai"].forEach((label,i)=>{const b=document.createElement("button");b.textContent=label;b.onclick=()=>chooseTF(sub.id,i===0,b);controls.append(b);});row.append(p,controls);$("tf").append(row);});$("tf").hidden=false;$("mcq").hidden=true;$("sa").hidden=true;$("submitTF").hidden=false;$("submitTF").disabled=true;
  }else if(q.type==="short"){$("tf").hidden=true;$("mcq").hidden=true;$("sa").hidden=false;$("submitSA").hidden=false;
- }else{(q.options||[]).forEach((o,i)=>{const b=document.createElement("button");b.className="option";b.textContent=["A","B","C","D"][i]+". "+o;b.onclick=()=>answerMCQ(i);$("mcq").append(b);});$("tf").hidden=true;$("mcq").hidden=false;$("sa").hidden=true;}
+ }else{(q.options||[]).forEach((o,i)=>{const b=document.createElement("button");b.className="option";const label=document.createElement("span");label.textContent=["A","B","C","D"][i]+". ";b.append(label);const content=document.createElement("span");renderRichText(content,o);b.append(content);b.onclick=()=>answerMCQ(i);$("mcq").append(b);});$("tf").hidden=true;$("mcq").hidden=false;$("sa").hidden=true;}
  startTimer(qTime(q));
 }
 function asArray(v){return v==null||v===""?[]:Array.isArray(v)?v:[v];}
@@ -730,7 +767,8 @@ function renderReview(){
    (h.q.options||[]).forEach((option,i)=>{
     const p=document.createElement("p");
     p.className="review-option"+(i===h.q.correctIndex?" correct":i===h.selected?" wrong":"");
-    p.textContent=["A","B","C","D"][i]+". "+option;
+    const label=document.createElement("span");label.textContent=["A","B","C","D"][i]+". ";
+    p.append(label);const content=document.createElement("span");renderRichText(content,option);p.append(content);
     card.append(p);
    });
   }
