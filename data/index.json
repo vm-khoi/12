@@ -61,6 +61,10 @@
             {
               "path": "data/TH12/CHKI/Ôn tập.json",
               "label": "Ôn tập"
+            },
+            {
+              "path": "data/TH12/CHKI/Ôn tập (G).json",
+              "label": "Ôn tập (G)"
             }
           ]
         }
