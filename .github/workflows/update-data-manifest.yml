@@ -7,6 +7,7 @@ on:
     paths:
       - "data/*.json"
       - "data/**/*.json"
+      - "!data/index.json"
 
 permissions:
   contents: write
@@ -47,7 +48,7 @@ jobs:
                       {"path": path.as_posix(), "label": path.stem}
                       for path in sorted(exam_dir.rglob("*.json"), key=lambda p: p.as_posix().casefold())
                   ]
-                  # Preserve the intended ĐL12 CHKI topic order on every regeneration.
+                  # Preserve the intended topic order on every regeneration.
                   if subject_dir.name == "ĐL12" and exam_dir.name == "CHKI":
                       import unicodedata
                       def topic_key(item):
@@ -62,6 +63,33 @@ jobs:
                           )
                           return (priority, name)
                       files.sort(key=topic_key)
+
+                  # Use numeric lesson ordering for TH12 CHKI so Bài 7, 8, 9
+                  # always appear before Bài 10, 11 (rather than alphabetically).
+                  if subject_dir.name == "TH12" and exam_dir.name == "CHKI":
+                      import re
+                      def lesson_key(item):
+                          import unicodedata
+                          name = unicodedata.normalize("NFD", item["label"].casefold())
+                          name = "".join(ch for ch in name if unicodedata.category(ch) != "Mn")
+                          match = re.search(r"bai\s*(\d+)", name)
+                          return (0, int(match.group(1)), name) if match else (1, name)
+                      files.sort(key=lesson_key)
+
+                  # Keep the Google-revision review file immediately after the
+                  # regular Ôn tập file in any exam dropdown.
+                  import unicodedata
+                  def normalized_stem(item):
+                      name = unicodedata.normalize("NFD", item["label"].casefold())
+                      return "".join(ch for ch in name if unicodedata.category(ch) != "Mn")
+                  regular_review = next((i for i, item in enumerate(files)
+                                         if normalized_stem(item) == "on tap"), None)
+                  google_review = next((item for item in files
+                                        if normalized_stem(item) == "on tap (g)"), None)
+                  if regular_review is not None and google_review is not None:
+                      files = [item for item in files
+                               if normalized_stem(item) != "on tap (g)"]
+                      files.insert(regular_review + 1, google_review)
                   if files:
                       exams.append({"label": exam_dir.name, "files": files})
 
