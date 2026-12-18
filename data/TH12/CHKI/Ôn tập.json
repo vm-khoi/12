@@ -9,7 +9,7 @@
       "<inlinecode><table>, <tr></inlinecode>",
       "<inlinecode><dl>, <dt>, <dd></inlinecode>"
     ],
-    "correctText": "<dl>, <dt>, <dd>"
+    "correctText": "<inlinecode><dl>, <dt>, <dd></inlinecode>"
   },
   {
     "type": "mcq",
@@ -45,7 +45,7 @@
       "<inlinecode><a href=\"lop/lienhe.html\">Liên hệ</a></inlinecode>",
       "<inlinecode><a src=\"lop/lienhe.html\">Liên hệ</a></inlinecode>"
     ],
-    "correctText": "<a href=\"lop/lienhe.html\">Liên hệ</a>"
+    "correctText": "<inlinecode><a href=\"lop/lienhe.html\">Liên hệ</a></inlinecode>"
   },
   {
     "type": "mcq",
@@ -81,7 +81,7 @@
       "<inlinecode><tr> ... </tr></inlinecode>",
       "<inlinecode><caption> ... </caption></inlinecode>"
     ],
-    "correctText": "<tr> ... </tr>"
+    "correctText": "<inlinecode><tr> ... </tr></inlinecode>"
   },
   {
     "type": "mcq",
@@ -105,7 +105,7 @@
       "<inlinecode><href></inlinecode>",
       "<inlinecode><url></inlinecode>"
     ],
-    "correctText": "<a>"
+    "correctText": "<inlinecode><a></inlinecode>"
   },
   {
     "type": "mcq",
@@ -117,7 +117,7 @@
       "<inlinecode><mp3></inlinecode>",
       "<inlinecode><audio></inlinecode>"
     ],
-    "correctText": "<audio>"
+    "correctText": "<inlinecode><audio></inlinecode>"
   },
   {
     "type": "mcq",
@@ -141,7 +141,7 @@
       "<inlinecode><pic></inlinecode>",
       "<inlinecode><src></inlinecode>"
     ],
-    "correctText": "<img>"
+    "correctText": "<inlinecode><img></inlinecode>"
   },
   {
     "type": "mcq",
@@ -153,7 +153,7 @@
       "<inlinecode><tr></inlinecode>",
       "<inlinecode><li></inlinecode>"
     ],
-    "correctText": "<li>"
+    "correctText": "<inlinecode><li></inlinecode>"
   },
   {
     "type": "mcq",
@@ -165,7 +165,7 @@
       "Phần tử này dùng thẻ đơn nên không cần thẻ đóng <inlinecode></h2></inlinecode>.",
       "Giới thiệu là giá trị của thuộc tính id trong phần tử."
     ],
-    "correctText": "Thẻ mở là <h2 id=\"muc1\">, nội dung là Giới thiệu."
+    "correctText": "Thẻ mở là <inlinecode><h2 id=\"muc1\"></inlinecode>, nội dung là Giới thiệu."
   },
   {
     "type": "mcq",
@@ -237,7 +237,7 @@
       "<inlinecode><iframe></inlinecode>",
       "<inlinecode><video></inlinecode>"
     ],
-    "correctText": "<iframe>"
+    "correctText": "<inlinecode><iframe></inlinecode>"
   },
   {
     "type": "tf",

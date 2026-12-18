@@ -13,8 +13,8 @@
         --text: #1d2922;
         --muted: #647268;
         --border: #cbd8ce;
-        --code-bg: #f7f7f7;
-        --code-border: #dedede;
+        --code-bg: #dedfe1;
+        --code-border: #bfc2c6;
         --green: #176b3b;
         --green-soft: #bfe8cc;
         --red: #b42332;
@@ -619,7 +619,8 @@ async function startGame(){
   const files=selectedExam.files.length===1?selectedExam.files:(scope.value==="all"?selectedExam.files:[selectedExam.files[Number(scope.value)]]);
   const loaded=await Promise.all(files.map(f=>fetch("https://raw.githubusercontent.com/vm-khoi/12/main/"+f.path.split("/").map(encodeURIComponent).join("/"),{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("Không tải được "+f.path);return r.json();})));
   const bank=loaded.flat(),normalized=bank.map(q=>({...q,type:["short","short_answer"].includes(q.type)?"short":q.type||"mcq"}));
-  const mcqs=normalized.filter(q=>q.type==="mcq").map(q=>{const opts=shuffle(q.options||[]);return {...q,options:opts,correctIndex:opts.indexOf(q.correctText)};});
+  function normalizeAnswer(value){return String(value??"").replace(/<\/?(?:inlinecode|codeblock)>/g,"").trim();}
+  const mcqs=normalized.filter(q=>q.type==="mcq").map(q=>{const opts=shuffle(q.options||[]);return {...q,options:opts,correctIndex:opts.findIndex(option=>normalizeAnswer(option)===normalizeAnswer(q.correctText))};});
   const tfs=normalized.filter(q=>q.type==="tf");
   const sas=normalized.filter(q=>q.type==="short");
   questions=shuffle([...shuffle(mcqs),...shuffle(tfs),...shuffle(sas)]);

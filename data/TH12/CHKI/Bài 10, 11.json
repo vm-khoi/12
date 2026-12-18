@@ -40,7 +40,7 @@
       "<inlinecode><a url=\"https://www.example.com\">Trang web của tôi</a></inlinecode>",
       "<inlinecode><a href=\"Trang web của tôi\">https://www.example.com</a></inlinecode>"
     ],
-    "correctText": "<a href=\"https://www.example.com\">Trang web của tôi</a>"
+    "correctText": "<inlinecode><a href=\"https://www.example.com\">Trang web của tôi</a></inlinecode>"
   },
   {
     "type": "mcq",
@@ -64,7 +64,7 @@
       "<inlinecode>../index.html</inlinecode>",
       "<inlinecode>#Thong_tin</inlinecode>"
     ],
-    "correctText": "https://www.nxbgd.vn/"
+    "correctText": "<inlinecode>https://www.nxbgd.vn/</inlinecode>"
   },
   {
     "type": "mcq",
@@ -124,7 +124,7 @@
       "<inlinecode><a src=\"#CLBTT\">Lịch hoạt động</a></inlinecode>",
       "<inlinecode><a href=\"#CLBTT\">Lịch hoạt động</a></inlinecode>"
     ],
-    "correctText": "<a href=\"#CLBTT\">Lịch hoạt động</a>"
+    "correctText": "<inlinecode><a href=\"#CLBTT\">Lịch hoạt động</a></inlinecode>"
   },
   {
     "type": "mcq",
@@ -148,7 +148,7 @@
       "<inlinecode><img src=\"hinh.jpg\"></inlinecode>",
       "<inlinecode><img>hinh.jpg</img></inlinecode>"
     ],
-    "correctText": "<img src=\"hinh.jpg\">"
+    "correctText": "<inlinecode><img src=\"hinh.jpg\"></inlinecode>"
   },
   {
     "type": "mcq",
@@ -231,7 +231,7 @@
       "<inlinecode><src></inlinecode>",
       "<inlinecode><link></inlinecode>"
     ],
-    "correctText": "<source>"
+    "correctText": "<inlinecode><source></inlinecode>"
   },
   {
     "type": "mcq",
@@ -243,7 +243,7 @@
       "<inlinecode><iframe></inlinecode>",
       "<inlinecode><inline></inlinecode>"
     ],
-    "correctText": "<iframe>"
+    "correctText": "<inlinecode><iframe></inlinecode>"
   },
   {
     "type": "mcq",
@@ -255,7 +255,7 @@
       "<inlinecode><a src=\"a.html\" target=\"khung\">Xem</a></inlinecode>",
       "<inlinecode><iframe href=\"a.html\" target=\"khung\">Xem</iframe></inlinecode>"
     ],
-    "correctText": "<a href=\"a.html\" target=\"khung\">Xem</a>"
+    "correctText": "<inlinecode><a href=\"a.html\" target=\"khung\">Xem</a></inlinecode>"
   },
   {
     "type": "tf",
